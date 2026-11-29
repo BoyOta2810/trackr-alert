@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-11-28T13:00:47.134Z",
+  "updated_at": "2026-11-29T14:45:49.117Z",
   "items": [
+    {
+      "id": "a612faoq24",
+      "company": "mthree",
+      "name": "Junior Data Engineer",
+      "tracker": "uk-tech",
+      "type": "graduate-programmes",
+      "season": "2027",
+      "url": "https://mthree.com/careers/job/?gh_jid=4732221006&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027&gh_src=Trackr",
+      "trackr_url": "https://app.the-trackr.com/uk-tech/graduate-programmes",
+      "opening_date": "2026-11-29T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-11-29T14:45:49.117Z"
+    },
     {
       "id": "1p8thp0dhe",
       "company": "Apple",
@@ -3887,19 +3900,6 @@
       "opening_date": "2026-11-09T00:00:00.000Z",
       "closing_date": "2027-01-03T00:00:00.000Z",
       "opened_at": "2026-11-09T17:40:45.653Z"
-    },
-    {
-      "id": "zdxrlmg773",
-      "company": "WMCF Corporate Finance",
-      "name": "Praktikum Analyst",
-      "tracker": "germany-finance",
-      "type": "off-cycle-internships",
-      "season": "2027",
-      "url": "https://www.wm-cf.com/praktikum-m-w-d/?utm_source=Trackr&utm_medium=tracker&utm_campaign=Germany_Finance_2027",
-      "trackr_url": "https://app.the-trackr.com/germany-finance/off-cycle-internships",
-      "opening_date": "2026-08-18T00:00:00.000Z",
-      "closing_date": null,
-      "opened_at": "2026-11-09T15:40:46.272Z"
     }
   ]
 }
