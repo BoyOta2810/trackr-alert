@@ -1,6 +1,71 @@
 {
-  "updated_at": "2026-11-30T10:45:45.454Z",
+  "updated_at": "2026-11-30T14:00:44.877Z",
   "items": [
+    {
+      "id": "xp5krsjxja",
+      "company": "Deutsche Bank",
+      "name": "Apprenticeship Programme 2027",
+      "tracker": "uk-tech",
+      "type": "pre-university",
+      "season": "2027",
+      "url": "https://careers.db.com/students-graduates/Search-Programmes/?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027#/graduate/results/?program=29&division=165",
+      "trackr_url": "https://app.the-trackr.com/uk-tech/pre-university",
+      "opening_date": "2026-11-30T00:00:00.000Z",
+      "closing_date": "2027-02-21T00:00:00.000Z",
+      "opened_at": "2026-11-30T14:00:44.877Z"
+    },
+    {
+      "id": "tmw38nkhs6",
+      "company": "Deutsche Bank",
+      "name": "Apprenticeship Programme - Investment Banking & Capital Markets",
+      "tracker": "uk-finance",
+      "type": "pre-university",
+      "season": "2027",
+      "url": "https://db.recsolu.com/external/requisitions/SX3X4iWY5NX9QrRSdZvZSA?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027",
+      "trackr_url": "https://app.the-trackr.com/uk-finance/pre-university",
+      "opening_date": "2026-11-30T00:00:00.000Z",
+      "closing_date": "2027-02-21T00:00:00.000Z",
+      "opened_at": "2026-11-30T14:00:44.877Z"
+    },
+    {
+      "id": "s28sdn4aw6",
+      "company": "Deutsche Bank",
+      "name": "Apprenticeship Programme - Group Audit",
+      "tracker": "uk-finance",
+      "type": "pre-university",
+      "season": "2027",
+      "url": "https://db.recsolu.com/external/requisitions/th_jUWFWlNmjPo63sZ-Z_g?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027",
+      "trackr_url": "https://app.the-trackr.com/uk-finance/pre-university",
+      "opening_date": "2026-11-30T00:00:00.000Z",
+      "closing_date": "2027-02-21T00:00:00.000Z",
+      "opened_at": "2026-11-30T14:00:44.877Z"
+    },
+    {
+      "id": "bzt3b9va4p",
+      "company": "Deutsche Bank",
+      "name": "Apprenticeship Programme - Fixed Income & Currencies",
+      "tracker": "uk-finance",
+      "type": "pre-university",
+      "season": "2027",
+      "url": "https://db.recsolu.com/external/requisitions/4RjKVqIZll73W5Jf3s3LIQ?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027",
+      "trackr_url": "https://app.the-trackr.com/uk-finance/pre-university",
+      "opening_date": "2026-11-30T00:00:00.000Z",
+      "closing_date": "2027-02-21T00:00:00.000Z",
+      "opened_at": "2026-11-30T14:00:44.877Z"
+    },
+    {
+      "id": "4xefs46i4n",
+      "company": "Deutsche Bank",
+      "name": "Apprenticeship Programme - Corporate Bank",
+      "tracker": "uk-finance",
+      "type": "pre-university",
+      "season": "2027",
+      "url": "https://db.recsolu.com/external/requisitions/ltv22TqtVBYznBkNz45jmg?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027",
+      "trackr_url": "https://app.the-trackr.com/uk-finance/pre-university",
+      "opening_date": "2026-11-30T00:00:00.000Z",
+      "closing_date": "2027-02-21T00:00:00.000Z",
+      "opened_at": "2026-11-30T14:00:44.877Z"
+    },
     {
       "id": "zm36ueh3h4",
       "company": "Capital One",
@@ -3835,71 +3900,6 @@
       "opening_date": "2026-10-29T00:00:00.000Z",
       "closing_date": "2026-11-13T00:00:00.000Z",
       "opened_at": "2026-11-10T17:20:45.419Z"
-    },
-    {
-      "id": "f215lgg2zq",
-      "company": "Amazon",
-      "name": "Finance Apprentice",
-      "tracker": "uk-finance",
-      "type": "pre-university",
-      "season": "2027",
-      "url": "https://www.amazon.jobs/en/jobs/10598583/finance-apprentice-42-month-fixed-term-contract?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027",
-      "trackr_url": "https://app.the-trackr.com/uk-finance/pre-university",
-      "opening_date": "2026-11-10T00:00:00.000Z",
-      "closing_date": null,
-      "opened_at": "2026-11-10T13:55:46.803Z"
-    },
-    {
-      "id": "4kg8x4x3nw",
-      "company": "Evercore",
-      "name": "Off Cycle Internship - Strategic, Defense and Shareholder Advisory",
-      "tracker": "uk-finance",
-      "type": "off-cycle-internships",
-      "season": "2027",
-      "url": "https://jobs.smartrecruiters.com/Wiser/744000160867459-off-cycle-internship-strategic-defense-and-shareholder-advisory-sdsa-london-?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027&trid=Trackr&dcr_ci=Trackr",
-      "trackr_url": "https://app.the-trackr.com/uk-finance/off-cycle-internships",
-      "opening_date": "2026-11-10T00:00:00.000Z",
-      "closing_date": null,
-      "opened_at": "2026-11-10T13:50:52.196Z"
-    },
-    {
-      "id": "ald1alf6km",
-      "company": "Citi",
-      "name": "Technology - Application Development, Summer Analyst 2027",
-      "tracker": "uk-tech",
-      "type": "summer-internships",
-      "season": "2027",
-      "url": "https://citi.wd5.myworkdayjobs.com/2/job/London--United-Kingdom/Technology---Application-Development--Summer-Analyst--United-Kingdom---London--2027_261007037/apply?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027&source=Trackr",
-      "trackr_url": "https://app.the-trackr.com/uk-tech/summer-internships",
-      "opening_date": "2026-11-10T00:00:00.000Z",
-      "closing_date": null,
-      "opened_at": "2026-11-10T12:00:48.917Z"
-    },
-    {
-      "id": "aqsof8qe9c",
-      "company": "BNP Paribas",
-      "name": "Open Sophomore Opportunity Summit",
-      "tracker": "us-finance",
-      "type": "insight-programs",
-      "season": "2028",
-      "url": "https://usa.bnpparibas/en/jobs/open-sophomore-opportunity-summit/?utm_source=Trackr&utm_medium=tracker&utm_campaign=US_Finance_2028",
-      "trackr_url": "https://app.the-trackr.com/us-finance-2028/insight-programs",
-      "opening_date": "2026-11-10T00:00:00.000Z",
-      "closing_date": null,
-      "opened_at": "2026-11-10T10:30:45.930Z"
-    },
-    {
-      "id": "jlj3k4u52b",
-      "company": "Morgan Stanley",
-      "name": "2027 Off-Cycle Internship – Global Sales, Consultant Relations",
-      "tracker": "uk-finance",
-      "type": "off-cycle-internships",
-      "season": "2027",
-      "url": "https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/so/pm/1/pl/1/opp/21966-2027-Investment-Management-Off-Cycle-Internship-Global-Sales-Consultant-Relations-London/en-GB?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027",
-      "trackr_url": "https://app.the-trackr.com/uk-finance/off-cycle-internships",
-      "opening_date": "2026-11-10T00:00:00.000Z",
-      "closing_date": null,
-      "opened_at": "2026-11-10T10:25:48.850Z"
     }
   ]
 }
