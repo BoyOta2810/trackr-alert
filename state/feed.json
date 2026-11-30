@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-11-30T09:35:48.549Z",
+  "updated_at": "2026-11-30T09:40:49.046Z",
   "items": [
+    {
+      "id": "ckd5xd815a",
+      "company": "Swiss Re",
+      "name": "Quantitative Risk Analyst - Graduate",
+      "tracker": "uk-finance",
+      "type": "graduate-programmes",
+      "season": "2027",
+      "url": "https://www.swissre.com/careers/job/Quantitative-Risk-Analyst-Graduate/1461584133?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027",
+      "trackr_url": "https://app.the-trackr.com/uk-finance/graduate-programmes",
+      "opening_date": "2026-11-30T00:00:00.000Z",
+      "closing_date": "2026-12-14T00:00:00.000Z",
+      "opened_at": "2026-11-30T09:40:49.046Z"
+    },
     {
       "id": "ofhqp1sp3x",
       "company": "Houlihan Lokey",
@@ -3887,19 +3900,6 @@
       "opening_date": "2026-11-09T00:00:00.000Z",
       "closing_date": "2026-11-17T00:00:00.000Z",
       "opened_at": "2026-11-09T17:55:50.280Z"
-    },
-    {
-      "id": "nje8dentha",
-      "company": "Natixis",
-      "name": "Intern - Financing Operations Agency & Solutions",
-      "tracker": "uk-finance",
-      "type": "off-cycle-internships",
-      "season": "2027",
-      "url": "https://recrutement.natixis.com/en/job/intern-financing-operations-agency-solutions-2?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027",
-      "trackr_url": "https://app.the-trackr.com/uk-finance/off-cycle-internships",
-      "opening_date": "2026-11-09T00:00:00.000Z",
-      "closing_date": null,
-      "opened_at": "2026-11-09T17:50:47.577Z"
     }
   ]
 }
