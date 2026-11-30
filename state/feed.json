@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-11-30T00:00:58.402Z",
+  "updated_at": "2026-11-30T09:35:48.549Z",
   "items": [
+    {
+      "id": "ofhqp1sp3x",
+      "company": "Houlihan Lokey",
+      "name": "2027 4-Month Off-Cycle Internship",
+      "tracker": "germany-finance",
+      "type": "off-cycle-internships",
+      "season": "2027",
+      "url": "https://hl.wd1.myworkdayjobs.com/en-US/Campus/job/Munich-Germany/XMLNAME-2027-4-Month-Off-Cycle-Internship--February--Munich-_R3459?utm_source=Trackr&utm_medium=tracker&utm_campaign=Germany_Finance_2027&source=Trackr",
+      "trackr_url": "https://app.the-trackr.com/germany-finance/off-cycle-internships",
+      "opening_date": "2026-11-30T00:00:00.000Z",
+      "closing_date": "2026-12-14T00:00:00.000Z",
+      "opened_at": "2026-11-30T09:35:48.549Z"
+    },
     {
       "id": "jk9r2j09mv",
       "company": "Freshfields Bruckhaus Deringer",
@@ -3883,19 +3896,6 @@
       "type": "off-cycle-internships",
       "season": "2027",
       "url": "https://recrutement.natixis.com/en/job/intern-financing-operations-agency-solutions-2?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027",
-      "trackr_url": "https://app.the-trackr.com/uk-finance/off-cycle-internships",
-      "opening_date": "2026-11-09T00:00:00.000Z",
-      "closing_date": null,
-      "opened_at": "2026-11-09T17:50:47.577Z"
-    },
-    {
-      "id": "4sqpbsmz71",
-      "company": "Natixis",
-      "name": "Intern - SPG Sales",
-      "tracker": "uk-finance",
-      "type": "off-cycle-internships",
-      "season": "2027",
-      "url": "https://recrutement.natixis.com/en/job/intern-spg-sales-2?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027",
       "trackr_url": "https://app.the-trackr.com/uk-finance/off-cycle-internships",
       "opening_date": "2026-11-09T00:00:00.000Z",
       "closing_date": null,
