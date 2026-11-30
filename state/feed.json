@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-11-30T16:45:58.896Z",
+  "updated_at": "2026-11-30T18:55:45.744Z",
   "items": [
+    {
+      "id": "1h78atu78d",
+      "company": "William Blair",
+      "name": "2028 Investment Banking Summer Analyst",
+      "tracker": "us-finance",
+      "type": "summer-internships",
+      "season": "2028",
+      "url": "https://job-boards.greenhouse.io/embed/job_board?for=williamblair&keyword=2028&utm_source=Trackr&utm_medium=tracker&utm_campaign=US_Finance_2028&gh_src=Trackr",
+      "trackr_url": "https://app.the-trackr.com/us-finance-2028/summer-internships",
+      "opening_date": "2026-11-30T00:00:00.000Z",
+      "closing_date": "2027-01-03T00:00:00.000Z",
+      "opened_at": "2026-11-30T18:55:45.744Z"
+    },
     {
       "id": "fnv0bvmylj",
       "company": "Stifel",
@@ -3887,19 +3900,6 @@
       "opening_date": "2026-11-11T00:00:00.000Z",
       "closing_date": null,
       "opened_at": "2026-11-11T10:55:47.012Z"
-    },
-    {
-      "id": "lq8cdk7tn5",
-      "company": "Insight Partners",
-      "name": "2028 Full Time Investment Analyst",
-      "tracker": "us-finance",
-      "type": "full-time-programmes",
-      "season": "2028",
-      "url": "https://jobs.ashbyhq.com/insight-partners/5ba236f8-e3fa-46e0-9f21-7f67cacb9a7a?utm_source=Trackr&utm_medium=tracker&utm_campaign=US_Finance_2028",
-      "trackr_url": "https://app.the-trackr.com/us-finance-2028/full-time-programmes",
-      "opening_date": "2026-11-11T00:00:00.000Z",
-      "closing_date": null,
-      "opened_at": "2026-11-11T09:35:46.443Z"
     }
   ]
 }
