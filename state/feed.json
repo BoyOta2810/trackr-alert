@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-11-30T10:10:45.375Z",
+  "updated_at": "2026-11-30T10:25:59.856Z",
   "items": [
+    {
+      "id": "kxtt5e15v0",
+      "company": "Babcock International",
+      "name": "Finance Apprenticeship",
+      "tracker": "uk-finance",
+      "type": "pre-university",
+      "season": "2027",
+      "url": "https://jobs.babcockinternational.com/Babcock/job/Devonport%2C-Plymouth-Finance-Apprenticeship-PL2-2BG/1457513433/?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027",
+      "trackr_url": "https://app.the-trackr.com/uk-finance/pre-university",
+      "opening_date": "2026-11-30T00:00:00.000Z",
+      "closing_date": "2027-03-11T00:00:00.000Z",
+      "opened_at": "2026-11-30T10:25:59.856Z"
+    },
     {
       "id": "e38iefqjcc",
       "company": "Qube RT",
@@ -3887,19 +3900,6 @@
       "opening_date": "2026-11-09T00:00:00.000Z",
       "closing_date": "2026-12-07T00:00:00.000Z",
       "opened_at": "2026-11-09T20:20:46.720Z"
-    },
-    {
-      "id": "0xqflr02nc",
-      "company": "Millennium Management",
-      "name": "2027 Quantitative Researcher Intern (6 Month Internship)",
-      "tracker": "uk-finance",
-      "type": "off-cycle-internships",
-      "season": "2027",
-      "url": "https://campusjobs.mlp.com/careers/job/755958178483?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027",
-      "trackr_url": "https://app.the-trackr.com/uk-finance/off-cycle-internships",
-      "opening_date": "2026-11-09T00:00:00.000Z",
-      "closing_date": null,
-      "opened_at": "2026-11-09T19:00:45.721Z"
     }
   ]
 }
