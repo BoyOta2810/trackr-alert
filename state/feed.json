@@ -1,6 +1,32 @@
 {
-  "updated_at": "2026-11-30T10:35:46.751Z",
+  "updated_at": "2026-11-30T10:45:45.454Z",
   "items": [
+    {
+      "id": "zm36ueh3h4",
+      "company": "Capital One",
+      "name": "Strategy Analyst Graduate",
+      "tracker": "uk-finance",
+      "type": "graduate-programmes",
+      "season": "2027",
+      "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Strategy-Analyst-Graduate_R999265?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027&source=Trackr",
+      "trackr_url": "https://app.the-trackr.com/uk-finance/graduate-programmes",
+      "opening_date": "2026-08-27T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-11-30T10:45:45.454Z"
+    },
+    {
+      "id": "qf1fmy9uio",
+      "company": "Capital One",
+      "name": "Strategy Analyst Summer Internship",
+      "tracker": "uk-finance",
+      "type": "summer-internships",
+      "season": "2027",
+      "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Strategy-Analyst-Summer-Internship_R999268?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027&source=Trackr",
+      "trackr_url": "https://app.the-trackr.com/uk-finance/summer-internships",
+      "opening_date": "2026-08-27T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-11-30T10:45:45.454Z"
+    },
     {
       "id": "zepypnc8vo",
       "company": "Bank of America",
@@ -3874,32 +3900,6 @@
       "opening_date": "2026-11-10T00:00:00.000Z",
       "closing_date": null,
       "opened_at": "2026-11-10T10:25:48.850Z"
-    },
-    {
-      "id": "9jswczufz5",
-      "company": "Morgan Stanley",
-      "name": "2027 Investment Management Off-cycle Internship – Fixed Income",
-      "tracker": "uk-finance",
-      "type": "off-cycle-internships",
-      "season": "2027",
-      "url": "https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/so/pm/1/pl/1/opp/22234-2027-Investment-Management-Off-cycle-Internship-Fixed-Income-London/en-GB?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027",
-      "trackr_url": "https://app.the-trackr.com/uk-finance/off-cycle-internships",
-      "opening_date": "2026-11-10T00:00:00.000Z",
-      "closing_date": null,
-      "opened_at": "2026-11-10T10:25:48.850Z"
-    },
-    {
-      "id": "s5cagaj0cq",
-      "company": "Bernstein",
-      "name": "2028 Summer Research Associate",
-      "tracker": "us-finance",
-      "type": "summer-internships",
-      "season": "2028",
-      "url": "https://careers.societegenerale.com/en/job-offers/2028-bernstein-summer-research-associate-campus-intern-26000NKN-en?utm_source=Trackr&utm_medium=tracker&utm_campaign=US_Finance_2028",
-      "trackr_url": "https://app.the-trackr.com/us-finance-2028/summer-internships",
-      "opening_date": "2026-11-10T00:00:00.000Z",
-      "closing_date": null,
-      "opened_at": "2026-11-10T09:15:47.614Z"
     }
   ]
 }
