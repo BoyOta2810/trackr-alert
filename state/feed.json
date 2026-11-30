@@ -1,6 +1,32 @@
 {
-  "updated_at": "2026-11-30T14:30:59.361Z",
+  "updated_at": "2026-11-30T16:35:54.671Z",
   "items": [
+    {
+      "id": "spw1qovpw0",
+      "company": "ATLAS SP Partners",
+      "name": "Summer 2028 ASPire Internship",
+      "tracker": "us-finance",
+      "type": "summer-internships",
+      "season": "2028",
+      "url": "https://job-boards.greenhouse.io/atlassp/jobs/5303444007?utm_source=Trackr&utm_medium=tracker&utm_campaign=US_Finance_2028&gh_src=Trackr",
+      "trackr_url": "https://app.the-trackr.com/us-finance-2028/summer-internships",
+      "opening_date": "2026-11-30T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-11-30T16:35:54.671Z"
+    },
+    {
+      "id": "4ymk2v33mm",
+      "company": "Antin Infrastructure Partners",
+      "name": "Investment | Internship | London",
+      "tracker": "uk-finance",
+      "type": "off-cycle-internships",
+      "season": "2027",
+      "url": "https://antininfrastructurepartners-1655458195.teamtailor.com/jobs/8102068-investment-internship-london?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027",
+      "trackr_url": "https://app.the-trackr.com/uk-finance/off-cycle-internships",
+      "opening_date": "2026-11-30T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-11-30T16:35:54.671Z"
+    },
     {
       "id": "637jpcz8t7",
       "company": "Moelis & Co",
@@ -3874,32 +3900,6 @@
       "opening_date": "2026-11-10T00:00:00.000Z",
       "closing_date": null,
       "opened_at": "2026-11-11T01:00:51.293Z"
-    },
-    {
-      "id": "xy6p614fvk",
-      "company": "M&G",
-      "name": "Risk & Compliance Internship",
-      "tracker": "uk-finance",
-      "type": "summer-internships",
-      "season": "2027",
-      "url": "https://mgpru.wd3.myworkdayjobs.com/en-US/mandgprudential/job/London/Risk---Compliance-Internship--London-_R20871?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027&source=Trackr",
-      "trackr_url": "https://app.the-trackr.com/uk-finance/summer-internships",
-      "opening_date": "2026-11-10T00:00:00.000Z",
-      "closing_date": "2026-12-31T00:00:00.000Z",
-      "opened_at": "2026-11-11T01:00:51.293Z"
-    },
-    {
-      "id": "grzslwqtl6",
-      "company": "Chubb",
-      "name": "Chubb Apprenticeship Program",
-      "tracker": "uk-finance",
-      "type": "pre-university",
-      "season": "2027",
-      "url": "https://fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/jobs?keyword=apprenticeship&mode=location&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027&iis=Trackr&sType=Trackr",
-      "trackr_url": "https://app.the-trackr.com/uk-finance/pre-university",
-      "opening_date": "2026-10-19T00:00:00.000Z",
-      "closing_date": null,
-      "opened_at": "2026-11-11T00:35:44.068Z"
     }
   ]
 }
