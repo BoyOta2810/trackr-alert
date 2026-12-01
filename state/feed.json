@@ -1,6 +1,32 @@
 {
-  "updated_at": "2026-12-01T09:00:55.818Z",
+  "updated_at": "2026-12-01T09:06:05.304Z",
   "items": [
+    {
+      "id": "nbbvhq6wzn",
+      "company": "Wells Fargo",
+      "name": "2028 Investment Banking Summer Internship",
+      "tracker": "us-finance",
+      "type": "summer-internships",
+      "season": "2028",
+      "url": "https://wd1.myworkdaysite.com/en-US/recruiting/wf/WellsFargoJobs?q=2028&workerSubType=2d264dd4beb00100f05a7d60652a0000&utm_source=Trackr&utm_medium=tracker&utm_campaign=US_Finance_2028",
+      "trackr_url": "https://app.the-trackr.com/us-finance-2028/summer-internships",
+      "opening_date": "2026-12-01T00:00:00.000Z",
+      "closing_date": "2026-12-14T00:00:00.000Z",
+      "opened_at": "2026-12-01T09:06:05.304Z"
+    },
+    {
+      "id": "ealf8fcvl7",
+      "company": "Jefferies",
+      "name": "2028 Sales & Trading Summer Analyst",
+      "tracker": "us-finance",
+      "type": "summer-internships",
+      "season": "2028",
+      "url": "https://jefferies.tal.net/vx/lang-en-GB/mobile-0/appcentre-ext/brand-4/candidate/jobboard/vacancy/2/adv/?f_Item_Opportunity_84825_lk=749&f_Item_Opportunity_60426_lk=520145&f_Item_Opportunity_59801_lk=523766&utm_source=Trackr&utm_medium=tracker&utm_campaign=US_Finance_2028",
+      "trackr_url": "https://app.the-trackr.com/us-finance-2028/summer-internships",
+      "opening_date": "2026-12-01T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-01T09:06:05.304Z"
+    },
     {
       "id": "iv0zcajoa1",
       "company": "Piper Sandler",
@@ -3874,32 +3900,6 @@
       "opening_date": "2026-11-06T00:00:00.000Z",
       "closing_date": "2027-03-31T00:00:00.000Z",
       "opened_at": "2026-11-12T00:00:48.289Z"
-    },
-    {
-      "id": "bpg61bbf0m",
-      "company": "Adams Street Partners",
-      "name": "Intern, Primary (2027)",
-      "tracker": "us-finance",
-      "type": "summer-internships",
-      "season": "2027",
-      "url": "https://www.adamsstreetpartners.com/careers/students/early-careers-post/?gh_jid=5289434007&utm_source=Trackr&utm_medium=tracker&utm_campaign=US_Finance_2027&gh_src=Trackr",
-      "trackr_url": "https://app.the-trackr.com/us-finance-2027/summer-internships",
-      "opening_date": "2026-11-11T00:00:00.000Z",
-      "closing_date": null,
-      "opened_at": "2026-11-11T23:45:48.424Z"
-    },
-    {
-      "id": "mxs0h576fj",
-      "company": "Stephens",
-      "name": "M&A Intern | Q3 & Q4 2027",
-      "tracker": "germany-finance",
-      "type": "off-cycle-internships",
-      "season": "2027",
-      "url": "https://recruiting2.ultipro.com/STE1004/JobBoard/fbeef081-b55b-0ae3-a2ac-7b4fb3db6826/OpportunityDetail?opportunityId=d27a6645-6eb3-4f6c-bd52-f6711cf1e0f5&utm_source=Trackr&utm_medium=tracker&utm_campaign=Germany_Finance_2027",
-      "trackr_url": "https://app.the-trackr.com/germany-finance/off-cycle-internships",
-      "opening_date": "2026-11-11T00:00:00.000Z",
-      "closing_date": "2026-11-30T00:00:00.000Z",
-      "opened_at": "2026-11-11T17:10:47.624Z"
     }
   ]
 }
