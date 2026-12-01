@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-01T16:25:50.780Z",
+  "updated_at": "2026-12-01T16:55:53.330Z",
   "items": [
+    {
+      "id": "obmmm0xgor",
+      "company": "Baird",
+      "name": "Internship - Investment Banking Analyst (Summer 2028)",
+      "tracker": "us-finance",
+      "type": "summer-internships",
+      "season": "2028",
+      "url": "https://wd1.myworkdaysite.com/en-US/recruiting/baird/Careers/jobs/details/Internship---Investment-Banking-Analyst--Charlotte--NC--Summer-2028-_R20261356?q=%22Internship+-+Investment+Banking+Analyst%22&utm_source=Trackr&utm_medium=tracker&utm_campaign=US_Finance_2028",
+      "trackr_url": "https://app.the-trackr.com/us-finance-2028/summer-internships",
+      "opening_date": "2026-12-01T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-01T16:55:53.330Z"
+    },
     {
       "id": "w5eaemb4i0",
       "company": "Berenberg",
@@ -3883,19 +3896,6 @@
       "type": "graduate-programmes",
       "season": "2027",
       "url": "https://convexin.pinpointhq.com/en/postings/7e25219b-0cb1-4fb8-a306-621bb8af163c?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027",
-      "trackr_url": "https://app.the-trackr.com/uk-finance/graduate-programmes",
-      "opening_date": "2026-11-16T00:00:00.000Z",
-      "closing_date": "2027-01-03T00:00:00.000Z",
-      "opened_at": "2026-11-16T10:36:08.623Z"
-    },
-    {
-      "id": "29g4xmpc1h",
-      "company": "Convex Insurance",
-      "name": "Graduate - Trainee Underwriter Insurance, Energy",
-      "tracker": "uk-finance",
-      "type": "graduate-programmes",
-      "season": "2027",
-      "url": "https://convexin.pinpointhq.com/en/postings/7c5c9b94-7baa-4df7-abd9-e8505bc2a9ae?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027",
       "trackr_url": "https://app.the-trackr.com/uk-finance/graduate-programmes",
       "opening_date": "2026-11-16T00:00:00.000Z",
       "closing_date": "2027-01-03T00:00:00.000Z",
