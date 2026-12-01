@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-01T00:01:01.533Z",
+  "updated_at": "2026-12-01T08:55:48.064Z",
   "items": [
+    {
+      "id": "wr1o2al27d",
+      "company": "Piper Sandler",
+      "name": "2027 Spring Week Programme",
+      "tracker": "uk-finance",
+      "type": "spring-weeks",
+      "season": "2027",
+      "url": "https://pipersandler.wd501.myworkdayjobs.com/en-US/Piper_Sandler_Careers/job/XMLNAME-2027-UK-Spring-Week---London-Office_R-100814?source=Trackr&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027",
+      "trackr_url": "https://app.the-trackr.com/uk-finance/spring-weeks",
+      "opening_date": "2026-12-01T00:00:00.000Z",
+      "closing_date": "2026-12-07T00:00:00.000Z",
+      "opened_at": "2026-12-01T08:55:48.064Z"
+    },
     {
       "id": "l34dkp7ock",
       "company": "Ashfords",
@@ -3887,19 +3900,6 @@
       "opening_date": "2026-11-11T00:00:00.000Z",
       "closing_date": null,
       "opened_at": "2026-11-11T16:55:47.109Z"
-    },
-    {
-      "id": "kpu06rc11a",
-      "company": "iSAM",
-      "name": "Graduate Analyst - Summer 2027",
-      "tracker": "uk-tech",
-      "type": "graduate-programmes",
-      "season": "2027",
-      "url": "https://job-boards.eu.greenhouse.io/isam/jobs/5032019101?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027&gh_src=Trackr",
-      "trackr_url": "https://app.the-trackr.com/uk-tech/graduate-programmes",
-      "opening_date": "2026-11-11T00:00:00.000Z",
-      "closing_date": null,
-      "opened_at": "2026-11-11T16:16:15.530Z"
     }
   ]
 }
