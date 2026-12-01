@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-01T15:20:55.110Z",
+  "updated_at": "2026-12-01T15:35:49.743Z",
   "items": [
+    {
+      "id": "6wsqdchr9f",
+      "company": "Guggenheim Partners",
+      "name": "2028 Investment Banking Summer Analyst",
+      "tracker": "us-finance",
+      "type": "summer-internships",
+      "season": "2028",
+      "url": "https://guggenheim.wd1.myworkdayjobs.com/en-US/Guggenheim_Careers_Campus?q=%22investment+banking+summer+analyst%22&utm_source=Trackr&utm_medium=tracker&utm_campaign=US_Finance_2028&source=Trackr",
+      "trackr_url": "https://app.the-trackr.com/us-finance-2028/summer-internships",
+      "opening_date": "2026-12-01T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-01T15:35:49.743Z"
+    },
     {
       "id": "vbjr12de08",
       "company": "JLL",
@@ -3885,19 +3898,6 @@
       "url": "https://bambusdev.my.site.com/s/details?jobReq=Catalyst-Equities-Associate-Summer-Intern-Program--Summer-2028-Internship-_REQ8715&utm_source=Trackr&utm_medium=tracker&utm_campaign=US_Finance_2028",
       "trackr_url": "https://app.the-trackr.com/us-finance-2028/summer-internships",
       "opening_date": "2026-11-12T00:00:00.000Z",
-      "closing_date": null,
-      "opened_at": "2026-11-14T12:45:46.878Z"
-    },
-    {
-      "id": "8t139ne1fo",
-      "company": "FT Partners",
-      "name": "2028 Summer Analyst, Investment Banking",
-      "tracker": "us-finance",
-      "type": "summer-internships",
-      "season": "2028",
-      "url": "https://job-boards.greenhouse.io/financialtechnologypartners?keyword=2028+summer+analyst&utm_source=Trackr&utm_medium=tracker&utm_campaign=US_Finance_2028&gh_src=Trackr",
-      "trackr_url": "https://app.the-trackr.com/us-finance-2028/summer-internships",
-      "opening_date": "2026-11-13T00:00:00.000Z",
       "closing_date": null,
       "opened_at": "2026-11-14T12:45:46.878Z"
     }
