@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-01T10:55:45.375Z",
+  "updated_at": "2026-12-01T11:25:45.330Z",
   "items": [
+    {
+      "id": "q642hqtmf5",
+      "company": "NCR Atleos",
+      "name": "Graduate Finance Analyst",
+      "tracker": "uk-finance",
+      "type": "graduate-programmes",
+      "season": "2027",
+      "url": "https://ncratleos.wd1.myworkdayjobs.com/en-US/ext_non_usalteos/job/DUNDEE-GBR/Graduate-Finance-Analyst_R1155214-1?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027&source=Trackr",
+      "trackr_url": "https://app.the-trackr.com/uk-finance/graduate-programmes",
+      "opening_date": "2026-12-01T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-01T11:25:45.330Z"
+    },
     {
       "id": "ygpuv4i79g",
       "company": "Santander",
@@ -3887,19 +3900,6 @@
       "opening_date": "2026-11-12T00:00:00.000Z",
       "closing_date": null,
       "opened_at": "2026-11-12T12:40:45.237Z"
-    },
-    {
-      "id": "8nq1r6sbqs",
-      "company": "BNP Paribas",
-      "name": "2027 Long Internship Programme – Global Markets",
-      "tracker": "hong-kong-finance",
-      "type": "off-cycle-internships",
-      "season": "2027",
-      "url": "https://bwelcome.hr.bnpparibas/en_US/externalcareers/JobDetails?jobId=115320&source=Trackr&site=group.bnpparibas&campaignReal=0&src=Trackr&offerID=1234567890100125330&entityID=94&utm_source=Trackr&utm_medium=tracker&utm_campaign=Hong_Kong_Finance_2027",
-      "trackr_url": "https://app.the-trackr.com/hong-kong-finance/off-cycle-internships",
-      "opening_date": "2026-11-12T00:00:00.000Z",
-      "closing_date": null,
-      "opened_at": "2026-11-12T11:10:49.892Z"
     }
   ]
 }
