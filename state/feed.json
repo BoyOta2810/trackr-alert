@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-01T16:20:50.648Z",
+  "updated_at": "2026-12-01T16:25:50.780Z",
   "items": [
+    {
+      "id": "w5eaemb4i0",
+      "company": "Berenberg",
+      "name": "Internship, Investment Banking, Equity Capital Markets (Q2 2027)",
+      "tracker": "germany-finance",
+      "type": "off-cycle-internships",
+      "season": "2027",
+      "url": "https://berenberg.avature.net/en_GB/careers/JobDetail/Internship-Investment-Banking-Equity-Capital-Markets-Q2-2027/2993?utm_source=Trackr&utm_medium=tracker&utm_campaign=Germany_Finance_2027&source=Trackr",
+      "trackr_url": "https://app.the-trackr.com/germany-finance/off-cycle-internships",
+      "opening_date": "2026-08-21T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-01T16:25:50.780Z"
+    },
     {
       "id": "r2hrey23xt",
       "company": "BNY Mellon",
@@ -3887,19 +3900,6 @@
       "opening_date": "2026-11-16T00:00:00.000Z",
       "closing_date": "2027-01-03T00:00:00.000Z",
       "opened_at": "2026-11-16T10:36:08.623Z"
-    },
-    {
-      "id": "qcv9k9dl5t",
-      "company": "Cisco",
-      "name": "IT Degree Apprentice (Level 6)",
-      "tracker": "uk-tech",
-      "type": "pre-university",
-      "season": "2027",
-      "url": "https://careers.cisco.com/global/en/job/2031877/Cisco-IT-Degree-Apprentice-Level-6?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
-      "trackr_url": "https://app.the-trackr.com/uk-tech/pre-university",
-      "opening_date": "2026-11-16T00:00:00.000Z",
-      "closing_date": null,
-      "opened_at": "2026-11-16T10:30:47.218Z"
     }
   ]
 }
