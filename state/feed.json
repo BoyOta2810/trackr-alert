@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-01T11:25:45.330Z",
+  "updated_at": "2026-12-01T12:46:02.498Z",
   "items": [
+    {
+      "id": "aprh6rf4fa",
+      "company": "BCG",
+      "name": "Consulting Internship",
+      "tracker": "hong-kong-finance",
+      "type": "off-cycle-internships",
+      "season": "2027",
+      "url": "https://careers.bcg.com/global/en/job/BCG1US67637EXTERNALENGLOBAL/Consulting-internship-Shanghai-Beijing-Shenzhen-Hong-Kong-Taipei?utm_source=Trackr&utm_medium=tracker&Source+=LinkedIn+Job+Board&utm_campaign=Hong_Kong_Finance_2027",
+      "trackr_url": "https://app.the-trackr.com/hong-kong-finance/off-cycle-internships",
+      "opening_date": "2026-12-01T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-01T12:46:02.498Z"
+    },
     {
       "id": "q642hqtmf5",
       "company": "NCR Atleos",
@@ -3887,19 +3900,6 @@
       "opening_date": "2026-11-12T00:00:00.000Z",
       "closing_date": null,
       "opened_at": "2026-11-12T12:50:45.733Z"
-    },
-    {
-      "id": "b20ckw7gnk",
-      "company": "EDF Trading",
-      "name": "Quantitative Analyst Intern",
-      "tracker": "france-finance",
-      "type": "off-cycle-internships",
-      "season": "2027",
-      "url": "https://edftrading.wd1.myworkdayjobs.com/en-US/EDFTrading/job/Paris/Quantitative-Analyst-Intern_JR1001542?utm_source=Trackr&utm_medium=tracker&utm_campaign=France_Finance_2027&source=Trackr",
-      "trackr_url": "https://app.the-trackr.com/france-finance/off-cycle-internships",
-      "opening_date": "2026-11-12T00:00:00.000Z",
-      "closing_date": null,
-      "opened_at": "2026-11-12T12:40:45.237Z"
     }
   ]
 }
