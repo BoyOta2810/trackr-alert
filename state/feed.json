@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-01T14:05:56.965Z",
+  "updated_at": "2026-12-01T14:15:52.263Z",
   "items": [
+    {
+      "id": "f9366imiuw",
+      "company": "Azets",
+      "name": "Graduate, September 2027",
+      "tracker": "uk-finance",
+      "type": "graduate-programmes",
+      "season": "2027",
+      "url": "https://www.azets.com/en-uk/careers/current-opportunities-uk?TalentLinkContractTypeCategory=9722-54830-9609-54755-9602&searchCriteria%5B0%5D%5Bkey%5D=ContractType&searchCriteria%5B0%5D%5Bvalues%5D%5B%5D=20041&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027",
+      "trackr_url": "https://app.the-trackr.com/uk-finance/graduate-programmes",
+      "opening_date": "2026-12-01T00:00:00.000Z",
+      "closing_date": "2026-12-30T00:00:00.000Z",
+      "opened_at": "2026-12-01T14:15:52.263Z"
+    },
     {
       "id": "zehee0a81i",
       "company": "Sculptor Capital Management",
@@ -3887,19 +3900,6 @@
       "opening_date": "2026-11-12T00:00:00.000Z",
       "closing_date": null,
       "opened_at": "2026-11-12T17:25:48.345Z"
-    },
-    {
-      "id": "opdyj72fo7",
-      "company": "Visa",
-      "name": "Software Engineer Intern",
-      "tracker": "uk-tech",
-      "type": "summer-internships",
-      "season": "2027",
-      "url": "https://visa.wd5.myworkdayjobs.com/en-US/Visa_Early_Careers?q=%22software+engineer+intern%22&jobFamily=2745bc1368021016a99151158b7a3a64&locationCountry=29247e57dbaf46fb855b224e03170bc7&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027&source=Trackr",
-      "trackr_url": "https://app.the-trackr.com/uk-tech/summer-internships",
-      "opening_date": "2026-11-12T00:00:00.000Z",
-      "closing_date": null,
-      "opened_at": "2026-11-12T13:50:45.357Z"
     }
   ]
 }
