@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-01T18:36:02.150Z",
+  "updated_at": "2026-12-01T18:46:26.765Z",
   "items": [
+    {
+      "id": "3ng20x7o1d",
+      "company": "Solomon Partners",
+      "name": "2028 Investment Banking Summer Analyst",
+      "tracker": "us-finance",
+      "type": "summer-internships",
+      "season": "2028",
+      "url": "https://job-boards.greenhouse.io/solomonpartnersstudentsgraduates?departments%5B%5D=4010557006&utm_source=Trackr&utm_medium=tracker&utm_campaign=US_Finance_2028&gh_src=Trackr",
+      "trackr_url": "https://app.the-trackr.com/us-finance-2028/summer-internships",
+      "opening_date": "2026-12-01T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-01T18:46:26.765Z"
+    },
     {
       "id": "kgd6pdph26",
       "company": "Allspring Global Investments",
@@ -3883,19 +3896,6 @@
       "type": "graduate-programmes",
       "season": "2027",
       "url": "https://careers.sefe.eu/job/Graduate-Structured-Quant-%28mfd%29/1573-en_GB?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027",
-      "trackr_url": "https://app.the-trackr.com/uk-finance/graduate-programmes",
-      "opening_date": "2026-11-16T00:00:00.000Z",
-      "closing_date": "2026-12-16T00:00:00.000Z",
-      "opened_at": "2026-11-16T11:50:45.279Z"
-    },
-    {
-      "id": "dvq0vlcjfk",
-      "company": "SEFE",
-      "name": "Graduate - Finance",
-      "tracker": "uk-finance",
-      "type": "graduate-programmes",
-      "season": "2027",
-      "url": "https://careers.sefe.eu/job/Graduate-Finance-%28mfd%29/1577-en_GB?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027",
       "trackr_url": "https://app.the-trackr.com/uk-finance/graduate-programmes",
       "opening_date": "2026-11-16T00:00:00.000Z",
       "closing_date": "2026-12-16T00:00:00.000Z",
