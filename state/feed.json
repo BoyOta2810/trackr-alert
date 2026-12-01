@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-01T08:55:48.064Z",
+  "updated_at": "2026-12-01T09:00:55.818Z",
   "items": [
+    {
+      "id": "iv0zcajoa1",
+      "company": "Piper Sandler",
+      "name": "2028 Investment Banking Summer Analyst",
+      "tracker": "us-finance",
+      "type": "summer-internships",
+      "season": "2028",
+      "url": "https://pipersandler.wd501.myworkdayjobs.com/en-US/Piper_Sandler_Careers/jobs?q=2028&source=Trackr&workerSubType=42b5b20ee77f1000d359943f8bac0000&utm_source=Trackr&utm_medium=tracker&utm_campaign=US_Finance_2028",
+      "trackr_url": "https://app.the-trackr.com/us-finance-2028/summer-internships",
+      "opening_date": "2026-12-01T00:00:00.000Z",
+      "closing_date": "2026-12-31T00:00:00.000Z",
+      "opened_at": "2026-12-01T09:00:55.818Z"
+    },
     {
       "id": "wr1o2al27d",
       "company": "Piper Sandler",
@@ -3887,19 +3900,6 @@
       "opening_date": "2026-11-11T00:00:00.000Z",
       "closing_date": "2026-11-30T00:00:00.000Z",
       "opened_at": "2026-11-11T17:10:47.624Z"
-    },
-    {
-      "id": "kfqkirgbkf",
-      "company": "CGI",
-      "name": "Software Engineering Degree Apprenticeship - Manchester Metropolitan University 2027",
-      "tracker": "uk-tech",
-      "type": "pre-university",
-      "season": "2027",
-      "url": "https://cgi.njoyn.com/corp/xweb/xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J1126-0689&BRID=1347474&lang=1&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
-      "trackr_url": "https://app.the-trackr.com/uk-tech/pre-university",
-      "opening_date": "2026-11-11T00:00:00.000Z",
-      "closing_date": null,
-      "opened_at": "2026-11-11T16:55:47.109Z"
     }
   ]
 }
