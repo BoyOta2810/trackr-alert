@@ -1,6 +1,45 @@
 {
-  "updated_at": "2026-12-01T15:15:56.477Z",
+  "updated_at": "2026-12-01T15:20:55.110Z",
   "items": [
+    {
+      "id": "vbjr12de08",
+      "company": "JLL",
+      "name": "Residential Surveying Placement (July 2027 Start)",
+      "tracker": "uk-finance",
+      "type": "industrial-placements",
+      "season": "2027",
+      "url": "https://jll.wd1.myworkdayjobs.com/en-US/jllcareers/job/Residential-Surveying-Placement---London--July-2027-Start-_REQ535050?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027&source=Trackr",
+      "trackr_url": "https://app.the-trackr.com/uk-finance/industrial-placements",
+      "opening_date": "2026-12-01T00:00:00.000Z",
+      "closing_date": "2026-12-24T00:00:00.000Z",
+      "opened_at": "2026-12-01T15:20:55.110Z"
+    },
+    {
+      "id": "cp2a4on6ms",
+      "company": "JLL",
+      "name": "Quantity Surveying Placement (July 2027 Start)",
+      "tracker": "uk-finance",
+      "type": "industrial-placements",
+      "season": "2027",
+      "url": "https://jll.wd1.myworkdayjobs.com/en-US/jllcareers/job/Quantity-Surveying-Placement---London--July-2027-Start-_REQ535055?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027&source=Trackr",
+      "trackr_url": "https://app.the-trackr.com/uk-finance/industrial-placements",
+      "opening_date": "2026-12-01T00:00:00.000Z",
+      "closing_date": "2026-12-24T00:00:00.000Z",
+      "opened_at": "2026-12-01T15:20:55.110Z"
+    },
+    {
+      "id": "1auunz07cf",
+      "company": "JLL",
+      "name": "Building Surveying Placement (July 2027 Start)",
+      "tracker": "uk-finance",
+      "type": "industrial-placements",
+      "season": "2027",
+      "url": "https://jll.wd1.myworkdayjobs.com/en-US/jllcareers/details/Building-Surveying-Intern---Leeds--July-2027-Start-_REQ535033?q=Building+Surveying+Placement&jobFamilyGroup=45ddfa36f2261001377c164c6f390000&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027&source=Trackr",
+      "trackr_url": "https://app.the-trackr.com/uk-finance/industrial-placements",
+      "opening_date": "2026-12-01T00:00:00.000Z",
+      "closing_date": "2026-12-24T00:00:00.000Z",
+      "opened_at": "2026-12-01T15:20:55.110Z"
+    },
     {
       "id": "njh66pwkvk",
       "company": "JLL",
@@ -3861,45 +3900,6 @@
       "opening_date": "2026-11-13T00:00:00.000Z",
       "closing_date": null,
       "opened_at": "2026-11-14T12:45:46.878Z"
-    },
-    {
-      "id": "e0y8d4kb6u",
-      "company": "Texas Capital Bank",
-      "name": "2028 Investment Banking Summer Analyst",
-      "tracker": "us-finance",
-      "type": "summer-internships",
-      "season": "2028",
-      "url": "https://texascapitalbank.wd12.myworkdayjobs.com/en-US/College_Career/job/XMLNAME-2028-IB-Summer-Analyst--for-class-of-2029-_JR106367?utm_source=Trackr&utm_medium=tracker&utm_campaign=US_Finance_2028&source=Trackr",
-      "trackr_url": "https://app.the-trackr.com/us-finance-2028/summer-internships",
-      "opening_date": "2026-11-12T00:00:00.000Z",
-      "closing_date": null,
-      "opened_at": "2026-11-13T17:45:50.568Z"
-    },
-    {
-      "id": "svx4anr7pi",
-      "company": "BMLL",
-      "name": "Internship - Junior Quantitative Analyst",
-      "tracker": "uk-finance",
-      "type": "summer-internships",
-      "season": "2027",
-      "url": "https://apply.workable.com/bmlltech/j/685458148E/?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027",
-      "trackr_url": "https://app.the-trackr.com/uk-finance/summer-internships",
-      "opening_date": "2026-11-13T00:00:00.000Z",
-      "closing_date": "2026-11-19T00:00:00.000Z",
-      "opened_at": "2026-11-13T17:30:47.288Z"
-    },
-    {
-      "id": "lpiuoaabvx",
-      "company": "BGC Group",
-      "name": "2027 Technology Summer Internship Programme - Infrastructure",
-      "tracker": "uk-tech",
-      "type": "summer-internships",
-      "season": "2027",
-      "url": "https://hdow.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/250538/?utm_medium=tracker&utm_source=Trackr&utm_campaign=UK_Tech_2027&iis=Trackr&sType=Trackr",
-      "trackr_url": "https://app.the-trackr.com/uk-tech/summer-internships",
-      "opening_date": "2026-11-13T00:00:00.000Z",
-      "closing_date": null,
-      "opened_at": "2026-11-13T16:30:45.701Z"
     }
   ]
 }
