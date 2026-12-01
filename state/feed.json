@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-01T15:35:49.743Z",
+  "updated_at": "2026-12-01T15:40:49.145Z",
   "items": [
+    {
+      "id": "h50v5gyhho",
+      "company": "OMERS",
+      "name": "Intern, Infrastructure Investments Summer 2027",
+      "tracker": "uk-finance",
+      "type": "summer-internships",
+      "season": "2027",
+      "url": "https://omers.wd3.myworkdayjobs.com/en-US/OMERS_External/job/London-London/Intern--Infrastructure-Investments-Summer-2027_JR-8593?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027&source=Trackr",
+      "trackr_url": "https://app.the-trackr.com/uk-finance/summer-internships",
+      "opening_date": "2026-12-01T00:00:00.000Z",
+      "closing_date": "2027-01-06T00:00:00.000Z",
+      "opened_at": "2026-12-01T15:40:49.145Z"
+    },
     {
       "id": "6wsqdchr9f",
       "company": "Guggenheim Partners",
@@ -3887,19 +3900,6 @@
       "opening_date": "2026-09-23T00:00:00.000Z",
       "closing_date": null,
       "opened_at": "2026-11-14T17:55:45.482Z"
-    },
-    {
-      "id": "grleau53pp",
-      "company": "Balyasny Asset Management",
-      "name": "Catalyst Equities Associate (Summer 2028 Internship)",
-      "tracker": "us-finance",
-      "type": "summer-internships",
-      "season": "2028",
-      "url": "https://bambusdev.my.site.com/s/details?jobReq=Catalyst-Equities-Associate-Summer-Intern-Program--Summer-2028-Internship-_REQ8715&utm_source=Trackr&utm_medium=tracker&utm_campaign=US_Finance_2028",
-      "trackr_url": "https://app.the-trackr.com/us-finance-2028/summer-internships",
-      "opening_date": "2026-11-12T00:00:00.000Z",
-      "closing_date": null,
-      "opened_at": "2026-11-14T12:45:46.878Z"
     }
   ]
 }
