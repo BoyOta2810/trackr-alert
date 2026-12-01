@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-01T18:25:48.846Z",
+  "updated_at": "2026-12-01T18:36:02.150Z",
   "items": [
+    {
+      "id": "kgd6pdph26",
+      "company": "Allspring Global Investments",
+      "name": "2027 NextGen Analyst",
+      "tracker": "us-finance",
+      "type": "full-time-programmes",
+      "season": "2027",
+      "url": "https://careers-allspringglobal.icims.com/jobs/search?ss=1&searchKeyword=%222027+nextgen+analyst%22&searchRelation=keyword_all&utm_source=Trackr&utm_medium=tracker&utm_campaign=US_Finance_2027&iis=Trackr",
+      "trackr_url": "https://app.the-trackr.com/us-finance-2027/full-time-programmes",
+      "opening_date": "2026-12-01T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-01T18:36:02.150Z"
+    },
     {
       "id": "kfveg829xb",
       "company": "Revaia",
@@ -3883,19 +3896,6 @@
       "type": "graduate-programmes",
       "season": "2027",
       "url": "https://careers.sefe.eu/job/Graduate-Finance-%28mfd%29/1577-en_GB?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027",
-      "trackr_url": "https://app.the-trackr.com/uk-finance/graduate-programmes",
-      "opening_date": "2026-11-16T00:00:00.000Z",
-      "closing_date": "2026-12-16T00:00:00.000Z",
-      "opened_at": "2026-11-16T11:50:45.279Z"
-    },
-    {
-      "id": "3iqqgpx02e",
-      "company": "SEFE",
-      "name": "Graduate - Digital Trading",
-      "tracker": "uk-finance",
-      "type": "graduate-programmes",
-      "season": "2027",
-      "url": "https://careers.sefe.eu/job/Graduate-Digital-Trading-%28mfd%29/1572-en_GB?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027",
       "trackr_url": "https://app.the-trackr.com/uk-finance/graduate-programmes",
       "opening_date": "2026-11-16T00:00:00.000Z",
       "closing_date": "2026-12-16T00:00:00.000Z",
