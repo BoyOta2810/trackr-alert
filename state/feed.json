@@ -1,6 +1,32 @@
 {
-  "updated_at": "2026-12-01T14:55:56.837Z",
+  "updated_at": "2026-12-01T15:05:56.640Z",
   "items": [
+    {
+      "id": "ilux89l2ho",
+      "company": "J.P. Morgan",
+      "name": "2028 Investment Banking Summer Analyst",
+      "tracker": "us-finance",
+      "type": "summer-internships",
+      "season": "2028",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs?keyword=%222028+global+investment+banking+summer+analyst+program%22&mode=location&utm_source=Trackr&utm_medium=tracker&utm_campaign=US_Finance_2028&iis=Trackr&sType=Trackr",
+      "trackr_url": "https://app.the-trackr.com/us-finance-2028/summer-internships",
+      "opening_date": "2026-12-01T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-01T15:05:56.640Z"
+    },
+    {
+      "id": "04zdi3vg5w",
+      "company": "Sculptor Capital Management",
+      "name": "Real Estate Intern, Asset Management– Summer 2028",
+      "tracker": "us-finance",
+      "type": "summer-internships",
+      "season": "2028",
+      "url": "https://sculptor.wd12.myworkdayjobs.com/Sculptor_External_Career_Site/job/New-York-NY/Real-Estate-Intern--Asset-Management--Summer-2028_JR1105?utm_source=Trackr&utm_medium=tracker&utm_campaign=US_Finance_2028&source=Trackr",
+      "trackr_url": "https://app.the-trackr.com/us-finance-2028/summer-internships",
+      "opening_date": "2026-12-01T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-01T15:05:56.640Z"
+    },
     {
       "id": "s8x5h5iape",
       "company": "SMBC",
@@ -3874,32 +3900,6 @@
       "opening_date": "2026-11-12T00:00:00.000Z",
       "closing_date": null,
       "opened_at": "2026-11-13T10:45:47.726Z"
-    },
-    {
-      "id": "yz4982ag2b",
-      "company": "Neuberger Berman",
-      "name": "Intern",
-      "tracker": "hong-kong-finance",
-      "type": "off-cycle-internships",
-      "season": "2027",
-      "url": "https://nb.wd1.myworkdayjobs.com/en-US/NBCareers/job/Hong-Kong/Intern_R0012540?utm_source=Trackr&utm_medium=tracker&utm_campaign=Hong_Kong_Finance_2027&source=Trackr",
-      "trackr_url": "https://app.the-trackr.com/hong-kong-finance/off-cycle-internships",
-      "opening_date": "2026-11-13T00:00:00.000Z",
-      "closing_date": null,
-      "opened_at": "2026-11-13T10:10:49.167Z"
-    },
-    {
-      "id": "zecnu8t6mw",
-      "company": "Apple",
-      "name": "Internship - Pro Apps Machine Learning Ecosystem Engineer",
-      "tracker": "uk-tech",
-      "type": "summer-internships",
-      "season": "2027",
-      "url": "https://jobs.apple.com/en-us/details/200694490-2114/internship-pro-apps-machine-learning-ecosystem-engineer?board=17682&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
-      "trackr_url": "https://app.the-trackr.com/uk-tech/summer-internships",
-      "opening_date": "2026-11-12T00:00:00.000Z",
-      "closing_date": null,
-      "opened_at": "2026-11-13T09:50:43.757Z"
     }
   ]
 }
