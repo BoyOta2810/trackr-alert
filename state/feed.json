@@ -1,6 +1,45 @@
 {
-  "updated_at": "2026-12-01T18:15:50.214Z",
+  "updated_at": "2026-12-01T18:20:48.827Z",
   "items": [
+    {
+      "id": "oz28ejnk7o",
+      "company": "Engelhart",
+      "name": "Application Support Intern (sandwich placement year)",
+      "tracker": "uk-tech",
+      "type": "industrial-placements",
+      "season": "2027",
+      "url": "https://job-boards.greenhouse.io/engelhart/jobs/8429192?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027&gh_src=Trackr",
+      "trackr_url": "https://app.the-trackr.com/uk-tech/industrial-placements",
+      "opening_date": "2026-12-01T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-01T18:20:48.827Z"
+    },
+    {
+      "id": "gc6mvcur41",
+      "company": "Engelhart",
+      "name": "Data Engineer Intern (sandwich placement year)",
+      "tracker": "uk-tech",
+      "type": "industrial-placements",
+      "season": "2027",
+      "url": "https://job-boards.greenhouse.io/engelhart/jobs/8430171?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027&gh_src=Trackr",
+      "trackr_url": "https://app.the-trackr.com/uk-tech/industrial-placements",
+      "opening_date": "2026-12-01T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-01T18:20:48.827Z"
+    },
+    {
+      "id": "96ao3zuftf",
+      "company": "Engelhart",
+      "name": "AI & Agentic Platform Intern (sandwich placement year)",
+      "tracker": "uk-tech",
+      "type": "industrial-placements",
+      "season": "2027",
+      "url": "https://job-boards.greenhouse.io/engelhart/jobs/8429849?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027&gh_src=Trackr",
+      "trackr_url": "https://app.the-trackr.com/uk-tech/industrial-placements",
+      "opening_date": "2026-12-01T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-01T18:20:48.827Z"
+    },
     {
       "id": "e2y71hf9hb",
       "company": "Capstone Partners",
@@ -3861,45 +3900,6 @@
       "opening_date": "2026-11-16T00:00:00.000Z",
       "closing_date": null,
       "opened_at": "2026-11-16T10:46:06.185Z"
-    },
-    {
-      "id": "pzlu2l9mp3",
-      "company": "Tikehau Capital",
-      "name": "Internship - Private Debt - January 2027",
-      "tracker": "uk-finance",
-      "type": "off-cycle-internships",
-      "season": "2027",
-      "url": "https://tikehau-capital-career.talentview.io/jobs/2dpgfn?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027",
-      "trackr_url": "https://app.the-trackr.com/uk-finance/off-cycle-internships",
-      "opening_date": "2026-11-16T00:00:00.000Z",
-      "closing_date": null,
-      "opened_at": "2026-11-16T10:41:06.728Z"
-    },
-    {
-      "id": "nsd6tsmhan",
-      "company": "NCR Atleos",
-      "name": "Junior Software Engineer",
-      "tracker": "uk-tech",
-      "type": "graduate-programmes",
-      "season": "2027",
-      "url": "https://ncratleos.wd1.myworkdayjobs.com/en-US/ext_non_usalteos/job/DUNDEE-GBR/Junior-Software-Engineer_R1155200?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027&source=Trackr",
-      "trackr_url": "https://app.the-trackr.com/uk-tech/graduate-programmes",
-      "opening_date": "2026-11-16T00:00:00.000Z",
-      "closing_date": null,
-      "opened_at": "2026-11-16T10:36:08.623Z"
-    },
-    {
-      "id": "qcgiuakn78",
-      "company": "Convex Insurance",
-      "name": "Graduate - Trainee Underwriter Reinsurance, US Casualty",
-      "tracker": "uk-finance",
-      "type": "graduate-programmes",
-      "season": "2027",
-      "url": "https://convexin.pinpointhq.com/en/postings/9fd5433d-e16c-45f9-a207-93780956a654?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027",
-      "trackr_url": "https://app.the-trackr.com/uk-finance/graduate-programmes",
-      "opening_date": "2026-11-16T00:00:00.000Z",
-      "closing_date": "2027-01-03T00:00:00.000Z",
-      "opened_at": "2026-11-16T10:36:08.623Z"
     }
   ]
 }
