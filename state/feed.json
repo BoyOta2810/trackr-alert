@@ -1,6 +1,32 @@
 {
-  "updated_at": "2026-12-02T16:30:49.042Z",
+  "updated_at": "2026-12-02T16:36:01.676Z",
   "items": [
+    {
+      "id": "hgyfofxzz2",
+      "company": "Vitol",
+      "name": "Early Careers 2027 - Technology",
+      "tracker": "uk-tech",
+      "type": "graduate-programmes",
+      "season": "2027",
+      "url": "https://smrtr.io/D6bhM",
+      "trackr_url": "https://app.the-trackr.com/uk-tech/graduate-programmes",
+      "opening_date": "2026-12-02T00:00:00.000Z",
+      "closing_date": "2027-01-03T00:00:00.000Z",
+      "opened_at": "2026-12-02T16:36:01.676Z"
+    },
+    {
+      "id": "n0ykta07tr",
+      "company": "Vitol",
+      "name": "Early Careers 2027 - Commercial Analyst",
+      "tracker": "uk-finance",
+      "type": "graduate-programmes",
+      "season": "2027",
+      "url": "https://smrtr.io/D6bgy",
+      "trackr_url": "https://app.the-trackr.com/uk-finance/graduate-programmes",
+      "opening_date": "2026-12-02T00:00:00.000Z",
+      "closing_date": "2027-01-03T00:00:00.000Z",
+      "opened_at": "2026-12-02T16:36:01.676Z"
+    },
     {
       "id": "auqte514am",
       "company": "Raymond James",
@@ -3874,32 +3900,6 @@
       "opening_date": "2026-11-16T00:00:00.000Z",
       "closing_date": null,
       "opened_at": "2026-11-16T18:00:53.945Z"
-    },
-    {
-      "id": "6mbsldj6ti",
-      "company": "UBS",
-      "name": "2027 Off-Cycle Internship - Global Banking DCM",
-      "tracker": "uk-finance",
-      "type": "off-cycle-internships",
-      "season": "2027",
-      "url": "https://jobs.ubs.com/TGNewUI/Search/Home/HomeWithPreLoad?partnerid=25008&siteid=5176&PageType=JobDetails&jobid=354148&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027#jobDetails=354148_5176",
-      "trackr_url": "https://app.the-trackr.com/uk-finance/off-cycle-internships",
-      "opening_date": "2026-11-16T00:00:00.000Z",
-      "closing_date": "2026-11-30T00:00:00.000Z",
-      "opened_at": "2026-11-16T17:35:44.847Z"
-    },
-    {
-      "id": "7xjjjlagcd",
-      "company": "D11Z. Ventures",
-      "name": "Internship (Investment Team)",
-      "tracker": "germany-finance",
-      "type": "off-cycle-internships",
-      "season": "2027",
-      "url": "https://www.linkedin.com/jobs/view/4489795579/?utm_source=Trackr&utm_medium=tracker&utm_campaign=Germany_Finance_2027",
-      "trackr_url": "https://app.the-trackr.com/germany-finance/off-cycle-internships",
-      "opening_date": "2026-11-16T00:00:00.000Z",
-      "closing_date": null,
-      "opened_at": "2026-11-16T17:30:46.899Z"
     }
   ]
 }
