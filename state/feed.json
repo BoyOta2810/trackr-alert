@@ -1,6 +1,32 @@
 {
-  "updated_at": "2026-12-02T20:40:54.534Z",
+  "updated_at": "2026-12-02T22:30:45.967Z",
   "items": [
+    {
+      "id": "yxqde0tb21",
+      "company": "Amazon",
+      "name": "Data Center Engineering Operations Technician - 2027 Internship, DCEO",
+      "tracker": "uk-engineering",
+      "type": "summer-internships",
+      "season": "2027",
+      "url": "https://www.amazon.jobs/en-gb/jobs/10576974/data-center-engineering-operations-technician-2027-internship-dceo?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Engineering_2027",
+      "trackr_url": "https://app.the-trackr.com/uk-engineering/summer-internships",
+      "opening_date": "2026-12-01T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-02T22:30:45.967Z"
+    },
+    {
+      "id": "rl65ksdt56",
+      "company": "Amazon",
+      "name": "Data Center Infra Engineer - 2027 Internship, Logistics Team",
+      "tracker": "uk-engineering",
+      "type": "summer-internships",
+      "season": "2027",
+      "url": "https://www.amazon.jobs/en-gb/jobs/10576957/data-center-infra-engineer-2027-internship-logistics-team?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Engineering_2027",
+      "trackr_url": "https://app.the-trackr.com/uk-engineering/summer-internships",
+      "opening_date": "2026-12-01T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-02T22:30:45.967Z"
+    },
     {
       "id": "g13b2t2zlv",
       "company": "JLL",
@@ -3874,32 +3900,6 @@
       "opening_date": "2026-10-16T00:00:00.000Z",
       "closing_date": null,
       "opened_at": "2026-11-17T12:06:08.687Z"
-    },
-    {
-      "id": "7nd6blcclw",
-      "company": "Canaccord Genuity",
-      "name": "IB Advisory Off-Cycle Internship Programme 2027",
-      "tracker": "uk-finance",
-      "type": "off-cycle-internships",
-      "season": "2027",
-      "url": "https://canaccordgenuityltd.peoplehr.net/Pages/JobBoard/Opening.aspx?v=924cf136-7f26-441e-b436-311bd0664d40&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027",
-      "trackr_url": "https://app.the-trackr.com/uk-finance/off-cycle-internships",
-      "opening_date": "2026-11-17T00:00:00.000Z",
-      "closing_date": null,
-      "opened_at": "2026-11-17T11:05:45.894Z"
-    },
-    {
-      "id": "lh6mlnq34z",
-      "company": "Gatwick Airport",
-      "name": "Data Analyst Graduate",
-      "tracker": "uk-tech",
-      "type": "graduate-programmes",
-      "season": "2027",
-      "url": "https://jobs.gatwickairport.com/jobs/vacancy/data-analyst-graduate-4799/4825/description/?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
-      "trackr_url": "https://app.the-trackr.com/uk-tech/graduate-programmes",
-      "opening_date": "2026-11-16T00:00:00.000Z",
-      "closing_date": "2026-12-14T00:00:00.000Z",
-      "opened_at": "2026-11-17T10:40:46.458Z"
     }
   ]
 }
