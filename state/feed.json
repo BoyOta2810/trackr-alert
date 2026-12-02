@@ -1,6 +1,32 @@
 {
-  "updated_at": "2026-12-02T16:55:57.315Z",
+  "updated_at": "2026-12-02T19:30:58.094Z",
   "items": [
+    {
+      "id": "mi85d1027p",
+      "company": "Stemtech",
+      "name": "Test Engineer Internship (University Placement Year 2027)",
+      "tracker": "uk-engineering",
+      "type": "industrial-placements",
+      "season": "2027",
+      "url": "https://semtech.wd1.myworkdayjobs.com/en-US/SemtechCareers/job/GBR---Bristol/Test-Engineer-Internship--University-Placement-Year-2027-_REQ3737?Location_Country=29247e57dbaf46fb855b224e03170bc7&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Engineering_2027&source=Trackr",
+      "trackr_url": "https://app.the-trackr.com/uk-engineering/industrial-placements",
+      "opening_date": "2026-11-30T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-02T19:30:58.094Z"
+    },
+    {
+      "id": "5eiqcw0azf",
+      "company": "Stemtech",
+      "name": "Product Engineer Internship (University Placement Year 2027)",
+      "tracker": "uk-engineering",
+      "type": "industrial-placements",
+      "season": "2027",
+      "url": "https://semtech.wd1.myworkdayjobs.com/en-US/SemtechCareers/job/GBR---Bristol/Product-Engineer-Internship--University-Placement-Year-2027-_REQ3724?Location_Country=29247e57dbaf46fb855b224e03170bc7&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Engineering_2027&source=Trackr",
+      "trackr_url": "https://app.the-trackr.com/uk-engineering/industrial-placements",
+      "opening_date": "2026-11-30T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-02T19:30:58.094Z"
+    },
     {
       "id": "rym71n8d70",
       "company": "Citi",
@@ -3874,32 +3900,6 @@
       "opening_date": "2026-11-16T00:00:00.000Z",
       "closing_date": "2027-01-04T00:00:00.000Z",
       "opened_at": "2026-11-16T21:55:49.502Z"
-    },
-    {
-      "id": "gqthn9mcp9",
-      "company": "Cummins",
-      "name": "Placement Student - Engineering. 2nd Release",
-      "tracker": "uk-engineering",
-      "type": "industrial-placements",
-      "season": "2027",
-      "url": "https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs?lastSelectedFacet=AttributeChar2&mode=location&selectedFlexFieldsFacets=%22AttributeChar2%7CStudent+-+Cooperative%2F12+Month+Placement%22&selectedLocationsFacet=300000000440593&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Engineering_2027&iis=Trackr&sType=Trackr",
-      "trackr_url": "https://app.the-trackr.com/uk-engineering/industrial-placements",
-      "opening_date": "2026-11-16T00:00:00.000Z",
-      "closing_date": "2026-11-30T00:00:00.000Z",
-      "opened_at": "2026-11-16T21:53:03.914Z"
-    },
-    {
-      "id": "azua58jeru",
-      "company": "Five Rings",
-      "name": "QT Connect 2027",
-      "tracker": "us-finance",
-      "type": "insight-programs",
-      "season": "2028",
-      "url": "https://job-boards.greenhouse.io/fiveringsllc/jobs/5473043008?gh_src=Trackr&utm_source=Trackr&utm_medium=tracker&utm_campaign=US_Finance_2028",
-      "trackr_url": "https://app.the-trackr.com/us-finance-2028/insight-programs",
-      "opening_date": "2026-11-16T00:00:00.000Z",
-      "closing_date": "2027-01-04T00:00:00.000Z",
-      "opened_at": "2026-11-16T19:10:48.318Z"
     }
   ]
 }
