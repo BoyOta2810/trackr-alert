@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-02T09:10:46.220Z",
+  "updated_at": "2026-12-02T09:15:45.391Z",
   "items": [
+    {
+      "id": "qqg6tu4qht",
+      "company": "IMC Trading",
+      "name": "2027 Launchpad Quant Trading Program",
+      "tracker": "us-finance",
+      "type": "insight-programs",
+      "season": "2028",
+      "url": "https://job-boards.eu.greenhouse.io/imc/jobs/5040483101?utm_source=Trackr&utm_medium=tracker&utm_campaign=US_Finance_2028&gh_src=Trackr",
+      "trackr_url": "https://app.the-trackr.com/us-finance-2028/insight-programs",
+      "opening_date": "2026-12-02T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-02T09:15:45.391Z"
+    },
     {
       "id": "w566s4l21g",
       "company": "HSBC",
@@ -3887,19 +3900,6 @@
       "opening_date": "2026-11-16T00:00:00.000Z",
       "closing_date": "2027-01-08T00:00:00.000Z",
       "opened_at": "2026-11-16T12:56:06.839Z"
-    },
-    {
-      "id": "xhm09m7gos",
-      "company": "SEFE",
-      "name": "Graduate - IT Infrastructure",
-      "tracker": "uk-tech",
-      "type": "graduate-programmes",
-      "season": "2027",
-      "url": "https://careers.sefe.eu/job/Graduate-IT-Infrastructure-%28mfd%29/1567-en_GB?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
-      "trackr_url": "https://app.the-trackr.com/uk-tech/graduate-programmes",
-      "opening_date": "2026-11-16T00:00:00.000Z",
-      "closing_date": "2026-12-16T00:00:00.000Z",
-      "opened_at": "2026-11-16T11:50:45.279Z"
     }
   ]
 }
