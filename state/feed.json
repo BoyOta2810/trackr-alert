@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-02T19:36:05.391Z",
+  "updated_at": "2026-12-02T20:21:07.117Z",
   "items": [
+    {
+      "id": "84fdhtzcmg",
+      "company": "Transport for London",
+      "name": "Engineering Apprenticeship",
+      "tracker": "uk-engineering",
+      "type": "apprenticeships",
+      "season": "2027",
+      "url": "https://london-gov.jobs2web.com/tfl/search/?createNewAlert=false&q=apprentice&optionsFacetsDD_dept=&optionsFacetsDD_shifttype=&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Engineering_2027",
+      "trackr_url": "https://app.the-trackr.com/uk-engineering/apprenticeships",
+      "opening_date": "2026-12-01T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-02T20:21:07.117Z"
+    },
     {
       "id": "yozsyz8l0d",
       "company": "Amentum",
@@ -3884,19 +3897,6 @@
       "season": "2027",
       "url": "https://jobs.ashbyhq.com/instil/5d2b8cc5-1276-4993-a407-ed502cd79fc8?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
       "trackr_url": "https://app.the-trackr.com/uk-tech/graduate-programmes",
-      "opening_date": "2026-11-17T00:00:00.000Z",
-      "closing_date": "2026-12-11T00:00:00.000Z",
-      "opened_at": "2026-11-17T10:20:47.827Z"
-    },
-    {
-      "id": "0vadjwumfv",
-      "company": "Instil Software",
-      "name": "Placement Agentic Software Engineer - 2027",
-      "tracker": "uk-tech",
-      "type": "industrial-placements",
-      "season": "2027",
-      "url": "https://jobs.ashbyhq.com/instil/b1be07e8-60de-432c-82ff-6ffb220ce563?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
-      "trackr_url": "https://app.the-trackr.com/uk-tech/industrial-placements",
       "opening_date": "2026-11-17T00:00:00.000Z",
       "closing_date": "2026-12-11T00:00:00.000Z",
       "opened_at": "2026-11-17T10:20:47.827Z"
