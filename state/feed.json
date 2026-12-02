@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-02T15:00:48.447Z",
+  "updated_at": "2026-12-02T16:30:49.042Z",
   "items": [
+    {
+      "id": "auqte514am",
+      "company": "Raymond James",
+      "name": "Internship - Investment Banking",
+      "tracker": "france-finance",
+      "type": "off-cycle-internships",
+      "season": "2027",
+      "url": "https://www.welcometothejungle.com/en/companies/raymond-james/jobs/internship-investment-banking_paris_RJCFS_54mq0rx?utm_source=Trackr&utm_medium=tracker&utm_campaign=France_Finance_2027",
+      "trackr_url": "https://app.the-trackr.com/france-finance/off-cycle-internships",
+      "opening_date": "2026-11-26T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-02T16:30:49.042Z"
+    },
     {
       "id": "fsh2jndrjp",
       "company": "Deliveroo",
@@ -3884,19 +3897,6 @@
       "season": "2027",
       "url": "https://www.linkedin.com/jobs/view/4489795579/?utm_source=Trackr&utm_medium=tracker&utm_campaign=Germany_Finance_2027",
       "trackr_url": "https://app.the-trackr.com/germany-finance/off-cycle-internships",
-      "opening_date": "2026-11-16T00:00:00.000Z",
-      "closing_date": null,
-      "opened_at": "2026-11-16T17:30:46.899Z"
-    },
-    {
-      "id": "rvrbh9ocvu",
-      "company": "Fidelity International",
-      "name": "Real Estate Transactions Intern Programme 2027",
-      "tracker": "france-finance",
-      "type": "off-cycle-internships",
-      "season": "2027",
-      "url": "https://fidelityinternational.tal.net/vx/lang-en-GB/mobile-0/brand-5/candidate/so/pm/1/pl/1/opp/1453-Real-Estate-Transactions-Intern-Programme-2027-Paris/en-GB?utm_source=Trackr&utm_medium=tracker&utm_campaign=France_Finance_2027",
-      "trackr_url": "https://app.the-trackr.com/france-finance/off-cycle-internships",
       "opening_date": "2026-11-16T00:00:00.000Z",
       "closing_date": null,
       "opened_at": "2026-11-16T17:30:46.899Z"
