@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-02T16:50:59.228Z",
+  "updated_at": "2026-12-02T16:55:57.315Z",
   "items": [
+    {
+      "id": "rym71n8d70",
+      "company": "Citi",
+      "name": "Investment Banking, Summer Analyst, 2028",
+      "tracker": "us-finance",
+      "type": "summer-internships",
+      "season": "2028",
+      "url": "https://citi.wd5.myworkdayjobs.com/2/jobs?q=2028&Country_and_Jurisdiction=bc33aa3152ec42d4995f4791a106ed09&utm_source=Trackr&utm_medium=tracker&utm_campaign=US_Finance_2028&source=Trackr",
+      "trackr_url": "https://app.the-trackr.com/us-finance-2028/summer-internships",
+      "opening_date": "2026-12-02T00:00:00.000Z",
+      "closing_date": "2027-02-01T00:00:00.000Z",
+      "opened_at": "2026-12-02T16:55:57.315Z"
+    },
     {
       "id": "epvsz904ov",
       "company": "Legal & General",
@@ -3887,19 +3900,6 @@
       "opening_date": "2026-11-16T00:00:00.000Z",
       "closing_date": "2027-01-04T00:00:00.000Z",
       "opened_at": "2026-11-16T19:10:48.318Z"
-    },
-    {
-      "id": "li06lij8u1",
-      "company": "Five Rings",
-      "name": "QT Connect 2027",
-      "tracker": "uk-finance",
-      "type": "spring-weeks",
-      "season": "2027",
-      "url": "https://job-boards.greenhouse.io/fiveringsllc/jobs/5473153008?gh_src=Trackr&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027",
-      "trackr_url": "https://app.the-trackr.com/uk-finance/spring-weeks",
-      "opening_date": "2026-11-16T00:00:00.000Z",
-      "closing_date": "2027-01-18T00:00:00.000Z",
-      "opened_at": "2026-11-16T19:05:59.192Z"
     }
   ]
 }
