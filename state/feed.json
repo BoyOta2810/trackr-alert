@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-02T10:16:00.230Z",
+  "updated_at": "2026-12-02T11:05:56.328Z",
   "items": [
+    {
+      "id": "v3dfnyrvp9",
+      "company": "Vertiv",
+      "name": "Placement Student - Software Engineering",
+      "tracker": "uk-tech",
+      "type": "industrial-placements",
+      "season": "2027",
+      "url": "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20284865/?utm_medium=tracker&utm_source=Trackr&utm_campaign=UK_Tech_2027&iis=Trackr&sType=Trackr",
+      "trackr_url": "https://app.the-trackr.com/uk-tech/industrial-placements",
+      "opening_date": "2026-12-02T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-02T11:05:56.328Z"
+    },
     {
       "id": "ponu7ojhbf",
       "company": "MUFG",
@@ -3887,19 +3900,6 @@
       "opening_date": "2026-11-16T00:00:00.000Z",
       "closing_date": "2026-11-30T00:00:00.000Z",
       "opened_at": "2026-11-16T15:25:53.367Z"
-    },
-    {
-      "id": "hd7b4setiy",
-      "company": "MBDA",
-      "name": "Software Work Experience Bristol - 2027",
-      "tracker": "uk-tech",
-      "type": "pre-university",
-      "season": "2027",
-      "url": "https://mbda.wd3.myworkdayjobs.com/en-US/MBDA-UK/job/Bristol/Software-Work-Experience-Bristol---2027_R40569?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027&source=Trackr",
-      "trackr_url": "https://app.the-trackr.com/uk-tech/pre-university",
-      "opening_date": "2026-11-16T00:00:00.000Z",
-      "closing_date": "2026-12-16T00:00:00.000Z",
-      "opened_at": "2026-11-16T15:15:45.551Z"
     }
   ]
 }
