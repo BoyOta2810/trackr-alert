@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-02T13:25:44.107Z",
+  "updated_at": "2026-12-02T15:00:48.447Z",
   "items": [
+    {
+      "id": "fsh2jndrjp",
+      "company": "Deliveroo",
+      "name": "Software Engineering Summer Internship 2027",
+      "tracker": "uk-tech",
+      "type": "summer-internships",
+      "season": "2027",
+      "url": "https://job-boards.greenhouse.io/deliveroo/jobs/8398982?gh_src=Trackr&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
+      "trackr_url": "https://app.the-trackr.com/uk-tech/summer-internships",
+      "opening_date": "2026-12-02T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-02T15:00:48.447Z"
+    },
     {
       "id": "86do5909wm",
       "company": "Mubadala Capital",
@@ -3887,19 +3900,6 @@
       "opening_date": "2026-11-16T00:00:00.000Z",
       "closing_date": null,
       "opened_at": "2026-11-16T17:30:46.899Z"
-    },
-    {
-      "id": "sjyshzvoue",
-      "company": "Mediobanca",
-      "name": "Markets Strategy Internship – European Rates",
-      "tracker": "uk-finance",
-      "type": "off-cycle-internships",
-      "season": "2027",
-      "url": "https://mediobanca.intervieweb.it/jobs/markets-strategy-internship-european-rates-london-office-2347/en/?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027",
-      "trackr_url": "https://app.the-trackr.com/uk-finance/off-cycle-internships",
-      "opening_date": "2026-11-16T00:00:00.000Z",
-      "closing_date": null,
-      "opened_at": "2026-11-16T16:55:45.482Z"
     }
   ]
 }
