@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-02T16:36:01.676Z",
+  "updated_at": "2026-12-02T16:50:59.228Z",
   "items": [
+    {
+      "id": "epvsz904ov",
+      "company": "Legal & General",
+      "name": "Graduate - Investment Programme - 2027",
+      "tracker": "uk-finance",
+      "type": "graduate-programmes",
+      "season": "2027",
+      "url": "https://careers.legalandgeneral.com/job/graduate-investment-programme-london-2027-in-london-jid-9448?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027",
+      "trackr_url": "https://app.the-trackr.com/uk-finance/graduate-programmes",
+      "opening_date": "2026-12-02T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-02T16:50:59.228Z"
+    },
     {
       "id": "hgyfofxzz2",
       "company": "Vitol",
@@ -3887,19 +3900,6 @@
       "opening_date": "2026-11-16T00:00:00.000Z",
       "closing_date": "2027-01-18T00:00:00.000Z",
       "opened_at": "2026-11-16T19:05:59.192Z"
-    },
-    {
-      "id": "2aw7r22n6r",
-      "company": "Bloomberg",
-      "name": "2027 Apprenticeship: Data Science Level 6",
-      "tracker": "uk-tech",
-      "type": "pre-university",
-      "season": "2027",
-      "url": "https://bloomberg.avature.net/careers/Private?jobId=44992&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027&source=Trackr#",
-      "trackr_url": "https://app.the-trackr.com/uk-tech/pre-university",
-      "opening_date": "2026-11-16T00:00:00.000Z",
-      "closing_date": null,
-      "opened_at": "2026-11-16T18:00:53.945Z"
     }
   ]
 }
