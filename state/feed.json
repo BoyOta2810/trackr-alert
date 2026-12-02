@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-01T18:46:26.765Z",
+  "updated_at": "2026-12-02T09:00:58.820Z",
   "items": [
+    {
+      "id": "ofgl8hi4fk",
+      "company": "Voya Investment Management",
+      "name": "2027 Summer Student",
+      "tracker": "us-finance",
+      "type": "summer-internships",
+      "season": "2027",
+      "url": "https://godirect.wd5.myworkdayjobs.com/en-US/voya_jobs/details/Summer-Student---Insurance-Solutions_JR0033398?q=%22summer+student%22&Codes=lkdin&utm_source=Trackr&utm_medium=tracker&utm_campaign=US_Finance_2027&source=Trackr",
+      "trackr_url": "https://app.the-trackr.com/us-finance-2027/summer-internships",
+      "opening_date": "2026-11-30T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-02T09:00:58.820Z"
+    },
     {
       "id": "3ng20x7o1d",
       "company": "Solomon Partners",
@@ -3883,19 +3896,6 @@
       "type": "graduate-programmes",
       "season": "2027",
       "url": "https://careers.sefe.eu/search/?q=%22graduate+-+risk%22&locationsearch=&searchResultView=LIST&pageNumber=0&facetFilters=%7B%22mfield2%22%3A%5B%22Audit%2C+Accounting+%26+Finance%22%5D%7D&sortBy=&markerViewed=&carouselIndex=&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027",
-      "trackr_url": "https://app.the-trackr.com/uk-finance/graduate-programmes",
-      "opening_date": "2026-11-16T00:00:00.000Z",
-      "closing_date": "2026-12-16T00:00:00.000Z",
-      "opened_at": "2026-11-16T11:50:45.279Z"
-    },
-    {
-      "id": "j2and7higd",
-      "company": "SEFE",
-      "name": "Graduate - Structured Quant",
-      "tracker": "uk-finance",
-      "type": "graduate-programmes",
-      "season": "2027",
-      "url": "https://careers.sefe.eu/job/Graduate-Structured-Quant-%28mfd%29/1573-en_GB?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027",
       "trackr_url": "https://app.the-trackr.com/uk-finance/graduate-programmes",
       "opening_date": "2026-11-16T00:00:00.000Z",
       "closing_date": "2026-12-16T00:00:00.000Z",
