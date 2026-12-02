@@ -1,6 +1,58 @@
 {
-  "updated_at": "2026-12-02T19:30:58.094Z",
+  "updated_at": "2026-12-02T19:36:05.391Z",
   "items": [
+    {
+      "id": "yozsyz8l0d",
+      "company": "Amentum",
+      "name": "Graduate Engineer 2027",
+      "tracker": "uk-engineering",
+      "type": "graduate-programmes",
+      "season": "2027",
+      "url": "https://www.amentumcareers.com/jobs/search?page=1&country_codes%5B%5D=GB&query=Graduate&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Engineering_2027",
+      "trackr_url": "https://app.the-trackr.com/uk-engineering/graduate-programmes",
+      "opening_date": "2026-12-01T00:00:00.000Z",
+      "closing_date": "2026-12-15T00:00:00.000Z",
+      "opened_at": "2026-12-02T19:36:05.391Z"
+    },
+    {
+      "id": "sx35o8edm7",
+      "company": "Roxel",
+      "name": "ROXUK00200 Safety, Health and Environmental Graduate",
+      "tracker": "uk-engineering",
+      "type": "graduate-programmes",
+      "season": "2027",
+      "url": "https://www.roxelgroup.com/en/roxuk00200-safety-health-and-enviromental-graduate/?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Engineering_2027",
+      "trackr_url": "https://app.the-trackr.com/uk-engineering/graduate-programmes",
+      "opening_date": "2026-12-01T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-02T19:36:05.391Z"
+    },
+    {
+      "id": "l8eimyagpf",
+      "company": "Roxel",
+      "name": "ROXUK00197 Manufacturing Engineering Graduate",
+      "tracker": "uk-engineering",
+      "type": "graduate-programmes",
+      "season": "2027",
+      "url": "https://www.roxelgroup.com/en/roxuk00197-manufacturing-graduate/?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Engineering_2027",
+      "trackr_url": "https://app.the-trackr.com/uk-engineering/graduate-programmes",
+      "opening_date": "2026-12-01T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-02T19:36:05.391Z"
+    },
+    {
+      "id": "0k4uw20thq",
+      "company": "Roxel",
+      "name": "ROXUK00196 Engineering Graduate",
+      "tracker": "uk-engineering",
+      "type": "graduate-programmes",
+      "season": "2027",
+      "url": "https://www.roxelgroup.com/en/roxuk00196-engineering-graduate/?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Engineering_2027",
+      "trackr_url": "https://app.the-trackr.com/uk-engineering/graduate-programmes",
+      "opening_date": "2026-12-01T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-02T19:36:05.391Z"
+    },
     {
       "id": "mi85d1027p",
       "company": "Stemtech",
@@ -3848,58 +3900,6 @@
       "opening_date": "2026-11-17T00:00:00.000Z",
       "closing_date": "2026-12-11T00:00:00.000Z",
       "opened_at": "2026-11-17T10:20:47.827Z"
-    },
-    {
-      "id": "wf9xd2juz3",
-      "company": "CME Group",
-      "name": "Data Analytics Summer Internship",
-      "tracker": "uk-tech",
-      "type": "summer-internships",
-      "season": "2027",
-      "url": "https://cmegroup.wd1.myworkdayjobs.com/en-US/cme_careers/job/Data-Analytics-Summer-Internship_35048-1?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027&source=Trackr",
-      "trackr_url": "https://app.the-trackr.com/uk-tech/summer-internships",
-      "opening_date": "2026-11-16T00:00:00.000Z",
-      "closing_date": null,
-      "opened_at": "2026-11-17T10:20:47.827Z"
-    },
-    {
-      "id": "xbrrlaed44",
-      "company": "AtkinsRéalis",
-      "name": "Degree Apprenticeship - Engineering",
-      "tracker": "uk-engineering",
-      "type": "apprenticeships",
-      "season": "2027",
-      "url": "https://atkinsrealis.groupgti.com/VacancyPosting/Search?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Engineering_2027#!/?facet_field=facetstring_VacancyDetail_Programme_Text:Apprentices",
-      "trackr_url": "https://app.the-trackr.com/uk-engineering/apprenticeships",
-      "opening_date": "2026-11-16T00:00:00.000Z",
-      "closing_date": "2027-02-25T00:00:00.000Z",
-      "opened_at": "2026-11-16T22:00:50.614Z"
-    },
-    {
-      "id": "oxwjp31x6n",
-      "company": "MBDA",
-      "name": "Engineer Undergraduate Placement 2027. 2nd Release",
-      "tracker": "uk-engineering",
-      "type": "industrial-placements",
-      "season": "2027",
-      "url": "https://mbda.wd3.myworkdayjobs.com/en-US/MBDA-UK/jobs?q=undergraduate&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Engineering_2027&source=Trackr",
-      "trackr_url": "https://app.the-trackr.com/uk-engineering/industrial-placements",
-      "opening_date": "2026-11-16T00:00:00.000Z",
-      "closing_date": "2027-01-04T00:00:00.000Z",
-      "opened_at": "2026-11-16T22:00:50.614Z"
-    },
-    {
-      "id": "kc816otzdc",
-      "company": "MBDA",
-      "name": "Summer Placement 2027. 2nd Release",
-      "tracker": "uk-engineering",
-      "type": "summer-internships",
-      "season": "2027",
-      "url": "http://summer%20placement%202027.%201st%20release/?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Engineering_2027",
-      "trackr_url": "https://app.the-trackr.com/uk-engineering/summer-internships",
-      "opening_date": "2026-11-16T00:00:00.000Z",
-      "closing_date": "2027-01-04T00:00:00.000Z",
-      "opened_at": "2026-11-16T21:55:49.502Z"
     }
   ]
 }
