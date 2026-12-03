@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-03T10:50:54.688Z",
+  "updated_at": "2026-12-03T12:10:50.905Z",
   "items": [
+    {
+      "id": "9flv5wurkq",
+      "company": "Legal & General",
+      "name": "Graduate - Responsible Investment Programme - 2027",
+      "tracker": "uk-finance",
+      "type": "graduate-programmes",
+      "season": "2027",
+      "url": "https://careers.legalandgeneral.com/job/graduate-responsible-investment-programme-london-2027-in-london-jid-9449?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027",
+      "trackr_url": "https://app.the-trackr.com/uk-finance/graduate-programmes",
+      "opening_date": "2026-12-03T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-03T12:10:50.905Z"
+    },
     {
       "id": "wl8f5r9g7r",
       "company": "MI5, MI6 and GCHQ",
@@ -3887,19 +3900,6 @@
       "opening_date": "2026-11-17T00:00:00.000Z",
       "closing_date": null,
       "opened_at": "2026-11-17T14:31:00.006Z"
-    },
-    {
-      "id": "wls47hgwjg",
-      "company": "Reply",
-      "name": "2027 Graduate Programme",
-      "tracker": "uk-tech",
-      "type": "graduate-programmes",
-      "season": "2027",
-      "url": "https://career012.successfactors.eu/career?company=C0004534147P&career_ns=job_listing_summary&navBarLevel=JOB_SEARCH&_s.crb=UwS9vpl2SucQ2djIU0bSnCtLd9KjKb%2FhRnwUwVhuaJ4%3D&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
-      "trackr_url": "https://app.the-trackr.com/uk-tech/graduate-programmes",
-      "opening_date": "2026-10-05T00:00:00.000Z",
-      "closing_date": null,
-      "opened_at": "2026-11-17T13:20:45.553Z"
     }
   ]
 }
