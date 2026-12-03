@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-03T12:10:50.905Z",
+  "updated_at": "2026-12-03T19:11:04.506Z",
   "items": [
+    {
+      "id": "2kl9avm0ii",
+      "company": "J.P. Morgan",
+      "name": "2027 Corporate Banking - Mid-Cap - Off-Cycle Internship Program",
+      "tracker": "france-finance",
+      "type": "off-cycle-internships",
+      "season": "2027",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210742431?utm_source=Trackr&utm_medium=tracker&utm_campaign=France_Finance_2027&iis=Trackr&sType=Trackr",
+      "trackr_url": "https://app.the-trackr.com/france-finance/off-cycle-internships",
+      "opening_date": "2026-12-03T00:00:00.000Z",
+      "closing_date": "2026-12-11T00:00:00.000Z",
+      "opened_at": "2026-12-03T19:11:04.506Z"
+    },
     {
       "id": "9flv5wurkq",
       "company": "Legal & General",
@@ -3887,19 +3900,6 @@
       "opening_date": "2026-11-18T00:00:00.000Z",
       "closing_date": null,
       "opened_at": "2026-11-18T08:56:01.601Z"
-    },
-    {
-      "id": "ifg1enmhh9",
-      "company": "Southern Water",
-      "name": "Digital, Data & Technology - Graduate Development Programme",
-      "tracker": "uk-tech",
-      "type": "graduate-programmes",
-      "season": "2027",
-      "url": "https://southernwaterearlycareers.teamtailor.com/jobs/8688568-digital-data-technology-graduate-development-programme?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
-      "trackr_url": "https://app.the-trackr.com/uk-tech/graduate-programmes",
-      "opening_date": "2026-11-17T00:00:00.000Z",
-      "closing_date": null,
-      "opened_at": "2026-11-17T14:31:00.006Z"
     }
   ]
 }
