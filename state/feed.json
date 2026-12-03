@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-03T23:30:45.875Z",
+  "updated_at": "2026-12-03T23:35:47.733Z",
   "items": [
+    {
+      "id": "p2rdpzjtfc",
+      "company": "T-Mobile",
+      "name": "Summer 2027 Software Engineering Internship",
+      "tracker": "us-tech",
+      "type": "summer-internships",
+      "season": "2027",
+      "url": "https://careers.t-mobile.com/summer-2027-software-engineering-internship/job/52924718EB16CC1D9C09DF10BBFB4360?source=Trackr&codes=INT-LinkedIn&utm_source=Trackr&utm_medium=tracker&utm_campaign=US_Tech_2027",
+      "trackr_url": "https://app.the-trackr.com/us-tech/summer-internships",
+      "opening_date": "2026-12-02T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-03T23:35:47.733Z"
+    },
     {
       "id": "v1pj5hy54o",
       "company": "Valeo Financial Advisors",
@@ -3887,19 +3900,6 @@
       "opening_date": "2026-11-18T00:00:00.000Z",
       "closing_date": null,
       "opened_at": "2026-11-18T21:05:44.987Z"
-    },
-    {
-      "id": "t0z4i9o1xr",
-      "company": "Morgan Properties",
-      "name": "2027 Acquisitions & Investment Summer Analyst",
-      "tracker": "us-finance",
-      "type": "summer-internships",
-      "season": "2027",
-      "url": "https://jobs.dayforcehcm.com/en-US/morganprop/confidential/jobs/22746?utm_source=Trackr&utm_medium=tracker&utm_campaign=US_Finance_2027",
-      "trackr_url": "https://app.the-trackr.com/us-finance-2027/summer-internships",
-      "opening_date": "2026-11-17T00:00:00.000Z",
-      "closing_date": null,
-      "opened_at": "2026-11-18T11:01:04.689Z"
     }
   ]
 }
