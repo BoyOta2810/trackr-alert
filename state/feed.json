@@ -1,6 +1,32 @@
 {
-  "updated_at": "2026-12-03T09:35:47.869Z",
+  "updated_at": "2026-12-03T10:25:54.423Z",
   "items": [
+    {
+      "id": "p4nd5m6xsb",
+      "company": "Midsummer Energy",
+      "name": "Graduate Software Design Engineer",
+      "tracker": "uk-tech",
+      "type": "graduate-programmes",
+      "season": "2027",
+      "url": "https://midsummerwholesale.co.uk/graduate-software-design-engineer?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
+      "trackr_url": "https://app.the-trackr.com/uk-tech/graduate-programmes",
+      "opening_date": "2026-12-03T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-03T10:25:54.423Z"
+    },
+    {
+      "id": "l0iv30fs6j",
+      "company": "Midsummer Energy",
+      "name": "Graduate Software Developer",
+      "tracker": "uk-tech",
+      "type": "graduate-programmes",
+      "season": "2027",
+      "url": "https://midsummerwholesale.co.uk/graduate-software-developer-2027?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
+      "trackr_url": "https://app.the-trackr.com/uk-tech/graduate-programmes",
+      "opening_date": "2026-12-03T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-03T10:25:54.423Z"
+    },
     {
       "id": "g7b37hubn3",
       "company": "Transport for London",
@@ -3871,32 +3897,6 @@
       "season": "2027",
       "url": "https://aveva.wd3.myworkdayjobs.com/en-US/AVEVA_careers/job/Software-Developer-Graduate---UK_R015080-1?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027&source=Trackr",
       "trackr_url": "https://app.the-trackr.com/uk-tech/graduate-programmes",
-      "opening_date": "2026-11-17T00:00:00.000Z",
-      "closing_date": "2026-12-31T00:00:00.000Z",
-      "opened_at": "2026-11-17T13:15:49.539Z"
-    },
-    {
-      "id": "7ny7y5n0tq",
-      "company": "AVEVA",
-      "name": "Cloud Operations & Infrastructure Graduate",
-      "tracker": "uk-tech",
-      "type": "graduate-programmes",
-      "season": "2027",
-      "url": "https://aveva.wd3.myworkdayjobs.com/en-US/AVEVA_careers/job/Cloud-Operations---Infrastructure-Graduate---Derry_R015076?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027&source=Trackr",
-      "trackr_url": "https://app.the-trackr.com/uk-tech/graduate-programmes",
-      "opening_date": "2026-11-17T00:00:00.000Z",
-      "closing_date": "2026-12-31T00:00:00.000Z",
-      "opened_at": "2026-11-17T13:15:49.539Z"
-    },
-    {
-      "id": "qvefartzmq",
-      "company": "AVEVA",
-      "name": "Software Developer Intern",
-      "tracker": "uk-tech",
-      "type": "summer-internships",
-      "season": "2027",
-      "url": "https://aveva.wd3.myworkdayjobs.com/en-US/AVEVA_careers/job/Cambridge-United-Kingdom/Software-Developer-Intern---UK_R015082?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027&source=Trackr",
-      "trackr_url": "https://app.the-trackr.com/uk-tech/summer-internships",
       "opening_date": "2026-11-17T00:00:00.000Z",
       "closing_date": "2026-12-31T00:00:00.000Z",
       "opened_at": "2026-11-17T13:15:49.539Z"
