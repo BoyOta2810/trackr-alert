@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-03T23:35:47.733Z",
+  "updated_at": "2026-12-03T23:40:45.207Z",
   "items": [
+    {
+      "id": "jo1cosa9io",
+      "company": "First Analysis",
+      "name": "Investment Banking / Venture Capital Intern Summer 2027",
+      "tracker": "us-finance",
+      "type": "summer-internships",
+      "season": "2027",
+      "url": "https://apply.workable.com/first-analysis/j/E00CB4D5A0/?utm_source=Trackr&utm_medium=tracker&utm_campaign=US_Finance_2027",
+      "trackr_url": "https://app.the-trackr.com/us-finance-2027/summer-internships",
+      "opening_date": "2026-12-03T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-03T23:40:45.207Z"
+    },
     {
       "id": "p2rdpzjtfc",
       "company": "T-Mobile",
@@ -3884,19 +3897,6 @@
       "season": "2028",
       "url": "https://job-boards.greenhouse.io/uvimco/jobs/5486467008?utm_source=Trackr&utm_medium=tracker&utm_campaign=US_Finance_2028&gh_src=Trackr",
       "trackr_url": "https://app.the-trackr.com/us-finance-2028/summer-internships",
-      "opening_date": "2026-11-18T00:00:00.000Z",
-      "closing_date": null,
-      "opened_at": "2026-11-18T21:05:44.987Z"
-    },
-    {
-      "id": "3p96ymfw33",
-      "company": "Evercore",
-      "name": "Off-Cycle Internship Programme – Private Capital Advisory – LP Advisory",
-      "tracker": "uk-finance",
-      "type": "off-cycle-internships",
-      "season": "2027",
-      "url": "https://jobs.smartrecruiters.com/Wiser/744000162283414-off-cycle-internship-programme-private-capital-advisory-lp-advisory-evercore?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027&trid=Trackr&dcr_ci=Trackr",
-      "trackr_url": "https://app.the-trackr.com/uk-finance/off-cycle-internships",
       "opening_date": "2026-11-18T00:00:00.000Z",
       "closing_date": null,
       "opened_at": "2026-11-18T21:05:44.987Z"
