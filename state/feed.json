@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-03T10:25:54.423Z",
+  "updated_at": "2026-12-03T10:50:54.688Z",
   "items": [
+    {
+      "id": "wl8f5r9g7r",
+      "company": "MI5, MI6 and GCHQ",
+      "name": "Technology Graduate Development Programme",
+      "tracker": "uk-tech",
+      "type": "graduate-programmes",
+      "season": "2027",
+      "url": "https://recruitmentservices.applicationtrack.com/vx/lang-en-GB/mobile-0/appcentre-2/brand-6/user-4597189/xf-74f0c9ae74e5/candidate/so/pm/1/pl/5/opp/3895-Technology-Graduate-Development-Programme-with-MI6-Ref-3895/en-GB?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
+      "trackr_url": "https://app.the-trackr.com/uk-tech/graduate-programmes",
+      "opening_date": "2026-12-03T00:00:00.000Z",
+      "closing_date": "2026-12-10T00:00:00.000Z",
+      "opened_at": "2026-12-03T10:50:54.688Z"
+    },
     {
       "id": "p4nd5m6xsb",
       "company": "Midsummer Energy",
@@ -3887,19 +3900,6 @@
       "opening_date": "2026-10-05T00:00:00.000Z",
       "closing_date": null,
       "opened_at": "2026-11-17T13:20:45.553Z"
-    },
-    {
-      "id": "p2tfiak64s",
-      "company": "AVEVA",
-      "name": "Software Developer Graduate",
-      "tracker": "uk-tech",
-      "type": "graduate-programmes",
-      "season": "2027",
-      "url": "https://aveva.wd3.myworkdayjobs.com/en-US/AVEVA_careers/job/Software-Developer-Graduate---UK_R015080-1?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027&source=Trackr",
-      "trackr_url": "https://app.the-trackr.com/uk-tech/graduate-programmes",
-      "opening_date": "2026-11-17T00:00:00.000Z",
-      "closing_date": "2026-12-31T00:00:00.000Z",
-      "opened_at": "2026-11-17T13:15:49.539Z"
     }
   ]
 }
