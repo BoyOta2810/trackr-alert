@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-02T22:35:46.348Z",
+  "updated_at": "2026-12-03T09:30:52.019Z",
   "items": [
+    {
+      "id": "xdmxuymg8n",
+      "company": "Transport for London",
+      "name": "Software Testing Level 4 Apprenticeship",
+      "tracker": "uk-tech",
+      "type": "pre-university",
+      "season": "2027",
+      "url": "https://london-gov.jobs2web.com/tfl/job/London-Hybrid-Software-Testing-Level-4-Apprenticeship/1379249055/?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
+      "trackr_url": "https://app.the-trackr.com/uk-tech/pre-university",
+      "opening_date": "2026-12-01T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-03T09:30:52.019Z"
+    },
     {
       "id": "k1ycznovaw",
       "company": "Moelis & Co",
@@ -3887,19 +3900,6 @@
       "opening_date": "2026-08-29T00:00:00.000Z",
       "closing_date": null,
       "opened_at": "2026-11-17T13:15:49.539Z"
-    },
-    {
-      "id": "zhl0k9m66v",
-      "company": "St James's Place",
-      "name": "Data Engineering and Analytics Apprentice",
-      "tracker": "uk-tech",
-      "type": "pre-university",
-      "season": "2027",
-      "url": "https://clientsites.sanctuarygraduates.co.uk/sjp2026/roles/620905?source=Trackr&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
-      "trackr_url": "https://app.the-trackr.com/uk-tech/pre-university",
-      "opening_date": "2026-11-16T00:00:00.000Z",
-      "closing_date": "2027-01-08T00:00:00.000Z",
-      "opened_at": "2026-11-17T12:20:49.697Z"
     }
   ]
 }
