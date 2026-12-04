@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-04T11:20:44.435Z",
+  "updated_at": "2026-12-04T11:25:44.777Z",
   "items": [
+    {
+      "id": "4h9spvkg3q",
+      "company": "MCF Corporate Finance",
+      "name": "Internship M&A",
+      "tracker": "uk-finance",
+      "type": "off-cycle-internships",
+      "season": "2027",
+      "url": "https://mcfcorpfin.jobs.personio.com/job/2817358?language=en&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027",
+      "trackr_url": "https://app.the-trackr.com/uk-finance/off-cycle-internships",
+      "opening_date": "2026-12-04T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-04T11:25:44.777Z"
+    },
     {
       "id": "sz1ppviico",
       "company": "Bramble CFD",
@@ -3887,19 +3900,6 @@
       "opening_date": "2026-11-18T00:00:00.000Z",
       "closing_date": null,
       "opened_at": "2026-11-18T21:46:04.423Z"
-    },
-    {
-      "id": "o1p9okkxw7",
-      "company": "Thornton Tomasetti",
-      "name": "Structural Engineer Intern",
-      "tracker": "uk-engineering",
-      "type": "summer-internships",
-      "season": "2027",
-      "url": "https://careers.thorntontomasetti.com/gb/en/job/TTWTTZUSR7452EXTERNALENGB/Structural-Engineer-Intern?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Engineering_2027",
-      "trackr_url": "https://app.the-trackr.com/uk-engineering/summer-internships",
-      "opening_date": "2026-11-18T00:00:00.000Z",
-      "closing_date": null,
-      "opened_at": "2026-11-18T21:41:01.148Z"
     }
   ]
 }
