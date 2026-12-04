@@ -1,6 +1,32 @@
 {
-  "updated_at": "2026-12-04T11:35:46.515Z",
+  "updated_at": "2026-12-04T12:15:47.937Z",
   "items": [
+    {
+      "id": "n8qfo6gps0",
+      "company": "Certara",
+      "name": "Junior Software Developer (Student Intern)",
+      "tracker": "uk-tech",
+      "type": "summer-internships",
+      "season": "2027",
+      "url": "https://careers.certara.com/jobs?limit=100&page=1&keywords=%22junior+software%22&sortBy=relevance&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
+      "trackr_url": "https://app.the-trackr.com/uk-tech/summer-internships",
+      "opening_date": "2026-12-04T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-04T12:15:47.937Z"
+    },
+    {
+      "id": "zaoyuby5rh",
+      "company": "Immunocore",
+      "name": "Year in industry placement | Finance",
+      "tracker": "uk-finance",
+      "type": "industrial-placements",
+      "season": "2027",
+      "url": "https://peoplecore.my.salesforce-sites.com/recruit/fRecruit__ApplyJob?vacancyNo=VN954&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027",
+      "trackr_url": "https://app.the-trackr.com/uk-finance/industrial-placements",
+      "opening_date": "2026-12-04T00:00:00.000Z",
+      "closing_date": "2027-01-11T00:00:00.000Z",
+      "opened_at": "2026-12-04T12:15:47.937Z"
+    },
     {
       "id": "q5quosot14",
       "company": "Allianz Insurance",
@@ -3874,32 +3900,6 @@
       "opening_date": "2026-11-19T00:00:00.000Z",
       "closing_date": null,
       "opened_at": "2026-11-19T13:35:56.214Z"
-    },
-    {
-      "id": "xxw9gare85",
-      "company": "Marshall Wace",
-      "name": "Investment and Trading Intern - Treasury",
-      "tracker": "hong-kong-finance",
-      "type": "summer-internships",
-      "season": "2027",
-      "url": "https://job-boards.greenhouse.io/mwinternshipprogram/jobs/8950313002?utm_source=Trackr&utm_medium=tracker&utm_campaign=Hong_Kong_Finance_2027&gh_src=Trackr",
-      "trackr_url": "https://app.the-trackr.com/hong-kong-finance/summer-internships",
-      "opening_date": "2026-11-19T00:00:00.000Z",
-      "closing_date": null,
-      "opened_at": "2026-11-19T09:46:00.617Z"
-    },
-    {
-      "id": "48yjcp2ru3",
-      "company": "Liquidnet",
-      "name": "Equities Sales & Trading Summer Internship",
-      "tracker": "us-finance",
-      "type": "summer-internships",
-      "season": "2027",
-      "url": "https://tp.wd107.myworkdayjobs.com/en-US/TP-ICAP/job/Liquidnet-Equities-Sales---Trading-Summer-Internship_R6052?utm_source=Trackr&utm_medium=tracker&utm_campaign=US_Finance_2027&source=Trackr",
-      "trackr_url": "https://app.the-trackr.com/us-finance-2027/summer-internships",
-      "opening_date": "2026-11-19T00:00:00.000Z",
-      "closing_date": null,
-      "opened_at": "2026-11-19T09:35:48.391Z"
     }
   ]
 }
