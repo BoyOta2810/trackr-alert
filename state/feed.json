@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-04T10:50:49.904Z",
+  "updated_at": "2026-12-04T11:20:44.435Z",
   "items": [
+    {
+      "id": "sz1ppviico",
+      "company": "Bramble CFD",
+      "name": "Software Development Intern 2027/28",
+      "tracker": "uk-tech",
+      "type": "industrial-placements",
+      "season": "2027",
+      "url": "https://careers.totalsim.co.uk/?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
+      "trackr_url": "https://app.the-trackr.com/uk-tech/industrial-placements",
+      "opening_date": "2026-12-04T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-04T11:20:44.435Z"
+    },
     {
       "id": "d8tumdlbxj",
       "company": "IntoUniversity",
@@ -3887,19 +3900,6 @@
       "opening_date": "2026-11-18T00:00:00.000Z",
       "closing_date": null,
       "opened_at": "2026-11-18T21:41:01.148Z"
-    },
-    {
-      "id": "mfndvolsk0",
-      "company": "Thornton Tomasetti",
-      "name": "Engineer (Summer 2027)",
-      "tracker": "uk-engineering",
-      "type": "graduate-programmes",
-      "season": "2027",
-      "url": "https://careers.thorntontomasetti.com/gb/en/job/TTWTTZUSR7568EXTERNALENGB/Engineer-Summer-2027?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Engineering_2027",
-      "trackr_url": "https://app.the-trackr.com/uk-engineering/graduate-programmes",
-      "opening_date": "2026-11-18T00:00:00.000Z",
-      "closing_date": null,
-      "opened_at": "2026-11-18T21:35:47.010Z"
     }
   ]
 }
