@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-04T17:15:45.224Z",
+  "updated_at": "2026-12-04T18:15:45.720Z",
   "items": [
+    {
+      "id": "w4u546s4ce",
+      "company": "AlphaSights",
+      "name": "Associate, Finance (Accounts Payable)",
+      "tracker": "uk-finance",
+      "type": "graduate-programmes",
+      "season": "2027",
+      "url": "https://l.gourl.es/l/48fc5df747a49aa6cc5334276b6ddbd7bd0fec44?u=12940053",
+      "trackr_url": "https://app.the-trackr.com/uk-finance/graduate-programmes",
+      "opening_date": "2026-12-04T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-04T18:15:45.720Z"
+    },
     {
       "id": "412zqb1u9y",
       "company": "Teza Technologies",
@@ -3883,19 +3896,6 @@
       "type": "graduate-programmes",
       "season": "2027",
       "url": "https://clientsites.sanctuarygraduates.co.uk/markel2027/london-market-claims?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027",
-      "trackr_url": "https://app.the-trackr.com/uk-finance/graduate-programmes",
-      "opening_date": "2026-11-19T00:00:00.000Z",
-      "closing_date": null,
-      "opened_at": "2026-11-19T14:46:01.273Z"
-    },
-    {
-      "id": "56d1pmecdj",
-      "company": "Markel",
-      "name": "2027 Graduate Programme - UK Insurance",
-      "tracker": "uk-finance",
-      "type": "graduate-programmes",
-      "season": "2027",
-      "url": "https://clientsites.sanctuarygraduates.co.uk/markel2027/uk-insurance?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027",
       "trackr_url": "https://app.the-trackr.com/uk-finance/graduate-programmes",
       "opening_date": "2026-11-19T00:00:00.000Z",
       "closing_date": null,
