@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-04T12:15:47.937Z",
+  "updated_at": "2026-12-04T14:01:00.790Z",
   "items": [
+    {
+      "id": "7gnqc5ms42",
+      "company": "Allianz Insurance",
+      "name": "Intern Infrastructure Debt - Investment Team",
+      "tracker": "uk-finance",
+      "type": "off-cycle-internships",
+      "season": "2027",
+      "url": "https://careers.allianz.com/global/en/job/111248/Intern-Infrastructure-Debt-Investment-team?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027",
+      "trackr_url": "https://app.the-trackr.com/uk-finance/off-cycle-internships",
+      "opening_date": "2026-12-04T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-04T14:01:00.790Z"
+    },
     {
       "id": "n8qfo6gps0",
       "company": "Certara",
@@ -3887,19 +3900,6 @@
       "opening_date": "2026-11-19T00:00:00.000Z",
       "closing_date": "2027-01-08T00:00:00.000Z",
       "opened_at": "2026-11-19T14:46:01.273Z"
-    },
-    {
-      "id": "za5yorx57u",
-      "company": "Cadence",
-      "name": "Intern Software Engineer, Summer 2027",
-      "tracker": "uk-tech",
-      "type": "summer-internships",
-      "season": "2027",
-      "url": "https://cadence.wd1.myworkdayjobs.com/en-US/External_Careers/details/Intern-Software-Engineer--Summer-2027--Three-Month-Duration----_R57170?q=%22Intern+Software+Engineer%2C+Summer+2027%22&workerSubType=631f97c41c2749729ac5abe683f281d0&locations=d993e3bd1fae0182df7479cdb7015b9e&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027&source=Trackr",
-      "trackr_url": "https://app.the-trackr.com/uk-tech/summer-internships",
-      "opening_date": "2026-11-19T00:00:00.000Z",
-      "closing_date": null,
-      "opened_at": "2026-11-19T13:35:56.214Z"
     }
   ]
 }
