@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-04T14:01:00.790Z",
+  "updated_at": "2026-12-04T16:56:06.634Z",
   "items": [
+    {
+      "id": "kk8tgbn1mu",
+      "company": "Teza Technologies",
+      "name": "2027 Quantitative Research Internship",
+      "tracker": "uk-finance",
+      "type": "summer-internships",
+      "season": "2027",
+      "url": "https://jobs.ashbyhq.com/teza-technologies/97aa06da-19b6-4baf-b8e4-4cd3b7f229b8?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027",
+      "trackr_url": "https://app.the-trackr.com/uk-finance/summer-internships",
+      "opening_date": "2026-12-04T00:00:00.000Z",
+      "closing_date": "2027-02-28T00:00:00.000Z",
+      "opened_at": "2026-12-04T16:56:06.634Z"
+    },
     {
       "id": "7gnqc5ms42",
       "company": "Allianz Insurance",
@@ -3886,19 +3899,6 @@
       "trackr_url": "https://app.the-trackr.com/uk-finance/graduate-programmes",
       "opening_date": "2026-11-19T00:00:00.000Z",
       "closing_date": null,
-      "opened_at": "2026-11-19T14:46:01.273Z"
-    },
-    {
-      "id": "hfrsocwiej",
-      "company": "Markel",
-      "name": "2027 Industrial Placement Programme",
-      "tracker": "uk-finance",
-      "type": "industrial-placements",
-      "season": "2027",
-      "url": "https://clientsites.sanctuarygraduates.co.uk/markel2027/actuarial-placement?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027",
-      "trackr_url": "https://app.the-trackr.com/uk-finance/industrial-placements",
-      "opening_date": "2026-11-19T00:00:00.000Z",
-      "closing_date": "2027-01-08T00:00:00.000Z",
       "opened_at": "2026-11-19T14:46:01.273Z"
     }
   ]
