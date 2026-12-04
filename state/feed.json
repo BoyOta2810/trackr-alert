@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-04T11:25:44.777Z",
+  "updated_at": "2026-12-04T11:35:46.515Z",
   "items": [
+    {
+      "id": "q5quosot14",
+      "company": "Allianz Insurance",
+      "name": "Placement Student 2027",
+      "tracker": "uk-finance",
+      "type": "industrial-placements",
+      "season": "2027",
+      "url": "https://careers.allianz.com/global/en/job/111201/Allianz-UK-Placement-Student-2027?utm_campaign=UK_Finance_2027&utm_source=Trackr&utm_medium=tracker",
+      "trackr_url": "https://app.the-trackr.com/uk-finance/industrial-placements",
+      "opening_date": "2026-12-04T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-04T11:35:46.515Z"
+    },
     {
       "id": "4h9spvkg3q",
       "company": "MCF Corporate Finance",
@@ -3887,19 +3900,6 @@
       "opening_date": "2026-11-19T00:00:00.000Z",
       "closing_date": null,
       "opened_at": "2026-11-19T09:35:48.391Z"
-    },
-    {
-      "id": "p5q3y2knd8",
-      "company": "Network Rail",
-      "name": "Level 6 Rail & Rail Systems Engineering Apprenticeship",
-      "tracker": "uk-engineering",
-      "type": "apprenticeships",
-      "season": "2027",
-      "url": "https://www.earlycareers.networkrail.co.uk/programme/level-6-rail-rail-systems-engineer/?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Engineering_2027",
-      "trackr_url": "https://app.the-trackr.com/uk-engineering/apprenticeships",
-      "opening_date": "2026-11-18T00:00:00.000Z",
-      "closing_date": null,
-      "opened_at": "2026-11-18T21:46:04.423Z"
     }
   ]
 }
