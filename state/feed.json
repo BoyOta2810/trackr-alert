@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-04T16:56:06.634Z",
+  "updated_at": "2026-12-04T17:15:45.224Z",
   "items": [
+    {
+      "id": "412zqb1u9y",
+      "company": "Teza Technologies",
+      "name": "2027 Quantitative Research Internship",
+      "tracker": "us-finance",
+      "type": "summer-internships",
+      "season": "2027",
+      "url": "https://jobs.ashbyhq.com/teza-technologies/97aa06da-19b6-4baf-b8e4-4cd3b7f229b8?utm_source=Trackr&utm_medium=tracker&utm_campaign=US_Finance_2027",
+      "trackr_url": "https://app.the-trackr.com/us-finance-2027/summer-internships",
+      "opening_date": "2026-12-04T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-04T17:15:45.224Z"
+    },
     {
       "id": "kk8tgbn1mu",
       "company": "Teza Technologies",
@@ -3883,19 +3896,6 @@
       "type": "graduate-programmes",
       "season": "2027",
       "url": "https://clientsites.sanctuarygraduates.co.uk/markel2027/uk-insurance?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027",
-      "trackr_url": "https://app.the-trackr.com/uk-finance/graduate-programmes",
-      "opening_date": "2026-11-19T00:00:00.000Z",
-      "closing_date": null,
-      "opened_at": "2026-11-19T14:46:01.273Z"
-    },
-    {
-      "id": "3envpkdofx",
-      "company": "Markel",
-      "name": "2027 Graduate Programme - International Portfolio Analytics",
-      "tracker": "uk-finance",
-      "type": "graduate-programmes",
-      "season": "2027",
-      "url": "https://clientsites.sanctuarygraduates.co.uk/markel2027/international-portfolio-analytics?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027",
       "trackr_url": "https://app.the-trackr.com/uk-finance/graduate-programmes",
       "opening_date": "2026-11-19T00:00:00.000Z",
       "closing_date": null,
