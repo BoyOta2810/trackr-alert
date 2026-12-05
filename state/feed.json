@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-05T16:25:45.340Z",
+  "updated_at": "2026-12-05T17:10:57.080Z",
   "items": [
+    {
+      "id": "oyn57pctsp",
+      "company": "Ardian",
+      "name": "Legal Intern - July 2027",
+      "tracker": "uk-law",
+      "type": "non-law-internships",
+      "season": "2027",
+      "url": "https://ardian.wd103.myworkdayjobs.com/en-US/ArdianCareers/job/London/Legal-Intern---July-2027---London_JR1002364?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Law_2027&source=Trackr",
+      "trackr_url": "https://app.the-trackr.com/uk-law/non-law-internships",
+      "opening_date": "2026-12-03T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-05T17:10:57.080Z"
+    },
     {
       "id": "gbignl0m21",
       "company": "IMC Trading",
@@ -3887,19 +3900,6 @@
       "opening_date": "2026-11-19T00:00:00.000Z",
       "closing_date": null,
       "opened_at": "2026-11-19T16:26:12.264Z"
-    },
-    {
-      "id": "kyx8n7y9yz",
-      "company": "Markel",
-      "name": "2027 Graduate Programme - London Market Underwriting",
-      "tracker": "uk-finance",
-      "type": "graduate-programmes",
-      "season": "2027",
-      "url": "https://clientsites.sanctuarygraduates.co.uk/markel2027/london-market-underwriting?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027",
-      "trackr_url": "https://app.the-trackr.com/uk-finance/graduate-programmes",
-      "opening_date": "2026-11-19T00:00:00.000Z",
-      "closing_date": null,
-      "opened_at": "2026-11-19T14:46:01.273Z"
     }
   ]
 }
