@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-05T12:50:55.153Z",
+  "updated_at": "2026-12-05T16:25:45.340Z",
   "items": [
+    {
+      "id": "gbignl0m21",
+      "company": "IMC Trading",
+      "name": "Trader Intern (2027)",
+      "tracker": "uk-finance",
+      "type": "summer-internships",
+      "season": "2027",
+      "url": "https://job-boards.eu.greenhouse.io/imc?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027&gh_src=Trackr&keyword=trader+intern&offices%5B%5D=4012435101",
+      "trackr_url": "https://app.the-trackr.com/uk-finance/summer-internships",
+      "opening_date": "2026-07-31T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-05T16:25:45.340Z"
+    },
     {
       "id": "p1av65dvdb",
       "company": "TD Securities",
@@ -3883,19 +3896,6 @@
       "type": "graduate-programmes",
       "season": "2027",
       "url": "https://clientsites.sanctuarygraduates.co.uk/markel2027/london-market-underwriting?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027",
-      "trackr_url": "https://app.the-trackr.com/uk-finance/graduate-programmes",
-      "opening_date": "2026-11-19T00:00:00.000Z",
-      "closing_date": null,
-      "opened_at": "2026-11-19T14:46:01.273Z"
-    },
-    {
-      "id": "bii0drnq7o",
-      "company": "Markel",
-      "name": "2027 Graduate Programme - Underwriting Analytics",
-      "tracker": "uk-finance",
-      "type": "graduate-programmes",
-      "season": "2027",
-      "url": "https://clientsites.sanctuarygraduates.co.uk/markel2027/underwriting-analytics?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027",
       "trackr_url": "https://app.the-trackr.com/uk-finance/graduate-programmes",
       "opening_date": "2026-11-19T00:00:00.000Z",
       "closing_date": null,
