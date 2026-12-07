@@ -1,6 +1,32 @@
 {
-  "updated_at": "2026-12-07T12:30:44.529Z",
+  "updated_at": "2026-12-07T14:11:03.018Z",
   "items": [
+    {
+      "id": "uw6nbp2iim",
+      "company": "Rothschild & Co.",
+      "name": "2027 UK Pioneer Work Experience Programme",
+      "tracker": "uk-finance",
+      "type": "pre-university",
+      "season": "2027",
+      "url": "https://rothschildandco.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/2/opp/991-UK-Pioneer-Work-Experience-Programme-Summer-2027/en-GB?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027",
+      "trackr_url": "https://app.the-trackr.com/uk-finance/pre-university",
+      "opening_date": "2026-12-07T00:00:00.000Z",
+      "closing_date": "2027-01-31T00:00:00.000Z",
+      "opened_at": "2026-12-07T14:11:03.018Z"
+    },
+    {
+      "id": "or0dxl4tsu",
+      "company": "Rothschild & Co.",
+      "name": "2027 UK Horizon Women's Work Experience",
+      "tracker": "uk-finance",
+      "type": "pre-university",
+      "season": "2027",
+      "url": "https://rothschildandco.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/2/opp/987-UK-Horizon-Women-s-Work-Experience-Programme-Summer-2027/en-GB?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027",
+      "trackr_url": "https://app.the-trackr.com/uk-finance/pre-university",
+      "opening_date": "2026-12-07T00:00:00.000Z",
+      "closing_date": "2027-01-31T00:00:00.000Z",
+      "opened_at": "2026-12-07T14:11:03.018Z"
+    },
     {
       "id": "oaaf2pugt2",
       "company": "CFC",
@@ -3874,32 +3900,6 @@
       "opening_date": "2026-11-19T00:00:00.000Z",
       "closing_date": "2026-12-06T00:00:00.000Z",
       "opened_at": "2026-11-19T19:20:52.772Z"
-    },
-    {
-      "id": "kqwo6w8iwo",
-      "company": "Arm",
-      "name": "Graduate ML Software Engineer",
-      "tracker": "uk-tech",
-      "type": "graduate-programmes",
-      "season": "2027",
-      "url": "https://careers.arm.com/job/galway/graduate-ml-software-engineer/33099/102806620832?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
-      "trackr_url": "https://app.the-trackr.com/uk-tech/graduate-programmes",
-      "opening_date": "2026-11-19T00:00:00.000Z",
-      "closing_date": null,
-      "opened_at": "2026-11-19T17:15:51.919Z"
-    },
-    {
-      "id": "bacuqm9e0l",
-      "company": "TPP",
-      "name": "Graduate Software Developer",
-      "tracker": "uk-tech",
-      "type": "graduate-programmes",
-      "season": "2027",
-      "url": "https://tpp-careers.com/roles/graduate-software-developer/?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
-      "trackr_url": "https://app.the-trackr.com/uk-tech/graduate-programmes",
-      "opening_date": "2026-11-19T00:00:00.000Z",
-      "closing_date": null,
-      "opened_at": "2026-11-19T16:36:04.036Z"
     }
   ]
 }
