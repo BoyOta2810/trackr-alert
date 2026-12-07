@@ -1,6 +1,32 @@
 {
-  "updated_at": "2026-12-07T12:21:00.626Z",
+  "updated_at": "2026-12-07T12:30:44.529Z",
   "items": [
+    {
+      "id": "oaaf2pugt2",
+      "company": "CFC",
+      "name": "Summer Internship 2027",
+      "tracker": "uk-finance",
+      "type": "pre-university",
+      "season": "2027",
+      "url": "https://cfc.pinpointhq.com/en/postings/1cd8ea58-92cd-44f9-9b0b-52777b5a4210?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027",
+      "trackr_url": "https://app.the-trackr.com/uk-finance/pre-university",
+      "opening_date": "2026-12-07T00:00:00.000Z",
+      "closing_date": "2027-01-04T00:00:00.000Z",
+      "opened_at": "2026-12-07T12:30:44.529Z"
+    },
+    {
+      "id": "ki2ye9ze23",
+      "company": "CFC",
+      "name": "Summer Internship 2027",
+      "tracker": "uk-finance",
+      "type": "summer-internships",
+      "season": "2027",
+      "url": "https://cfc.pinpointhq.com/en/postings/1cd8ea58-92cd-44f9-9b0b-52777b5a4210?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027",
+      "trackr_url": "https://app.the-trackr.com/uk-finance/summer-internships",
+      "opening_date": "2026-12-07T00:00:00.000Z",
+      "closing_date": "2027-01-04T00:00:00.000Z",
+      "opened_at": "2026-12-07T12:30:44.529Z"
+    },
     {
       "id": "ywq6th5esp",
       "company": "Vanguard",
@@ -3871,32 +3897,6 @@
       "season": "2027",
       "url": "https://tpp-careers.com/roles/graduate-software-developer/?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
       "trackr_url": "https://app.the-trackr.com/uk-tech/graduate-programmes",
-      "opening_date": "2026-11-19T00:00:00.000Z",
-      "closing_date": null,
-      "opened_at": "2026-11-19T16:36:04.036Z"
-    },
-    {
-      "id": "op4yxn3ves",
-      "company": "TPP",
-      "name": "Summer Internship - Software Developer",
-      "tracker": "uk-tech",
-      "type": "summer-internships",
-      "season": "2027",
-      "url": "https://tpp-careers.com/roles/summer-internship-software-developer/?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
-      "trackr_url": "https://app.the-trackr.com/uk-tech/summer-internships",
-      "opening_date": "2026-11-19T00:00:00.000Z",
-      "closing_date": null,
-      "opened_at": "2026-11-19T16:36:04.036Z"
-    },
-    {
-      "id": "bwfy4e47sn",
-      "company": "TPP",
-      "name": "Business Analyst",
-      "tracker": "uk-finance",
-      "type": "graduate-programmes",
-      "season": "2027",
-      "url": "https://tpp-careers.com/roles/business-analyst/?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027",
-      "trackr_url": "https://app.the-trackr.com/uk-finance/graduate-programmes",
       "opening_date": "2026-11-19T00:00:00.000Z",
       "closing_date": null,
       "opened_at": "2026-11-19T16:36:04.036Z"
