@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-05T17:10:57.080Z",
+  "updated_at": "2026-12-07T09:20:49.202Z",
   "items": [
+    {
+      "id": "s7hveq3d2b",
+      "company": "Caterpillar",
+      "name": "Information Technology - 12 Month Placement Scheme",
+      "tracker": "uk-tech",
+      "type": "industrial-placements",
+      "season": "2027",
+      "url": "https://cat.wd5.myworkdayjobs.com/en-GB/CaterpillarCareers/details/Information-Technology---12-Month-Placement-Scheme_R0000395250?q=Information+Technology+-+12+Month+Placement+Scheme&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027&source=Trackr",
+      "trackr_url": "https://app.the-trackr.com/uk-tech/industrial-placements",
+      "opening_date": "2026-12-07T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-07T09:20:49.202Z"
+    },
     {
       "id": "oyn57pctsp",
       "company": "Ardian",
@@ -3887,19 +3900,6 @@
       "opening_date": "2026-11-19T00:00:00.000Z",
       "closing_date": null,
       "opened_at": "2026-11-19T16:31:02.089Z"
-    },
-    {
-      "id": "s8r8xs66sb",
-      "company": "Mediobanca",
-      "name": "M&A FIG Internship | Fluent in French",
-      "tracker": "uk-finance",
-      "type": "off-cycle-internships",
-      "season": "2027",
-      "url": "https://mediobanca.intervieweb.it/jobs/ma_fig_internship__london__fluent_in_french_201/it/?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027",
-      "trackr_url": "https://app.the-trackr.com/uk-finance/off-cycle-internships",
-      "opening_date": "2026-11-19T00:00:00.000Z",
-      "closing_date": null,
-      "opened_at": "2026-11-19T16:26:12.264Z"
     }
   ]
 }
