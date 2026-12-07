@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-07T14:11:03.018Z",
+  "updated_at": "2026-12-07T15:16:02.647Z",
   "items": [
+    {
+      "id": "06xgm11e1e",
+      "company": "Capital One",
+      "name": "Investment Banking Summer Analyst 2028",
+      "tracker": "us-finance",
+      "type": "summer-internships",
+      "season": "2028",
+      "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One?q=%22summer+2028%22&workerSubType=a12c70bf789e10572aab83c4780919ad&utm_source=Trackr&utm_medium=tracker&utm_campaign=US_Finance_2028&source=Trackr",
+      "trackr_url": "https://app.the-trackr.com/us-finance-2028/summer-internships",
+      "opening_date": "2026-12-07T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-07T15:16:02.647Z"
+    },
     {
       "id": "uw6nbp2iim",
       "company": "Rothschild & Co.",
@@ -3887,19 +3900,6 @@
       "opening_date": "2026-11-19T00:00:00.000Z",
       "closing_date": null,
       "opened_at": "2026-11-19T19:25:46.038Z"
-    },
-    {
-      "id": "una60hieed",
-      "company": "Codan",
-      "name": "Engineering Industrial Placement",
-      "tracker": "uk-engineering",
-      "type": "industrial-placements",
-      "season": "2027",
-      "url": "https://careers.codan.com.au/job/Whiteley-Engineering-Industrial-Placement-Unit/1368424566/?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Engineering_2027",
-      "trackr_url": "https://app.the-trackr.com/uk-engineering/industrial-placements",
-      "opening_date": "2026-11-19T00:00:00.000Z",
-      "closing_date": "2026-12-06T00:00:00.000Z",
-      "opened_at": "2026-11-19T19:20:52.772Z"
     }
   ]
 }
