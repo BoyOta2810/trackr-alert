@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-07T09:20:49.202Z",
+  "updated_at": "2026-12-07T12:21:00.626Z",
   "items": [
+    {
+      "id": "ywq6th5esp",
+      "company": "Vanguard",
+      "name": "Investment Management Internship, Summer 2027",
+      "tracker": "uk-finance",
+      "type": "summer-internships",
+      "season": "2027",
+      "url": "https://vanguard.wd5.myworkdayjobs.com/en-US/vanguard_external/job/London-United-Kingdom/IMG-Internship_184496?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027&source=Trackr",
+      "trackr_url": "https://app.the-trackr.com/uk-finance/summer-internships",
+      "opening_date": "2026-12-07T00:00:00.000Z",
+      "closing_date": "2027-01-10T00:00:00.000Z",
+      "opened_at": "2026-12-07T12:21:00.626Z"
+    },
     {
       "id": "s7hveq3d2b",
       "company": "Caterpillar",
@@ -3887,19 +3900,6 @@
       "opening_date": "2026-11-19T00:00:00.000Z",
       "closing_date": null,
       "opened_at": "2026-11-19T16:36:04.036Z"
-    },
-    {
-      "id": "fpc5os2nnr",
-      "company": "Akuna Capital",
-      "name": "Trading Sneak Peek Program",
-      "tracker": "us-finance",
-      "type": "insight-programs",
-      "season": "2028",
-      "url": "https://job-boards.greenhouse.io/embed/job_board?for=akunacapital&keyword=sneak+peek&utm_source=Trackr&utm_medium=tracker&utm_campaign=US_Finance_2028&gh_src=Trackr",
-      "trackr_url": "https://app.the-trackr.com/us-finance-2028/insight-programs",
-      "opening_date": "2026-11-19T00:00:00.000Z",
-      "closing_date": null,
-      "opened_at": "2026-11-19T16:31:02.089Z"
     }
   ]
 }
