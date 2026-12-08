@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-08T09:31:01.615Z",
+  "updated_at": "2026-12-08T09:40:48.247Z",
   "items": [
+    {
+      "id": "c4x9euyend",
+      "company": "CBRE",
+      "name": "2027 Apprenticeship Scheme - Management Consultancy",
+      "tracker": "uk-finance",
+      "type": "pre-university",
+      "season": "2027",
+      "url": "https://careers.cbre.com/en_US/careers/JobDetail/2027-Apprenticeship-Scheme-Management-Consultancy/306437?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027",
+      "trackr_url": "https://app.the-trackr.com/uk-finance/pre-university",
+      "opening_date": "2026-12-01T00:00:00.000Z",
+      "closing_date": "2027-02-14T00:00:00.000Z",
+      "opened_at": "2026-12-08T09:40:48.247Z"
+    },
     {
       "id": "7vtxebw61y",
       "company": "Raymond James",
@@ -3883,19 +3896,6 @@
       "type": "spring-weeks",
       "season": "2027",
       "url": "https://bankcampuscareers.tal.net/vx/lang-en-GB/mobile-0/brand-4/candidate/so/pm/1/pl/1/opp/15295-2027-Spring-Insight-Global-Markets-London/en-GB?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027",
-      "trackr_url": "https://app.the-trackr.com/uk-finance/spring-weeks",
-      "opening_date": "2026-11-20T00:00:00.000Z",
-      "closing_date": null,
-      "opened_at": "2026-11-20T10:10:49.671Z"
-    },
-    {
-      "id": "j7om55n2re",
-      "company": "Bank of America",
-      "name": "2027 Spring Insight – Global Corporate & Investment Banking",
-      "tracker": "uk-finance",
-      "type": "spring-weeks",
-      "season": "2027",
-      "url": "https://bankcampuscareers.tal.net/vx/lang-en-GB/mobile-0/brand-4/candidate/so/pm/1/pl/1/opp/15294-2027-Spring-Insight-Global-Corporate-Investment-Banking-London/en-GB?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027",
       "trackr_url": "https://app.the-trackr.com/uk-finance/spring-weeks",
       "opening_date": "2026-11-20T00:00:00.000Z",
       "closing_date": null,
