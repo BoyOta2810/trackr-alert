@@ -1,6 +1,32 @@
 {
-  "updated_at": "2026-12-08T11:11:02.866Z",
+  "updated_at": "2026-12-08T12:30:46.829Z",
   "items": [
+    {
+      "id": "57d2zr17f5",
+      "company": "Ardian",
+      "name": "Secondaries & Primaries Intern - March 2027",
+      "tracker": "uk-finance",
+      "type": "off-cycle-internships",
+      "season": "2027",
+      "url": "https://ardian.wd103.myworkdayjobs.com/en-US/ArdianCareers/job/London/Secondaries---Primaries-Intern---March-2027---London_JR1002365?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027&source=Trackr",
+      "trackr_url": "https://app.the-trackr.com/uk-finance/off-cycle-internships",
+      "opening_date": "2026-12-08T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-08T12:30:46.829Z"
+    },
+    {
+      "id": "o2p52ah9pt",
+      "company": "Houlihan Lokey",
+      "name": "2027 Black Heritage M&A Insight Day",
+      "tracker": "uk-finance",
+      "type": "spring-weeks",
+      "season": "2027",
+      "url": "https://hl.wd1.myworkdayjobs.com/en-US/Campus/job/London-UK/XMLNAME-2027-Black-Heritage-M-A-Insight-Day_R3837?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027&source=Trackr",
+      "trackr_url": "https://app.the-trackr.com/uk-finance/spring-weeks",
+      "opening_date": "2026-12-08T00:00:00.000Z",
+      "closing_date": "2027-01-03T00:00:00.000Z",
+      "opened_at": "2026-12-08T12:30:46.829Z"
+    },
     {
       "id": "zts07yf1z3",
       "company": "J.P. Morgan",
@@ -3874,32 +3900,6 @@
       "opening_date": "2026-11-20T00:00:00.000Z",
       "closing_date": "2026-12-06T00:00:00.000Z",
       "opened_at": "2026-11-20T10:25:56.958Z"
-    },
-    {
-      "id": "chyx37lqrt",
-      "company": "Lead Edge Capital",
-      "name": "Investment Analyst",
-      "tracker": "us-finance",
-      "type": "full-time-programmes",
-      "season": "2027",
-      "url": "https://job-boards.greenhouse.io/leadedgecapitalmanagement/jobs/5302001007?utm_source=Trackr&utm_medium=tracker&utm_campaign=US_Finance_2027&gh_src=Trackr",
-      "trackr_url": "https://app.the-trackr.com/us-finance-2027/full-time-programmes",
-      "opening_date": "2026-11-20T00:00:00.000Z",
-      "closing_date": null,
-      "opened_at": "2026-11-20T10:20:49.818Z"
-    },
-    {
-      "id": "0b6ev6d3nq",
-      "company": "HR Wallingford",
-      "name": "Graduate Software Developer",
-      "tracker": "uk-tech",
-      "type": "graduate-programmes",
-      "season": "2027",
-      "url": "https://job-boards.eu.greenhouse.io/hrwallingford/jobs/5042719101?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027&gh_src=Trackr",
-      "trackr_url": "https://app.the-trackr.com/uk-tech/graduate-programmes",
-      "opening_date": "2026-11-20T00:00:00.000Z",
-      "closing_date": "2026-12-18T00:00:00.000Z",
-      "opened_at": "2026-11-20T10:20:49.818Z"
     }
   ]
 }
