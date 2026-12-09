@@ -1,6 +1,58 @@
 {
-  "updated_at": "2026-12-09T12:10:48.155Z",
+  "updated_at": "2026-12-09T14:35:50.735Z",
   "items": [
+    {
+      "id": "t6y6cqot31",
+      "company": "Trackr",
+      "name": "2027 Campus Ambassador (Paid)",
+      "tracker": "us-finance",
+      "type": "insight-programs",
+      "season": "2028",
+      "url": "https://app.the-trackr.com/job/0ca0a9da-fe86-46aa-9890-065370ba0d50?utm_source=Trackr&utm_medium=tracker&utm_campaign=US_Finance_2028",
+      "trackr_url": "https://app.the-trackr.com/us-finance-2028/insight-programs",
+      "opening_date": "2026-12-09T00:00:00.000Z",
+      "closing_date": "2026-12-24T00:00:00.000Z",
+      "opened_at": "2026-12-09T14:35:50.735Z"
+    },
+    {
+      "id": "smpeuwizns",
+      "company": "Trackr",
+      "name": "2027 Campus Ambassador (Paid)",
+      "tracker": "us-finance",
+      "type": "summer-internships",
+      "season": "2028",
+      "url": "https://app.the-trackr.com/job/0ca0a9da-fe86-46aa-9890-065370ba0d50?utm_source=Trackr&utm_medium=tracker&utm_campaign=US_Finance_2028",
+      "trackr_url": "https://app.the-trackr.com/us-finance-2028/summer-internships",
+      "opening_date": "2026-12-09T00:00:00.000Z",
+      "closing_date": "2026-12-24T00:00:00.000Z",
+      "opened_at": "2026-12-09T14:35:50.735Z"
+    },
+    {
+      "id": "0xcjh6b1a2",
+      "company": "Trackr",
+      "name": "2027 Campus Ambassador (Paid)",
+      "tracker": "us-finance",
+      "type": "full-time-programmes",
+      "season": "2027",
+      "url": "https://app.the-trackr.com/job/0ca0a9da-fe86-46aa-9890-065370ba0d50?utm_source=Trackr&utm_medium=tracker&utm_campaign=US_Finance_2027",
+      "trackr_url": "https://app.the-trackr.com/us-finance-2027/full-time-programmes",
+      "opening_date": "2026-12-09T00:00:00.000Z",
+      "closing_date": "2026-12-24T00:00:00.000Z",
+      "opened_at": "2026-12-09T14:35:50.735Z"
+    },
+    {
+      "id": "tw82m5njsh",
+      "company": "Trackr",
+      "name": "2027 Campus Ambassador (Paid)",
+      "tracker": "us-finance",
+      "type": "summer-internships",
+      "season": "2027",
+      "url": "https://app.the-trackr.com/job/0ca0a9da-fe86-46aa-9890-065370ba0d50?utm_source=Trackr&utm_medium=tracker&utm_campaign=US_Finance_2027",
+      "trackr_url": "https://app.the-trackr.com/us-finance-2027/summer-internships",
+      "opening_date": "2026-12-09T00:00:00.000Z",
+      "closing_date": "2026-12-24T00:00:00.000Z",
+      "opened_at": "2026-12-09T14:35:50.735Z"
+    },
     {
       "id": "urpxbkoyfr",
       "company": "Mountain Warehouse",
@@ -3847,58 +3899,6 @@
       "trackr_url": "https://app.the-trackr.com/us-finance-2028/summer-internships",
       "opening_date": "2026-11-20T00:00:00.000Z",
       "closing_date": null,
-      "opened_at": "2026-11-20T16:45:44.991Z"
-    },
-    {
-      "id": "s3lcg2bn7f",
-      "company": "Bain Capital",
-      "name": "2028 Real Estate Summer Analyst",
-      "tracker": "us-finance",
-      "type": "summer-internships",
-      "season": "2028",
-      "url": "https://baincapital.wd1.myworkdayjobs.com/en-US/External_Public/job/XMLNAME-2028-Real-Estate-Summer-Analyst_REQ_108454?utm_source=Trackr&utm_medium=tracker&utm_campaign=US_Finance_2028&source=Trackr",
-      "trackr_url": "https://app.the-trackr.com/us-finance-2028/summer-internships",
-      "opening_date": "2026-11-20T00:00:00.000Z",
-      "closing_date": null,
-      "opened_at": "2026-11-20T16:45:44.991Z"
-    },
-    {
-      "id": "muuz5v1mof",
-      "company": "Bain Capital",
-      "name": "2028 Summer Analyst, Path into Private Equity",
-      "tracker": "us-finance",
-      "type": "summer-internships",
-      "season": "2028",
-      "url": "https://baincapital.wd1.myworkdayjobs.com/en-US/External_Public/job/XMLNAME-2028-Summer-Analyst--Path-into-Private-Equity_REQ_108451-1?utm_source=Trackr&utm_medium=tracker&utm_campaign=US_Finance_2028&source=Trackr",
-      "trackr_url": "https://app.the-trackr.com/us-finance-2028/summer-internships",
-      "opening_date": "2026-11-20T00:00:00.000Z",
-      "closing_date": null,
-      "opened_at": "2026-11-20T16:45:44.991Z"
-    },
-    {
-      "id": "4jjhus9e03",
-      "company": "Bain Capital",
-      "name": "2028 Credit Summer Analyst",
-      "tracker": "us-finance",
-      "type": "summer-internships",
-      "season": "2028",
-      "url": "https://baincapital.wd1.myworkdayjobs.com/en-US/External_Public/job/XMLNAME-2028-Credit-Summer-Analyst_REQ_108450?utm_source=Trackr&utm_medium=tracker&utm_campaign=US_Finance_2028&source=Trackr",
-      "trackr_url": "https://app.the-trackr.com/us-finance-2028/summer-internships",
-      "opening_date": "2026-11-20T00:00:00.000Z",
-      "closing_date": null,
-      "opened_at": "2026-11-20T16:45:44.991Z"
-    },
-    {
-      "id": "bscpc3i9p4",
-      "company": "Financial Conduct Authority",
-      "name": "2027 Data, Digital & Technology Graduate Programme",
-      "tracker": "uk-tech",
-      "type": "graduate-programmes",
-      "season": "2027",
-      "url": "https://fca.wd3.myworkdayjobs.com/en-US/FCA_earlycareers/job/London/XMLNAME-2027-Data--Digital---Technology-Graduate-Programme---London_JR0022847?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027&source=Trackr",
-      "trackr_url": "https://app.the-trackr.com/uk-tech/graduate-programmes",
-      "opening_date": "2026-11-20T00:00:00.000Z",
-      "closing_date": "2026-11-30T00:00:00.000Z",
       "opened_at": "2026-11-20T16:45:44.991Z"
     }
   ]
