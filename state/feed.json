@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-09T17:20:49.693Z",
+  "updated_at": "2026-12-09T18:55:48.763Z",
   "items": [
+    {
+      "id": "kk9nw6su0f",
+      "company": "Fiduciam",
+      "name": "Real Estate Finance Analyst – Internship",
+      "tracker": "uk-finance",
+      "type": "off-cycle-internships",
+      "season": "2027",
+      "url": "https://www.linkedin.com/jobs/view/4500406109/?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027",
+      "trackr_url": "https://app.the-trackr.com/uk-finance/off-cycle-internships",
+      "opening_date": "2026-12-09T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-09T18:55:48.763Z"
+    },
     {
       "id": "ivvxjpn1v7",
       "company": "Nomura",
@@ -3887,19 +3900,6 @@
       "opening_date": "2026-11-20T00:00:00.000Z",
       "closing_date": null,
       "opened_at": "2026-11-21T13:15:52.816Z"
-    },
-    {
-      "id": "ya1y4b5162",
-      "company": "Rolls-Royce",
-      "name": "FPGA Summer Internship - Glasgow, UK",
-      "tracker": "uk-engineering",
-      "type": "summer-internships",
-      "season": "2027",
-      "url": "https://careers.rolls-royce.com/en/jobs/fpga-summer-internship-glasgow-uk/JR6163435?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Engineering_2027",
-      "trackr_url": "https://app.the-trackr.com/uk-engineering/summer-internships",
-      "opening_date": "2026-11-20T00:00:00.000Z",
-      "closing_date": "2026-12-13T00:00:00.000Z",
-      "opened_at": "2026-11-20T21:55:45.550Z"
     }
   ]
 }
