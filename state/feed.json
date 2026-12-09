@@ -1,6 +1,32 @@
 {
-  "updated_at": "2026-12-09T23:15:46.505Z",
+  "updated_at": "2026-12-09T23:20:49.013Z",
   "items": [
+    {
+      "id": "pcqhqgdbxq",
+      "company": "Ashton Fire",
+      "name": "Intern Fire Engineer (Summer 2027, Ashton Fire)",
+      "tracker": "uk-engineering",
+      "type": "summer-internships",
+      "season": "2027",
+      "url": "https://ashtonfire.bamboohr.com/careers/78?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Engineering_2027&source=Trackr",
+      "trackr_url": "https://app.the-trackr.com/uk-engineering/summer-internships",
+      "opening_date": "2026-12-09T00:00:00.000Z",
+      "closing_date": "2027-01-15T00:00:00.000Z",
+      "opened_at": "2026-12-09T23:20:49.013Z"
+    },
+    {
+      "id": "4lgzh1qtts",
+      "company": "Everoze",
+      "name": "Renewable Energy Internship (1 year placement)",
+      "tracker": "uk-engineering",
+      "type": "industrial-placements",
+      "season": "2027",
+      "url": "https://everoze.com/vacancy/renewable-energy-internship-1-year-placement-2/?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Engineering_2027",
+      "trackr_url": "https://app.the-trackr.com/uk-engineering/industrial-placements",
+      "opening_date": "2026-12-09T00:00:00.000Z",
+      "closing_date": "2027-01-11T00:00:00.000Z",
+      "opened_at": "2026-12-09T23:20:49.013Z"
+    },
     {
       "id": "m4efwr1if2",
       "company": "Winthrop Technologies",
@@ -3874,32 +3900,6 @@
       "opening_date": "2026-11-23T00:00:00.000Z",
       "closing_date": null,
       "opened_at": "2026-11-23T10:20:46.251Z"
-    },
-    {
-      "id": "kdpyk9asnr",
-      "company": "Capital One",
-      "name": "Technology Summer Internship",
-      "tracker": "uk-tech",
-      "type": "summer-internships",
-      "season": "2027",
-      "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Technology-Summer-Internship_R999269?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027&source=Trackr",
-      "trackr_url": "https://app.the-trackr.com/uk-tech/summer-internships",
-      "opening_date": "2026-08-27T00:00:00.000Z",
-      "closing_date": null,
-      "opened_at": "2026-11-23T10:20:46.251Z"
-    },
-    {
-      "id": "jljb00i9sx",
-      "company": "BMO Capital Markets",
-      "name": "Global Markets Summer Analyst Program",
-      "tracker": "uk-finance",
-      "type": "summer-internships",
-      "season": "2027",
-      "url": "https://www.linkedin.com/jobs/view/4493742314/?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027",
-      "trackr_url": "https://app.the-trackr.com/uk-finance/summer-internships",
-      "opening_date": "2026-11-23T00:00:00.000Z",
-      "closing_date": "2026-11-25T00:00:00.000Z",
-      "opened_at": "2026-11-23T10:05:46.463Z"
     }
   ]
 }
