@@ -1,6 +1,45 @@
 {
-  "updated_at": "2026-12-09T19:16:04.865Z",
+  "updated_at": "2026-12-09T23:15:46.505Z",
   "items": [
+    {
+      "id": "m4efwr1if2",
+      "company": "Winthrop Technologies",
+      "name": "Winthrop Technologies: Engineering Internship Programme 2027",
+      "tracker": "uk-engineering",
+      "type": "summer-internships",
+      "season": "2027",
+      "url": "https://apply.workable.com/winthrop-technologies/j/31A58DC338/?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Engineering_2027",
+      "trackr_url": "https://app.the-trackr.com/uk-engineering/summer-internships",
+      "opening_date": "2026-12-07T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-09T23:15:46.505Z"
+    },
+    {
+      "id": "ydjgi8j3l1",
+      "company": "Winthrop Technologies",
+      "name": "Winthrop Technologies: Engineering Internship Programme 2027",
+      "tracker": "uk-engineering",
+      "type": "industrial-placements",
+      "season": "2027",
+      "url": "https://apply.workable.com/winthrop-technologies/j/31A58DC338/?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Engineering_2027",
+      "trackr_url": "https://app.the-trackr.com/uk-engineering/industrial-placements",
+      "opening_date": "2026-12-07T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-09T23:15:46.505Z"
+    },
+    {
+      "id": "q8pyhbvxi2",
+      "company": "Winthrop Technologies",
+      "name": "Winthrop Technologies: Engineering Graduate Programme 2027",
+      "tracker": "uk-engineering",
+      "type": "graduate-programmes",
+      "season": "2027",
+      "url": "https://apply.workable.com/winthrop-technologies/j/0DC18220E3/?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Engineering_2027",
+      "trackr_url": "https://app.the-trackr.com/uk-engineering/graduate-programmes",
+      "opening_date": "2026-12-07T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-09T23:15:46.505Z"
+    },
     {
       "id": "zjux703elh",
       "company": "Seagate Technology",
@@ -3861,45 +3900,6 @@
       "opening_date": "2026-11-23T00:00:00.000Z",
       "closing_date": "2026-11-25T00:00:00.000Z",
       "opened_at": "2026-11-23T10:05:46.463Z"
-    },
-    {
-      "id": "etpr8cn8rs",
-      "company": "RSM",
-      "name": "Internship 2027",
-      "tracker": "uk-finance",
-      "type": "summer-internships",
-      "season": "2027",
-      "url": "https://www.rsmuk.com/careers/jobs?q=&page=1&filter.role-type=job-type%3Ainternship&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027",
-      "trackr_url": "https://app.the-trackr.com/uk-finance/summer-internships",
-      "opening_date": "2026-11-20T00:00:00.000Z",
-      "closing_date": "2026-12-18T00:00:00.000Z",
-      "opened_at": "2026-11-22T18:30:51.582Z"
-    },
-    {
-      "id": "emfblyrfzt",
-      "company": "Citi",
-      "name": "Corporate Banking, Financial Institutions Group, Full Time Analyst",
-      "tracker": "germany-finance",
-      "type": "graduate-programmes",
-      "season": "2027",
-      "url": "https://jobs.citi.com/job/frankfurt-am-main/banking-corporate-banking-financial-institutions-group-fig-full-time-analyst-frankfurt-germany-2027/287/103466391088?utm_source=Trackr&utm_medium=tracker&utm_campaign=Germany_Finance_2027",
-      "trackr_url": "https://app.the-trackr.com/germany-finance/graduate-programmes",
-      "opening_date": "2026-11-18T00:00:00.000Z",
-      "closing_date": null,
-      "opened_at": "2026-11-21T15:50:46.326Z"
-    },
-    {
-      "id": "ix18ps76dz",
-      "company": "Balyasny Asset Management",
-      "name": "Quantitative Researcher (Off Cycle Internship)",
-      "tracker": "hong-kong-finance",
-      "type": "off-cycle-internships",
-      "season": "2027",
-      "url": "https://bambusdev.my.site.com/s/details?jobReq=Quantitative-Researcher--Off-Cycle-Internship-_REQ8058&utm_source=Trackr&utm_medium=tracker&utm_campaign=HK_Finance_2027",
-      "trackr_url": "https://app.the-trackr.com/hong-kong-finance/off-cycle-internships",
-      "opening_date": "2026-03-23T00:00:00.000Z",
-      "closing_date": null,
-      "opened_at": "2026-11-21T14:45:46.311Z"
     }
   ]
 }
