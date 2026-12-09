@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-09T09:20:47.427Z",
+  "updated_at": "2026-12-09T11:10:49.029Z",
   "items": [
+    {
+      "id": "xfb4hs28th",
+      "company": "Keysight",
+      "name": "Software Development Placement",
+      "tracker": "uk-tech",
+      "type": "industrial-placements",
+      "season": "2027",
+      "url": "https://jobs.keysight.com/external/jobs/58786?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
+      "trackr_url": "https://app.the-trackr.com/uk-tech/industrial-placements",
+      "opening_date": "2026-12-09T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-09T11:10:49.029Z"
+    },
     {
       "id": "78df59g01w",
       "company": "Hiwin Financial Consultant Company",
@@ -3883,19 +3896,6 @@
       "type": "industrial-placements",
       "season": "2027",
       "url": "https://jobs.ca-cib.com/job/job-industrial-placement-programme-2027-global-markets-division_117548.aspx?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027",
-      "trackr_url": "https://app.the-trackr.com/uk-finance/industrial-placements",
-      "opening_date": "2026-11-20T00:00:00.000Z",
-      "closing_date": null,
-      "opened_at": "2026-11-20T16:45:44.991Z"
-    },
-    {
-      "id": "hv4ul81g61",
-      "company": "Crédit Agricole",
-      "name": "Industrial Placement Programme 2027 - Global Compliance Division",
-      "tracker": "uk-finance",
-      "type": "industrial-placements",
-      "season": "2027",
-      "url": "https://jobs.ca-cib.com/job/job-industrial-placement-programme-2027-global-compliance-division_117549.aspx?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027",
       "trackr_url": "https://app.the-trackr.com/uk-finance/industrial-placements",
       "opening_date": "2026-11-20T00:00:00.000Z",
       "closing_date": null,
