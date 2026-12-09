@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-09T11:10:49.029Z",
+  "updated_at": "2026-12-09T12:10:48.155Z",
   "items": [
+    {
+      "id": "urpxbkoyfr",
+      "company": "Mountain Warehouse",
+      "name": "Software Developer – Year in Industry Placement Year 2027/28",
+      "tracker": "uk-tech",
+      "type": "industrial-placements",
+      "season": "2027",
+      "url": "https://careers.mountaingroup.com/en/postings/c249641f-e661-4f8e-ac4a-159b02c8c648?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
+      "trackr_url": "https://app.the-trackr.com/uk-tech/industrial-placements",
+      "opening_date": "2026-12-09T00:00:00.000Z",
+      "closing_date": "2027-01-31T00:00:00.000Z",
+      "opened_at": "2026-12-09T12:10:48.155Z"
+    },
     {
       "id": "xfb4hs28th",
       "company": "Keysight",
@@ -3886,19 +3899,6 @@
       "trackr_url": "https://app.the-trackr.com/uk-tech/graduate-programmes",
       "opening_date": "2026-11-20T00:00:00.000Z",
       "closing_date": "2026-11-30T00:00:00.000Z",
-      "opened_at": "2026-11-20T16:45:44.991Z"
-    },
-    {
-      "id": "q5m7usj0jo",
-      "company": "Crédit Agricole",
-      "name": "Industrial Placement Programme 2027 - Global Markets Division",
-      "tracker": "uk-finance",
-      "type": "industrial-placements",
-      "season": "2027",
-      "url": "https://jobs.ca-cib.com/job/job-industrial-placement-programme-2027-global-markets-division_117548.aspx?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027",
-      "trackr_url": "https://app.the-trackr.com/uk-finance/industrial-placements",
-      "opening_date": "2026-11-20T00:00:00.000Z",
-      "closing_date": null,
       "opened_at": "2026-11-20T16:45:44.991Z"
     }
   ]
