@@ -1,6 +1,45 @@
 {
-  "updated_at": "2026-12-09T19:10:49.038Z",
+  "updated_at": "2026-12-09T19:16:04.865Z",
   "items": [
+    {
+      "id": "zjux703elh",
+      "company": "Seagate Technology",
+      "name": "AI Machine Learning Intern",
+      "tracker": "uk-tech",
+      "type": "industrial-placements",
+      "season": "2027",
+      "url": "https://seagatecareers.com/job/AI-Machine-Learning-Intern/15647-en_US?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
+      "trackr_url": "https://app.the-trackr.com/uk-tech/industrial-placements",
+      "opening_date": "2026-12-09T00:00:00.000Z",
+      "closing_date": "2027-01-17T00:00:00.000Z",
+      "opened_at": "2026-12-09T19:16:04.865Z"
+    },
+    {
+      "id": "qoa0y1pvfz",
+      "company": "Seagate Technology",
+      "name": "End User Support IT Intern",
+      "tracker": "uk-tech",
+      "type": "industrial-placements",
+      "season": "2027",
+      "url": "https://seagatecareers.com/job/End-User-Support-IT-Intern/15164-en_US?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
+      "trackr_url": "https://app.the-trackr.com/uk-tech/industrial-placements",
+      "opening_date": "2026-12-09T00:00:00.000Z",
+      "closing_date": "2027-01-17T00:00:00.000Z",
+      "opened_at": "2026-12-09T19:16:04.865Z"
+    },
+    {
+      "id": "phagqm50eh",
+      "company": "Seagate Technology",
+      "name": "IT Intern",
+      "tracker": "uk-tech",
+      "type": "industrial-placements",
+      "season": "2027",
+      "url": "https://seagatecareers.com/job/IT-Intern/15653-en_US?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
+      "trackr_url": "https://app.the-trackr.com/uk-tech/industrial-placements",
+      "opening_date": "2026-12-09T00:00:00.000Z",
+      "closing_date": "2027-01-17T00:00:00.000Z",
+      "opened_at": "2026-12-09T19:16:04.865Z"
+    },
     {
       "id": "sqeppod4qo",
       "company": "Seagate Technology",
@@ -3861,45 +3900,6 @@
       "opening_date": "2026-03-23T00:00:00.000Z",
       "closing_date": null,
       "opened_at": "2026-11-21T14:45:46.311Z"
-    },
-    {
-      "id": "ycyfbtrmuf",
-      "company": "Balyasny Asset Management",
-      "name": "Quantitative Researcher (Summer Internship)",
-      "tracker": "hong-kong-finance",
-      "type": "summer-internships",
-      "season": "2027",
-      "url": "https://bambusdev.my.site.com/s/details?jobReq=Quantitative-Researcher--Summer-Internship-_REQ8057&utm_source=Trackr&utm_medium=tracker&utm_campaign=HK_Finance_2027",
-      "trackr_url": "https://app.the-trackr.com/hong-kong-finance/summer-internships",
-      "opening_date": "2026-06-19T00:00:00.000Z",
-      "closing_date": null,
-      "opened_at": "2026-11-21T14:35:48.285Z"
-    },
-    {
-      "id": "3qg6g4okks",
-      "company": "Optiver",
-      "name": "FutureFocus: Quants (Trading & Research) 2027",
-      "tracker": "us-finance",
-      "type": "insight-programs",
-      "season": "2028",
-      "url": "https://www.optiver.com/join-us/jobs/trading/chicago/futurefocus-quants-trading-and-research-2027/?gh_jid=8843445002&utm_source=Trackr&utm_medium=tracker&utm_campaign=US_Finance_2028&gh_src=Trackr",
-      "trackr_url": "https://app.the-trackr.com/us-finance-2028/insight-programs",
-      "opening_date": "2026-11-21T00:00:00.000Z",
-      "closing_date": null,
-      "opened_at": "2026-11-21T13:20:48.174Z"
-    },
-    {
-      "id": "bnlrzgh5e5",
-      "company": "Morgan Stanley",
-      "name": "2027 Off-Cycle Internship - UK Institutional Sales",
-      "tracker": "uk-finance",
-      "type": "off-cycle-internships",
-      "season": "2027",
-      "url": "https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/user-5764832/xf-27ae6f5d3480/candidate/so/pm/1/pl/1/opp/22192-2027-Investment-Management-Off-Cycle-Internship-UK-Institutional-Sales-London/en-GB?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027",
-      "trackr_url": "https://app.the-trackr.com/uk-finance/off-cycle-internships",
-      "opening_date": "2026-09-21T00:00:00.000Z",
-      "closing_date": null,
-      "opened_at": "2026-11-21T13:20:48.174Z"
     }
   ]
 }
