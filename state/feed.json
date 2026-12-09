@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-09T17:10:45.337Z",
+  "updated_at": "2026-12-09T17:15:49.711Z",
   "items": [
+    {
+      "id": "c3h2nif3zr",
+      "company": "Quantum Light",
+      "name": "Legal Operations Analyst (3-month internship)",
+      "tracker": "uk-law",
+      "type": "non-law-internships",
+      "season": "2027",
+      "url": "https://revolutpeople.com/quantum-light/public/careers/position/legal-operations-analyst-3-month-internship-6b7f60d3-daea-47e1-8c72-464f0764e00e?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Law_2027",
+      "trackr_url": "https://app.the-trackr.com/uk-law/non-law-internships",
+      "opening_date": "2026-12-09T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-09T17:15:49.711Z"
+    },
     {
       "id": "nxceicej1y",
       "company": "MUFG",
@@ -3887,19 +3900,6 @@
       "opening_date": "2026-11-20T00:00:00.000Z",
       "closing_date": "2026-12-13T00:00:00.000Z",
       "opened_at": "2026-11-20T21:40:44.733Z"
-    },
-    {
-      "id": "8oy8ruvvkj",
-      "company": "Left Lane Capital",
-      "name": "Summer Analyst (2028)",
-      "tracker": "us-finance",
-      "type": "summer-internships",
-      "season": "2028",
-      "url": "https://jobs.ashbyhq.com/leftlanecap/e4d8a0f1-bef1-4026-afcc-dc00d95f3c4d?utm_source=Trackr&utm_medium=tracker&utm_campaign=US_Finance_2028",
-      "trackr_url": "https://app.the-trackr.com/us-finance-2028/summer-internships",
-      "opening_date": "2026-11-20T00:00:00.000Z",
-      "closing_date": "2027-01-04T00:00:00.000Z",
-      "opened_at": "2026-11-20T18:45:55.179Z"
     }
   ]
 }
