@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-09T16:50:49.334Z",
+  "updated_at": "2026-12-09T17:10:45.337Z",
   "items": [
+    {
+      "id": "nxceicej1y",
+      "company": "MUFG",
+      "name": "2028 Summer Analyst Program - Global Markets",
+      "tracker": "us-finance",
+      "type": "summer-internships",
+      "season": "2028",
+      "url": "https://mufgub.wd3.myworkdayjobs.com/MUFG-EarlyCareers/job/New-York-NY/XMLNAME-2028-Corporate--Investment-Banking-and-Markets--CIB-M--Summer-Analyst-Program---Global-Markets---New-York_10081029-WD?utm_source=Trackr&utm_medium=tracker&utm_campaign=US_Finance_2028&source=Trackr",
+      "trackr_url": "https://app.the-trackr.com/us-finance-2028/summer-internships",
+      "opening_date": "2026-12-09T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-09T17:10:45.337Z"
+    },
     {
       "id": "twiav5mr2j",
       "company": "Zeus Capital",
@@ -3887,19 +3900,6 @@
       "opening_date": "2026-11-20T00:00:00.000Z",
       "closing_date": "2027-01-04T00:00:00.000Z",
       "opened_at": "2026-11-20T18:45:55.179Z"
-    },
-    {
-      "id": "ys5rptcp9v",
-      "company": "Neuberger Berman",
-      "name": "Intern - Germany Institutional",
-      "tracker": "germany-finance",
-      "type": "off-cycle-internships",
-      "season": "2027",
-      "url": "https://nb.wd1.myworkdayjobs.com/en-US/NBCareers/job/Frankfurt/Intern---Germany-Institutional_R0012846?utm_source=Trackr&utm_medium=tracker&utm_campaign=Germany_Finance_2027&source=Trackr",
-      "trackr_url": "https://app.the-trackr.com/germany-finance/off-cycle-internships",
-      "opening_date": "2026-11-20T00:00:00.000Z",
-      "closing_date": null,
-      "opened_at": "2026-11-20T18:25:56.715Z"
     }
   ]
 }
