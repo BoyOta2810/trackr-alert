@@ -1,6 +1,45 @@
 {
-  "updated_at": "2026-12-09T17:15:49.711Z",
+  "updated_at": "2026-12-09T17:20:49.693Z",
   "items": [
+    {
+      "id": "ivvxjpn1v7",
+      "company": "Nomura",
+      "name": "2027 Investment Banking Off Cycle Internship",
+      "tracker": "germany-finance",
+      "type": "off-cycle-internships",
+      "season": "2027",
+      "url": "https://nomuracampus.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/1/opp/1432-2027-Investment-Banking-Off-Cycle-Internship-Frankfurt-January-Q1-or-April-Q2-start/en-GB?utm_source=Trackr&utm_medium=tracker&utm_campaign=Germany_Finance_2027",
+      "trackr_url": "https://app.the-trackr.com/germany-finance/off-cycle-internships",
+      "opening_date": "2026-12-09T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-09T17:20:49.693Z"
+    },
+    {
+      "id": "u15x13tz2k",
+      "company": "GP Bullhound",
+      "name": "Future Stars Spring Week 2027 – Manchester",
+      "tracker": "uk-finance",
+      "type": "summer-internships",
+      "season": "2027",
+      "url": "https://app.sesametime.com/jobs/GPBullhoundCareers/c9c1a079-c6e9-4429-aa00-377fa702cc89/overview?_gl=1*yxjgok*_up*MQ..*_ga*NTMwNTc5NjM2LjE3OTY4MzYxMDQ.*_ga_C1G7T2YG10*czE3OTY4MzYxMDMkbzEkZzAkdDE3OTY4MzYxMDMkajYwJGwwJGgw*_ga_4JNY26TSTY*czE3OTY4MzYxMDMkbzEkZzAkdDE3OTY4MzYxMDMkajYwJGwwJGgw&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027",
+      "trackr_url": "https://app.the-trackr.com/uk-finance/summer-internships",
+      "opening_date": "2026-12-09T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-09T17:20:49.693Z"
+    },
+    {
+      "id": "s07se1yhgq",
+      "company": "GP Bullhound",
+      "name": "Future Stars Spring Week 2027 - London",
+      "tracker": "uk-finance",
+      "type": "summer-internships",
+      "season": "2027",
+      "url": "https://app.sesametime.com/jobs/GPBullhoundCareers/03e281d8-d2f6-4628-9629-14e8f2cd66b6/overview?_gl=1*yxjgok*_up*MQ..*_ga*NTMwNTc5NjM2LjE3OTY4MzYxMDQ.*_ga_C1G7T2YG10*czE3OTY4MzYxMDMkbzEkZzAkdDE3OTY4MzYxMDMkajYwJGwwJGgw*_ga_4JNY26TSTY*czE3OTY4MzYxMDMkbzEkZzAkdDE3OTY4MzYxMDMkajYwJGwwJGgw&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027",
+      "trackr_url": "https://app.the-trackr.com/uk-finance/summer-internships",
+      "opening_date": "2026-12-09T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-09T17:20:49.693Z"
+    },
     {
       "id": "c3h2nif3zr",
       "company": "Quantum Light",
@@ -3861,45 +3900,6 @@
       "opening_date": "2026-11-20T00:00:00.000Z",
       "closing_date": "2026-12-13T00:00:00.000Z",
       "opened_at": "2026-11-20T21:55:45.550Z"
-    },
-    {
-      "id": "hwrsiat7bg",
-      "company": "Mace",
-      "name": "2027 Apprenticeship Programme - UK",
-      "tracker": "uk-engineering",
-      "type": "apprenticeships",
-      "season": "2027",
-      "url": "https://careers.macegroup.com/gb/en/job/47971/2027-Apprenticeship-Programme-UK?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Engineering_2027",
-      "trackr_url": "https://app.the-trackr.com/uk-engineering/apprenticeships",
-      "opening_date": "2026-11-20T00:00:00.000Z",
-      "closing_date": "2026-12-13T00:00:00.000Z",
-      "opened_at": "2026-11-20T21:40:44.733Z"
-    },
-    {
-      "id": "ni9nnw41jd",
-      "company": "Mace Consult",
-      "name": "2027 Industrial Placement Programme - UK",
-      "tracker": "uk-engineering",
-      "type": "industrial-placements",
-      "season": "2027",
-      "url": "https://careers.macegroup.com/gb/en/job/48286/2027-Industrial-Placement-Programme-UK?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Engineering_2027",
-      "trackr_url": "https://app.the-trackr.com/uk-engineering/industrial-placements",
-      "opening_date": "2026-11-20T00:00:00.000Z",
-      "closing_date": "2026-12-13T00:00:00.000Z",
-      "opened_at": "2026-11-20T21:40:44.733Z"
-    },
-    {
-      "id": "jknjfvpwr6",
-      "company": "Mace Consult",
-      "name": "2027 Graduate Programme - UK",
-      "tracker": "uk-engineering",
-      "type": "graduate-programmes",
-      "season": "2027",
-      "url": "https://careers.macegroup.com/gb/en/job/47328/2027-Graduate-Programme-UK?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Engineering_2027",
-      "trackr_url": "https://app.the-trackr.com/uk-engineering/graduate-programmes",
-      "opening_date": "2026-11-20T00:00:00.000Z",
-      "closing_date": "2026-12-13T00:00:00.000Z",
-      "opened_at": "2026-11-20T21:40:44.733Z"
     }
   ]
 }
