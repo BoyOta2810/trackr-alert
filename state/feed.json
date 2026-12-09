@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-09T14:35:50.735Z",
+  "updated_at": "2026-12-09T15:15:51.291Z",
   "items": [
+    {
+      "id": "b580ln7q0a",
+      "company": "Capula Investment Management",
+      "name": "Discover Capula - London",
+      "tracker": "uk-finance",
+      "type": "spring-weeks",
+      "season": "2027",
+      "url": "https://apply.workable.com/capula-investment-management-ltd/j/67C15133C9/?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027",
+      "trackr_url": "https://app.the-trackr.com/uk-finance/spring-weeks",
+      "opening_date": "2026-12-09T00:00:00.000Z",
+      "closing_date": "2027-01-29T00:00:00.000Z",
+      "opened_at": "2026-12-09T15:15:51.291Z"
+    },
     {
       "id": "t6y6cqot31",
       "company": "Trackr",
@@ -3887,19 +3900,6 @@
       "opening_date": "2026-11-20T00:00:00.000Z",
       "closing_date": null,
       "opened_at": "2026-11-20T18:25:56.715Z"
-    },
-    {
-      "id": "tq0xkqhwn9",
-      "company": "Bain Capital",
-      "name": "2028 Special Situations Summer Analyst",
-      "tracker": "us-finance",
-      "type": "summer-internships",
-      "season": "2028",
-      "url": "https://baincapital.wd1.myworkdayjobs.com/en-US/External_Public/job/XMLNAME-2028-Special-Situations-Summer-Analyst_REQ_108440?utm_source=Trackr&utm_medium=tracker&utm_campaign=US_Finance_2028&source=Trackr",
-      "trackr_url": "https://app.the-trackr.com/us-finance-2028/summer-internships",
-      "opening_date": "2026-11-20T00:00:00.000Z",
-      "closing_date": null,
-      "opened_at": "2026-11-20T16:45:44.991Z"
     }
   ]
 }
