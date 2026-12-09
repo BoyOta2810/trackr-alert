@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-09T18:55:48.763Z",
+  "updated_at": "2026-12-09T19:06:06.662Z",
   "items": [
+    {
+      "id": "ukw6pg5m8e",
+      "company": "HM Land Registry",
+      "name": "Student Placement - Junior Software Developer",
+      "tracker": "uk-tech",
+      "type": "industrial-placements",
+      "season": "2027",
+      "url": "https://www.civilservicejobs.service.gov.uk/csr/jobs.cgi?jcode=2024659&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
+      "trackr_url": "https://app.the-trackr.com/uk-tech/industrial-placements",
+      "opening_date": "2026-12-09T00:00:00.000Z",
+      "closing_date": "2027-01-04T00:00:00.000Z",
+      "opened_at": "2026-12-09T19:06:06.662Z"
+    },
     {
       "id": "kk9nw6su0f",
       "company": "Fiduciam",
@@ -3885,19 +3898,6 @@
       "url": "https://job-boards.greenhouse.io/gcmgrosvenor/jobs/8208687003?utm_source=Trackr&utm_medium=tracker&utm_campaign=US_Finance_2027&gh_src=Trackr",
       "trackr_url": "https://app.the-trackr.com/us-finance-2027/summer-internships",
       "opening_date": "2026-11-21T00:00:00.000Z",
-      "closing_date": null,
-      "opened_at": "2026-11-21T13:15:52.816Z"
-    },
-    {
-      "id": "jwst5gscw3",
-      "company": "Axon",
-      "name": "2027 Software Engineering Internship",
-      "tracker": "uk-tech",
-      "type": "summer-internships",
-      "season": "2027",
-      "url": "https://job-boards.greenhouse.io/axontalentcommunity/jobs/8159006003?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027&gh_src=Trackr",
-      "trackr_url": "https://app.the-trackr.com/uk-tech/summer-internships",
-      "opening_date": "2026-11-20T00:00:00.000Z",
       "closing_date": null,
       "opened_at": "2026-11-21T13:15:52.816Z"
     }
