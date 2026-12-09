@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-09T09:05:45.777Z",
+  "updated_at": "2026-12-09T09:16:01.263Z",
   "items": [
+    {
+      "id": "28f56a1xf7",
+      "company": "Allianz Global Investors",
+      "name": "Intern, Fixed Income",
+      "tracker": "hong-kong-finance",
+      "type": "off-cycle-internships",
+      "season": "2027",
+      "url": "https://careers.allianz.com/global/en/job/111477/Intern-Fixed-Income-Limited-to-6-months?utm_source=Trackr&utm_medium=tracker&utm_campaign=Hong_Kong_Finance_2027",
+      "trackr_url": "https://app.the-trackr.com/hong-kong-finance/off-cycle-internships",
+      "opening_date": "2026-12-09T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-09T09:16:01.263Z"
+    },
     {
       "id": "eeqoagxg7a",
       "company": "Macquarie Group",
@@ -3887,19 +3900,6 @@
       "opening_date": "2026-11-20T00:00:00.000Z",
       "closing_date": "2027-01-31T00:00:00.000Z",
       "opened_at": "2026-11-20T14:45:47.024Z"
-    },
-    {
-      "id": "hmf4vbnsf5",
-      "company": "Ardian",
-      "name": "Corporate Finance Intern - January 2027",
-      "tracker": "uk-finance",
-      "type": "off-cycle-internships",
-      "season": "2027",
-      "url": "https://ardian.wd103.myworkdayjobs.com/en-US/ArdianCareers/job/London/Corporate-Finance-Intern---January-2027---London_JR1002346?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027&source=Trackr",
-      "trackr_url": "https://app.the-trackr.com/uk-finance/off-cycle-internships",
-      "opening_date": "2026-11-20T00:00:00.000Z",
-      "closing_date": null,
-      "opened_at": "2026-11-20T11:16:02.277Z"
     }
   ]
 }
