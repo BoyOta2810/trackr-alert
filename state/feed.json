@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-09T15:15:51.291Z",
+  "updated_at": "2026-12-09T16:50:49.334Z",
   "items": [
+    {
+      "id": "twiav5mr2j",
+      "company": "Zeus Capital",
+      "name": "Zeus 2027 Internship",
+      "tracker": "uk-finance",
+      "type": "summer-internships",
+      "season": "2027",
+      "url": "https://zeuscapital.co.uk/news/zeus-2027-internship/?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027",
+      "trackr_url": "https://app.the-trackr.com/uk-finance/summer-internships",
+      "opening_date": "2026-12-09T00:00:00.000Z",
+      "closing_date": "2026-12-18T00:00:00.000Z",
+      "opened_at": "2026-12-09T16:50:49.334Z"
+    },
     {
       "id": "b580ln7q0a",
       "company": "Capula Investment Management",
@@ -3883,19 +3896,6 @@
       "type": "off-cycle-internships",
       "season": "2027",
       "url": "https://nb.wd1.myworkdayjobs.com/en-US/NBCareers/job/Frankfurt/Intern---Germany-Institutional_R0012846?utm_source=Trackr&utm_medium=tracker&utm_campaign=Germany_Finance_2027&source=Trackr",
-      "trackr_url": "https://app.the-trackr.com/germany-finance/off-cycle-internships",
-      "opening_date": "2026-11-20T00:00:00.000Z",
-      "closing_date": null,
-      "opened_at": "2026-11-20T18:25:56.715Z"
-    },
-    {
-      "id": "bz7pa7l0iu",
-      "company": "Lincoln International",
-      "name": "Capital Advisory Internship - Q1 2027",
-      "tracker": "germany-finance",
-      "type": "off-cycle-internships",
-      "season": "2027",
-      "url": "https://www.lincolninternational.com/greenhouse/?gh_jid=8029854&utm_source=Trackr&utm_medium=tracker&utm_campaign=Germany_Finance_2027&gh_src=Trackr",
       "trackr_url": "https://app.the-trackr.com/germany-finance/off-cycle-internships",
       "opening_date": "2026-11-20T00:00:00.000Z",
       "closing_date": null,
