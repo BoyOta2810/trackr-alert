@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-09T19:06:06.662Z",
+  "updated_at": "2026-12-09T19:10:49.038Z",
   "items": [
+    {
+      "id": "sqeppod4qo",
+      "company": "Seagate Technology",
+      "name": "Finance Intern - Global Accounting",
+      "tracker": "uk-finance",
+      "type": "industrial-placements",
+      "season": "2027",
+      "url": "https://seagatecareers.com/job/Finance-Intern-Global-Accounting/15142-en_US?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027",
+      "trackr_url": "https://app.the-trackr.com/uk-finance/industrial-placements",
+      "opening_date": "2026-12-09T00:00:00.000Z",
+      "closing_date": "2027-01-17T00:00:00.000Z",
+      "opened_at": "2026-12-09T19:10:49.038Z"
+    },
     {
       "id": "ukw6pg5m8e",
       "company": "HM Land Registry",
@@ -3887,19 +3900,6 @@
       "opening_date": "2026-09-21T00:00:00.000Z",
       "closing_date": null,
       "opened_at": "2026-11-21T13:20:48.174Z"
-    },
-    {
-      "id": "9625uqsxd8",
-      "company": "GCM Grosvenor",
-      "name": "2027 Credit Summer Intern",
-      "tracker": "us-finance",
-      "type": "summer-internships",
-      "season": "2027",
-      "url": "https://job-boards.greenhouse.io/gcmgrosvenor/jobs/8208687003?utm_source=Trackr&utm_medium=tracker&utm_campaign=US_Finance_2027&gh_src=Trackr",
-      "trackr_url": "https://app.the-trackr.com/us-finance-2027/summer-internships",
-      "opening_date": "2026-11-21T00:00:00.000Z",
-      "closing_date": null,
-      "opened_at": "2026-11-21T13:15:52.816Z"
     }
   ]
 }

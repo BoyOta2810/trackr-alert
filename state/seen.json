@@ -2944,7 +2944,8 @@
     "u15x13tz2k": "2026-12-09T17:20:49.693Z",
     "ivvxjpn1v7": "2026-12-09T17:20:49.693Z",
     "kk9nw6su0f": "2026-12-09T18:55:48.763Z",
-    "ukw6pg5m8e": "2026-12-09T19:06:06.662Z"
+    "ukw6pg5m8e": "2026-12-09T19:06:06.662Z",
+    "sqeppod4qo": "2026-12-09T19:10:49.038Z"
   },
   "telegram": {
     "offset": 909628763,
@@ -2988,5 +2989,10 @@
     "germany-finance/graduate-programmes": true,
     "hong-kong-finance/summer-internships": true,
     "hong-kong-finance/off-cycle-internships": true
+  },
+  "failure": {
+    "since": "2026-12-09T19:11:32.809Z",
+    "lastAlert": 1796843492809,
+    "reason": "Every notification failed for 3 programme(s)"
   }
 }
