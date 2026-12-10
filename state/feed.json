@@ -1,6 +1,32 @@
 {
-  "updated_at": "2026-12-10T18:41:00.533Z",
+  "updated_at": "2026-12-10T18:45:46.269Z",
   "items": [
+    {
+      "id": "jjlagm7gpn",
+      "company": "GRAYCE",
+      "name": "Graduate Data Consultant",
+      "tracker": "uk-tech",
+      "type": "graduate-programmes",
+      "season": "2027",
+      "url": "https://apply.workable.com/grayce/j/59288B9C95/?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
+      "trackr_url": "https://app.the-trackr.com/uk-tech/graduate-programmes",
+      "opening_date": "2026-12-10T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-10T18:45:46.269Z"
+    },
+    {
+      "id": "fglugs8zah",
+      "company": "GRAYCE",
+      "name": "Graduate Technology Consultant",
+      "tracker": "uk-tech",
+      "type": "graduate-programmes",
+      "season": "2027",
+      "url": "https://apply.workable.com/grayce/j/45A13392FB/?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
+      "trackr_url": "https://app.the-trackr.com/uk-tech/graduate-programmes",
+      "opening_date": "2026-12-10T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-10T18:45:46.269Z"
+    },
     {
       "id": "bwjcls973o",
       "company": "Longshot Systems",
@@ -3870,32 +3896,6 @@
       "type": "graduate-programmes",
       "season": "2027",
       "url": "https://jobs.dwrcymru.com/job/Rhyl-Scientific-Delivery-Graduate-Wale-LL18-5TQ/1378113257/?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Engineering_2027",
-      "trackr_url": "https://app.the-trackr.com/uk-engineering/graduate-programmes",
-      "opening_date": "2026-11-21T00:00:00.000Z",
-      "closing_date": "2026-12-20T00:00:00.000Z",
-      "opened_at": "2026-11-23T12:50:44.833Z"
-    },
-    {
-      "id": "k1wap1lxov",
-      "company": "Welsh Water",
-      "name": "Electrical Engineering Graduate",
-      "tracker": "uk-engineering",
-      "type": "graduate-programmes",
-      "season": "2027",
-      "url": "https://jobs.dwrcymru.com/job/Rhyl-Electrical-Engineering-Graduate-Wale-LL18-5TQ/1378128457/?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Engineering_2027",
-      "trackr_url": "https://app.the-trackr.com/uk-engineering/graduate-programmes",
-      "opening_date": "2026-11-21T00:00:00.000Z",
-      "closing_date": "2026-12-20T00:00:00.000Z",
-      "opened_at": "2026-11-23T12:50:44.833Z"
-    },
-    {
-      "id": "iwucp7s325",
-      "company": "Welsh Water",
-      "name": "Scientific Delivery Graduate",
-      "tracker": "uk-engineering",
-      "type": "graduate-programmes",
-      "season": "2027",
-      "url": "https://jobs.dwrcymru.com/job/Carmarthen-Scientific-Delivery-Graduate-Wale-SA31-2NF/1378109957/?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Engineering_2027",
       "trackr_url": "https://app.the-trackr.com/uk-engineering/graduate-programmes",
       "opening_date": "2026-11-21T00:00:00.000Z",
       "closing_date": "2026-12-20T00:00:00.000Z",
