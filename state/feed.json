@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-10T15:41:00.573Z",
+  "updated_at": "2026-12-10T15:45:51.629Z",
   "items": [
+    {
+      "id": "vdcbqy5xab",
+      "company": "Nordic Semiconductor",
+      "name": "Summer Internship 2027 - Wi-Fi SoC Software",
+      "tracker": "uk-tech",
+      "type": "summer-internships",
+      "season": "2027",
+      "url": "https://careers.nordicsemi.com/jobs/8854498-summer-internship-2027-wi-fi-soc-software-uk?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
+      "trackr_url": "https://app.the-trackr.com/uk-tech/summer-internships",
+      "opening_date": "2026-12-10T00:00:00.000Z",
+      "closing_date": "2027-01-31T00:00:00.000Z",
+      "opened_at": "2026-12-10T15:45:51.629Z"
+    },
     {
       "id": "x8j02qewjm",
       "company": "Partners Group",
@@ -3883,19 +3896,6 @@
       "type": "graduate-programmes",
       "season": "2027",
       "url": "https://www.careers.severntrent.com/job/Coventry-Graduate-Technology-Programme-Engl/1378127057/?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
-      "trackr_url": "https://app.the-trackr.com/uk-tech/graduate-programmes",
-      "opening_date": "2026-11-23T00:00:00.000Z",
-      "closing_date": "2027-01-03T00:00:00.000Z",
-      "opened_at": "2026-11-23T10:36:01.404Z"
-    },
-    {
-      "id": "7zoqa0q358",
-      "company": "Severn Trent",
-      "name": "Graduate Data and Digital Programme",
-      "tracker": "uk-tech",
-      "type": "graduate-programmes",
-      "season": "2027",
-      "url": "https://www.careers.severntrent.com/job/Coventry-Graduate-Data-and-Digital-Programme-Engl/1378129257/?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
       "trackr_url": "https://app.the-trackr.com/uk-tech/graduate-programmes",
       "opening_date": "2026-11-23T00:00:00.000Z",
       "closing_date": "2027-01-03T00:00:00.000Z",
