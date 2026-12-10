@@ -1,6 +1,32 @@
 {
-  "updated_at": "2026-12-10T18:45:46.269Z",
+  "updated_at": "2026-12-10T18:50:49.101Z",
   "items": [
+    {
+      "id": "4evl1xjt3k",
+      "company": "GRAYCE",
+      "name": "Graduate Business Consultant",
+      "tracker": "uk-finance",
+      "type": "graduate-programmes",
+      "season": "2027",
+      "url": "https://apply.workable.com/grayce/j/17CFE3184E/?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027",
+      "trackr_url": "https://app.the-trackr.com/uk-finance/graduate-programmes",
+      "opening_date": "2026-12-10T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-10T18:50:49.101Z"
+    },
+    {
+      "id": "4anhmq0f81",
+      "company": "GRAYCE",
+      "name": "Graduate Finance Analyst",
+      "tracker": "uk-finance",
+      "type": "graduate-programmes",
+      "season": "2027",
+      "url": "https://apply.workable.com/grayce/j/6A5CB0D046/?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027",
+      "trackr_url": "https://app.the-trackr.com/uk-finance/graduate-programmes",
+      "opening_date": "2026-12-10T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-10T18:50:49.101Z"
+    },
     {
       "id": "jjlagm7gpn",
       "company": "GRAYCE",
@@ -3870,32 +3896,6 @@
       "type": "graduate-programmes",
       "season": "2027",
       "url": "https://jobs.dwrcymru.com/job/Newport-Optimisation-Science-Graduate-Wale-NP10-8FZ/1378125157/?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Engineering_2027",
-      "trackr_url": "https://app.the-trackr.com/uk-engineering/graduate-programmes",
-      "opening_date": "2026-11-21T00:00:00.000Z",
-      "closing_date": "2026-12-20T00:00:00.000Z",
-      "opened_at": "2026-11-23T12:50:44.833Z"
-    },
-    {
-      "id": "pgrrmeec8x",
-      "company": "Welsh Water",
-      "name": "Process Engineering Graduate",
-      "tracker": "uk-engineering",
-      "type": "graduate-programmes",
-      "season": "2027",
-      "url": "https://jobs.dwrcymru.com/job/Newport-Process-Engineering-Graduate-Wale-NP10-8FZ/1378127557/?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Engineering_2027",
-      "trackr_url": "https://app.the-trackr.com/uk-engineering/graduate-programmes",
-      "opening_date": "2026-11-21T00:00:00.000Z",
-      "closing_date": "2026-12-20T00:00:00.000Z",
-      "opened_at": "2026-11-23T12:50:44.833Z"
-    },
-    {
-      "id": "m38bwlgw8y",
-      "company": "Welsh Water",
-      "name": "Scientific Delivery Graduate",
-      "tracker": "uk-engineering",
-      "type": "graduate-programmes",
-      "season": "2027",
-      "url": "https://jobs.dwrcymru.com/job/Rhyl-Scientific-Delivery-Graduate-Wale-LL18-5TQ/1378113257/?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Engineering_2027",
       "trackr_url": "https://app.the-trackr.com/uk-engineering/graduate-programmes",
       "opening_date": "2026-11-21T00:00:00.000Z",
       "closing_date": "2026-12-20T00:00:00.000Z",
