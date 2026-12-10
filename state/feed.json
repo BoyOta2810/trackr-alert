@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-10T15:35:45.867Z",
+  "updated_at": "2026-12-10T15:41:00.573Z",
   "items": [
+    {
+      "id": "x8j02qewjm",
+      "company": "Partners Group",
+      "name": "Intern - Liquid Credit Research (6-12 months)",
+      "tracker": "uk-finance",
+      "type": "off-cycle-internships",
+      "season": "2027",
+      "url": "https://jobs.smartrecruiters.com/PartnersGroupAG/744000166413918-intern-liquid-credit-research-6-12-months-?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027&trid=Trackr&dcr_ci=Trackr",
+      "trackr_url": "https://app.the-trackr.com/uk-finance/off-cycle-internships",
+      "opening_date": "2026-12-10T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-10T15:41:00.573Z"
+    },
     {
       "id": "rf4e7mz9r7",
       "company": "Blockchain.com",
@@ -3884,19 +3897,6 @@
       "season": "2027",
       "url": "https://www.careers.severntrent.com/job/Coventry-Graduate-Data-and-Digital-Programme-Engl/1378129257/?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
       "trackr_url": "https://app.the-trackr.com/uk-tech/graduate-programmes",
-      "opening_date": "2026-11-23T00:00:00.000Z",
-      "closing_date": "2027-01-03T00:00:00.000Z",
-      "opened_at": "2026-11-23T10:36:01.404Z"
-    },
-    {
-      "id": "y74myjyon4",
-      "company": "Severn Trent",
-      "name": "Summer Placement - Cyber",
-      "tracker": "uk-tech",
-      "type": "summer-internships",
-      "season": "2027",
-      "url": "https://www.careers.severntrent.com/job/Coventry-Summer-Placement-Cyber-Engl/1378143357/?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
-      "trackr_url": "https://app.the-trackr.com/uk-tech/summer-internships",
       "opening_date": "2026-11-23T00:00:00.000Z",
       "closing_date": "2027-01-03T00:00:00.000Z",
       "opened_at": "2026-11-23T10:36:01.404Z"
