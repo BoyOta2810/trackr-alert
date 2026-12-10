@@ -1,6 +1,32 @@
 {
-  "updated_at": "2026-12-10T18:10:45.668Z",
+  "updated_at": "2026-12-10T18:41:00.533Z",
   "items": [
+    {
+      "id": "bwjcls973o",
+      "company": "Longshot Systems",
+      "name": "Graduate Machine Learning Researcher",
+      "tracker": "uk-tech",
+      "type": "graduate-programmes",
+      "season": "2027",
+      "url": "https://apply.workable.com/longshot-systems-ltd/j/EA27D81554/?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
+      "trackr_url": "https://app.the-trackr.com/uk-tech/graduate-programmes",
+      "opening_date": "2026-12-10T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-10T18:41:00.533Z"
+    },
+    {
+      "id": "g2jcs5eyws",
+      "company": "Onyx Capital Group",
+      "name": "Graduate Trader",
+      "tracker": "uk-finance",
+      "type": "graduate-programmes",
+      "season": "2027",
+      "url": "https://apply.workable.com/onyx-capital-group/j/0AD579CC5A?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027",
+      "trackr_url": "https://app.the-trackr.com/uk-finance/graduate-programmes",
+      "opening_date": "2026-12-10T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-10T18:41:00.533Z"
+    },
     {
       "id": "5aj6ljo9io",
       "company": "IBM",
@@ -3870,32 +3896,6 @@
       "type": "graduate-programmes",
       "season": "2027",
       "url": "https://jobs.dwrcymru.com/job/Carmarthen-Scientific-Delivery-Graduate-Wale-SA31-2NF/1378109957/?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Engineering_2027",
-      "trackr_url": "https://app.the-trackr.com/uk-engineering/graduate-programmes",
-      "opening_date": "2026-11-21T00:00:00.000Z",
-      "closing_date": "2026-12-20T00:00:00.000Z",
-      "opened_at": "2026-11-23T12:50:44.833Z"
-    },
-    {
-      "id": "7hjjqs6epv",
-      "company": "Welsh Water",
-      "name": "Hydraulic Modelling Graduate",
-      "tracker": "uk-engineering",
-      "type": "graduate-programmes",
-      "season": "2027",
-      "url": "https://jobs.dwrcymru.com/job/Newport-Hydraulic-Modelling-Graduate-Wale-NP10-8FZ/1378129857/?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Engineering_2027",
-      "trackr_url": "https://app.the-trackr.com/uk-engineering/graduate-programmes",
-      "opening_date": "2026-11-21T00:00:00.000Z",
-      "closing_date": "2026-12-20T00:00:00.000Z",
-      "opened_at": "2026-11-23T12:50:44.833Z"
-    },
-    {
-      "id": "28vp3sbd83",
-      "company": "Welsh Water",
-      "name": "Scientific Delivery Internship",
-      "tracker": "uk-engineering",
-      "type": "graduate-programmes",
-      "season": "2027",
-      "url": "https://jobs.dwrcymru.com/job/Cardiff-Scientific-Delivery-Internship-Wale-CF-0LT/1378200457/?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Engineering_2027",
       "trackr_url": "https://app.the-trackr.com/uk-engineering/graduate-programmes",
       "opening_date": "2026-11-21T00:00:00.000Z",
       "closing_date": "2026-12-20T00:00:00.000Z",
