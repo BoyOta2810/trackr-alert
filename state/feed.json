@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-10T15:45:51.629Z",
+  "updated_at": "2026-12-10T17:20:48.217Z",
   "items": [
+    {
+      "id": "nte49219o5",
+      "company": "RBC Capital Markets",
+      "name": "Investment Banking: 2027 Data Analytics Placement Analyst",
+      "tracker": "uk-tech",
+      "type": "industrial-placements",
+      "season": "2027",
+      "url": "https://rbccmgraduates.gtisolutions.co.uk/investment-banking---business-management-data-analytics-industrial-placement/412/viewdetails?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
+      "trackr_url": "https://app.the-trackr.com/uk-tech/industrial-placements",
+      "opening_date": "2026-12-10T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-10T17:20:48.217Z"
+    },
     {
       "id": "vdcbqy5xab",
       "company": "Nordic Semiconductor",
@@ -3883,19 +3896,6 @@
       "type": "graduate-programmes",
       "season": "2027",
       "url": "https://www.careers.severntrent.com/job/Coventry-Graduate-AI-Transformation-Engl/1378128157/?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
-      "trackr_url": "https://app.the-trackr.com/uk-tech/graduate-programmes",
-      "opening_date": "2026-11-23T00:00:00.000Z",
-      "closing_date": "2027-01-03T00:00:00.000Z",
-      "opened_at": "2026-11-23T10:36:01.404Z"
-    },
-    {
-      "id": "v44w2vc1e3",
-      "company": "Severn Trent",
-      "name": "Graduate Technology Programme",
-      "tracker": "uk-tech",
-      "type": "graduate-programmes",
-      "season": "2027",
-      "url": "https://www.careers.severntrent.com/job/Coventry-Graduate-Technology-Programme-Engl/1378127057/?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
       "trackr_url": "https://app.the-trackr.com/uk-tech/graduate-programmes",
       "opening_date": "2026-11-23T00:00:00.000Z",
       "closing_date": "2027-01-03T00:00:00.000Z",
