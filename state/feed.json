@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-10T17:20:48.217Z",
+  "updated_at": "2026-12-10T17:25:55.000Z",
   "items": [
+    {
+      "id": "fuv5egxqw6",
+      "company": "Allianz Global Investors",
+      "name": "Intern - Infrastructure Direct",
+      "tracker": "uk-finance",
+      "type": "off-cycle-internships",
+      "season": "2027",
+      "url": "https://careers.allianz.com/global/en/job/111348/Intern-Infrastructure-Direct?utm_campaign=UK_Finance_2027&utm_source=Trackr&utm_medium=tracker",
+      "trackr_url": "https://app.the-trackr.com/uk-finance/off-cycle-internships",
+      "opening_date": "2026-12-10T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-10T17:25:55.000Z"
+    },
     {
       "id": "nte49219o5",
       "company": "RBC Capital Markets",
@@ -3887,19 +3900,6 @@
       "opening_date": "2026-11-23T00:00:00.000Z",
       "closing_date": null,
       "opened_at": "2026-11-23T10:41:01.344Z"
-    },
-    {
-      "id": "ztsxpzig4y",
-      "company": "Severn Trent",
-      "name": "Graduate AI Transformation",
-      "tracker": "uk-tech",
-      "type": "graduate-programmes",
-      "season": "2027",
-      "url": "https://www.careers.severntrent.com/job/Coventry-Graduate-AI-Transformation-Engl/1378128157/?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
-      "trackr_url": "https://app.the-trackr.com/uk-tech/graduate-programmes",
-      "opening_date": "2026-11-23T00:00:00.000Z",
-      "closing_date": "2027-01-03T00:00:00.000Z",
-      "opened_at": "2026-11-23T10:36:01.404Z"
     }
   ]
 }
