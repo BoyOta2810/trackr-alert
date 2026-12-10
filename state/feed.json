@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-10T17:25:55.000Z",
+  "updated_at": "2026-12-10T18:10:45.668Z",
   "items": [
+    {
+      "id": "5aj6ljo9io",
+      "company": "IBM",
+      "name": "Graduate Back-End Developer",
+      "tracker": "uk-tech",
+      "type": "graduate-programmes",
+      "season": "2027",
+      "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=148560&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
+      "trackr_url": "https://app.the-trackr.com/uk-tech/graduate-programmes",
+      "opening_date": "2026-12-10T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-10T18:10:45.668Z"
+    },
     {
       "id": "fuv5egxqw6",
       "company": "Allianz Global Investors",
@@ -3887,19 +3900,6 @@
       "opening_date": "2026-11-21T00:00:00.000Z",
       "closing_date": "2026-12-20T00:00:00.000Z",
       "opened_at": "2026-11-23T12:50:44.833Z"
-    },
-    {
-      "id": "urdkthu5lh",
-      "company": "OakNorth",
-      "name": "Intern - Ventures",
-      "tracker": "uk-finance",
-      "type": "off-cycle-internships",
-      "season": "2027",
-      "url": "https://jobs.ashbyhq.com/oaknorth/2f8b9cce-94b8-41d9-9575-b18c35b2379f?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027",
-      "trackr_url": "https://app.the-trackr.com/uk-finance/off-cycle-internships",
-      "opening_date": "2026-11-23T00:00:00.000Z",
-      "closing_date": null,
-      "opened_at": "2026-11-23T10:41:01.344Z"
     }
   ]
 }
