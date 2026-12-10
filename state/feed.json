@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-09T23:45:44.304Z",
+  "updated_at": "2026-12-10T09:45:45.961Z",
   "items": [
+    {
+      "id": "ctex32t862",
+      "company": "Knight Frank",
+      "name": "Opening Doors to Property",
+      "tracker": "uk-finance",
+      "type": "spring-weeks",
+      "season": "2027",
+      "url": "https://knightfrankearlycareers.com/jobs/opening-doors-to-property/?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027",
+      "trackr_url": "https://app.the-trackr.com/uk-finance/spring-weeks",
+      "opening_date": "2026-12-07T00:00:00.000Z",
+      "closing_date": "2027-01-18T00:00:00.000Z",
+      "opened_at": "2026-12-10T09:45:45.961Z"
+    },
     {
       "id": "h8f69ersb1",
       "company": "Holiday Extras",
@@ -3886,19 +3899,6 @@
       "trackr_url": "https://app.the-trackr.com/hong-kong-finance/summer-internships",
       "opening_date": "2026-11-23T00:00:00.000Z",
       "closing_date": null,
-      "opened_at": "2026-11-23T10:25:46.293Z"
-    },
-    {
-      "id": "fnybb5x6y8",
-      "company": "Capital One",
-      "name": "Technology Graduate",
-      "tracker": "uk-tech",
-      "type": "graduate-programmes",
-      "season": "2027",
-      "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Technology-Graduate_R999267?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027&source=Trackr",
-      "trackr_url": "https://app.the-trackr.com/uk-tech/graduate-programmes",
-      "opening_date": "2026-08-27T00:00:00.000Z",
-      "closing_date": "2026-11-30T00:00:00.000Z",
       "opened_at": "2026-11-23T10:25:46.293Z"
     }
   ]
