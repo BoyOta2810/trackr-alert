@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-10T09:45:45.961Z",
+  "updated_at": "2026-12-10T14:21:08.147Z",
   "items": [
+    {
+      "id": "yyx3r7tvs3",
+      "company": "Taylor Hobson",
+      "name": "Student Placement - Software Engineer",
+      "tracker": "uk-tech",
+      "type": "industrial-placements",
+      "season": "2027",
+      "url": "https://jobs.ametek.com/job/Leicester-Student-Placement-Software-Engineer-LEC-LE49JD/1457508400/?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
+      "trackr_url": "https://app.the-trackr.com/uk-tech/industrial-placements",
+      "opening_date": "2026-12-10T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-10T14:21:08.147Z"
+    },
     {
       "id": "ctex32t862",
       "company": "Knight Frank",
@@ -3887,19 +3900,6 @@
       "opening_date": "2026-11-23T00:00:00.000Z",
       "closing_date": "2027-01-03T00:00:00.000Z",
       "opened_at": "2026-11-23T10:30:55.030Z"
-    },
-    {
-      "id": "6lu31sruv5",
-      "company": "DWS",
-      "name": "2027 Summer Internship - Client Coverage",
-      "tracker": "hong-kong-finance",
-      "type": "summer-internships",
-      "season": "2027",
-      "url": "https://db.wd3.myworkdayjobs.com/en-US/DBWebsite/job/Hong-Kong-Intl-Commerce-Ctr/XMLNAME-2027-Summer-Internship---Client-Coverage--Xtrackers---Private-Wealth-Sales----Hong-Kong-SAR_R0445556-1?utm_source=Trackr&utm_medium=tracker&utm_campaign=Hong_Kong_Finance_2027&source=Trackr",
-      "trackr_url": "https://app.the-trackr.com/hong-kong-finance/summer-internships",
-      "opening_date": "2026-11-23T00:00:00.000Z",
-      "closing_date": null,
-      "opened_at": "2026-11-23T10:25:46.293Z"
     }
   ]
 }
