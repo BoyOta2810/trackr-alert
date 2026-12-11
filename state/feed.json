@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-11T18:00:49.877Z",
+  "updated_at": "2026-12-11T18:20:52.019Z",
   "items": [
+    {
+      "id": "llxdub5rbc",
+      "company": "KBRA UK",
+      "name": "2027 Intern - CMBS",
+      "tracker": "uk-finance",
+      "type": "off-cycle-internships",
+      "season": "2027",
+      "url": "https://job-boards.greenhouse.io/krollbondratingagency/jobs/8971637002?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027&gh_src=Trackr",
+      "trackr_url": "https://app.the-trackr.com/uk-finance/off-cycle-internships",
+      "opening_date": "2026-12-11T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-11T18:20:52.019Z"
+    },
     {
       "id": "uhco25svzv",
       "company": "Welltower",
@@ -3883,19 +3896,6 @@
       "type": "graduate-programmes",
       "season": "2027",
       "url": "https://www.careers.severntrent.com/job/Derby-Graduate-Modelling-&-Hydraulics-Programme-Engl/1378137757/?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Engineering_2027",
-      "trackr_url": "https://app.the-trackr.com/uk-engineering/graduate-programmes",
-      "opening_date": "2026-11-21T00:00:00.000Z",
-      "closing_date": "2027-01-03T00:00:00.000Z",
-      "opened_at": "2026-11-23T13:01:00.671Z"
-    },
-    {
-      "id": "76dx5goyrz",
-      "company": "Severn Trent",
-      "name": "Graduate Construction & Engineering Project Manager",
-      "tracker": "uk-engineering",
-      "type": "graduate-programmes",
-      "season": "2027",
-      "url": "https://www.careers.severntrent.com/search/?q=graduate&q2=&alertId=&locationsearch=&title=Graduate+Construction+%26+Engineering+Project+Manage&department=&location=&date=&facility=&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Engineering_2027#searchresults",
       "trackr_url": "https://app.the-trackr.com/uk-engineering/graduate-programmes",
       "opening_date": "2026-11-21T00:00:00.000Z",
       "closing_date": "2027-01-03T00:00:00.000Z",
