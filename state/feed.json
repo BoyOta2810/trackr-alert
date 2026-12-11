@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-11T16:21:01.162Z",
+  "updated_at": "2026-12-11T17:16:04.155Z",
   "items": [
+    {
+      "id": "di5vlokeou",
+      "company": "Citi",
+      "name": "Sales and Trading, Full Time Analyst, 2027",
+      "tracker": "france-finance",
+      "type": "graduate-programmes",
+      "season": "2027",
+      "url": "https://jobs.citi.com/job/paris/markets-sales-and-trading-full-time-analyst-paris-france-2027/287/100093431904?utm_source=Trackr&utm_medium=tracker&utm_campaign=France_Finance_2027",
+      "trackr_url": "https://app.the-trackr.com/france-finance/graduate-programmes",
+      "opening_date": "2026-12-10T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-11T17:16:04.155Z"
+    },
     {
       "id": "ze5z14mgb4",
       "company": "CFC",
@@ -3887,19 +3900,6 @@
       "opening_date": "2026-11-21T00:00:00.000Z",
       "closing_date": "2027-01-03T00:00:00.000Z",
       "opened_at": "2026-11-23T13:01:00.671Z"
-    },
-    {
-      "id": "5ukkyqsii0",
-      "company": "Welsh Water",
-      "name": "Scientific Delivery Internship",
-      "tracker": "uk-engineering",
-      "type": "summer-internships",
-      "season": "2027",
-      "url": "https://jobs.dwrcymru.com/job/Cardiff-Scientific-Delivery-Internship-Wale-CF-0LT/1378200457/?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Engineering_2027",
-      "trackr_url": "https://app.the-trackr.com/uk-engineering/summer-internships",
-      "opening_date": "2026-11-23T00:00:00.000Z",
-      "closing_date": "2026-12-20T00:00:00.000Z",
-      "opened_at": "2026-11-23T12:50:44.833Z"
     }
   ]
 }
