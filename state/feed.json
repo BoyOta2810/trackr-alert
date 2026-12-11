@@ -1,6 +1,32 @@
 {
-  "updated_at": "2026-12-10T18:50:49.101Z",
+  "updated_at": "2026-12-11T16:21:01.162Z",
   "items": [
+    {
+      "id": "ze5z14mgb4",
+      "company": "CFC",
+      "name": "Cyber Security Industrial Placement - 2027",
+      "tracker": "uk-tech",
+      "type": "industrial-placements",
+      "season": "2027",
+      "url": "https://cfc.pinpointhq.com/en/postings/496db543-36c7-4fc8-bc7d-a4ca5b32334a?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
+      "trackr_url": "https://app.the-trackr.com/uk-tech/industrial-placements",
+      "opening_date": "2026-12-11T00:00:00.000Z",
+      "closing_date": "2027-01-10T00:00:00.000Z",
+      "opened_at": "2026-12-11T16:21:01.162Z"
+    },
+    {
+      "id": "xbjrto3r9n",
+      "company": "CFC",
+      "name": "Technology Industrial Placement - 2027",
+      "tracker": "uk-tech",
+      "type": "industrial-placements",
+      "season": "2027",
+      "url": "https://cfc.pinpointhq.com/en/postings/a85026bd-8ece-447d-b1c4-79c69975e37d?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
+      "trackr_url": "https://app.the-trackr.com/uk-tech/industrial-placements",
+      "opening_date": "2026-12-11T00:00:00.000Z",
+      "closing_date": "2027-01-10T00:00:00.000Z",
+      "opened_at": "2026-12-11T16:21:01.162Z"
+    },
     {
       "id": "4evl1xjt3k",
       "company": "GRAYCE",
@@ -3872,32 +3898,6 @@
       "url": "https://jobs.dwrcymru.com/job/Cardiff-Scientific-Delivery-Internship-Wale-CF-0LT/1378200457/?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Engineering_2027",
       "trackr_url": "https://app.the-trackr.com/uk-engineering/summer-internships",
       "opening_date": "2026-11-23T00:00:00.000Z",
-      "closing_date": "2026-12-20T00:00:00.000Z",
-      "opened_at": "2026-11-23T12:50:44.833Z"
-    },
-    {
-      "id": "tpwqikmier",
-      "company": "Welsh Water",
-      "name": "Process Engineering Graduate",
-      "tracker": "uk-engineering",
-      "type": "graduate-programmes",
-      "season": "2027",
-      "url": "https://jobs.dwrcymru.com/job/Caernarfon-Process-Engineering-Graduate-Wale-LL54-5UD/1378126057/?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Engineering_2027",
-      "trackr_url": "https://app.the-trackr.com/uk-engineering/graduate-programmes",
-      "opening_date": "2026-11-21T00:00:00.000Z",
-      "closing_date": "2026-12-20T00:00:00.000Z",
-      "opened_at": "2026-11-23T12:50:44.833Z"
-    },
-    {
-      "id": "t33j86mya0",
-      "company": "Welsh Water",
-      "name": "Optimisation Science Graduate",
-      "tracker": "uk-engineering",
-      "type": "graduate-programmes",
-      "season": "2027",
-      "url": "https://jobs.dwrcymru.com/job/Newport-Optimisation-Science-Graduate-Wale-NP10-8FZ/1378125157/?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Engineering_2027",
-      "trackr_url": "https://app.the-trackr.com/uk-engineering/graduate-programmes",
-      "opening_date": "2026-11-21T00:00:00.000Z",
       "closing_date": "2026-12-20T00:00:00.000Z",
       "opened_at": "2026-11-23T12:50:44.833Z"
     }
