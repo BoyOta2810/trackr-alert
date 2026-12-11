@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-11T17:16:04.155Z",
+  "updated_at": "2026-12-11T18:00:49.877Z",
   "items": [
+    {
+      "id": "uhco25svzv",
+      "company": "Welltower",
+      "name": "'27 Summer Analyst – Real Estate Investments",
+      "tracker": "uk-finance",
+      "type": "summer-internships",
+      "season": "2027",
+      "url": "https://recruiting.ultipro.com/WEL1008WLLT/JobBoard/30969ce4-3b7e-40a6-b86c-34d3616fe0ed/OpportunityDetail?opportunityId=6913fcd3-a929-4951-aaf1-fbe1d3676000&source=Trackr&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027",
+      "trackr_url": "https://app.the-trackr.com/uk-finance/summer-internships",
+      "opening_date": "2026-11-19T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-11T18:00:49.877Z"
+    },
     {
       "id": "di5vlokeou",
       "company": "Citi",
@@ -3883,19 +3896,6 @@
       "type": "graduate-programmes",
       "season": "2027",
       "url": "https://www.careers.severntrent.com/search/?q=graduate&q2=&alertId=&locationsearch=&title=Graduate+Construction+%26+Engineering+Project+Manage&department=&location=&date=&facility=&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Engineering_2027#searchresults",
-      "trackr_url": "https://app.the-trackr.com/uk-engineering/graduate-programmes",
-      "opening_date": "2026-11-21T00:00:00.000Z",
-      "closing_date": "2027-01-03T00:00:00.000Z",
-      "opened_at": "2026-11-23T13:01:00.671Z"
-    },
-    {
-      "id": "0x70l8lsjv",
-      "company": "Severn Trent",
-      "name": "Graduate Engineering Design - Mechanical",
-      "tracker": "uk-engineering",
-      "type": "graduate-programmes",
-      "season": "2027",
-      "url": "https://www.careers.severntrent.com/search/?q=graduate&q2=&alertId=&locationsearch=&title=graduate+mechanical&department=&location=&date=&facility=&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Engineering_2027#searchresults",
       "trackr_url": "https://app.the-trackr.com/uk-engineering/graduate-programmes",
       "opening_date": "2026-11-21T00:00:00.000Z",
       "closing_date": "2027-01-03T00:00:00.000Z",
