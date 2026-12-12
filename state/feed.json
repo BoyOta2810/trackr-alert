@@ -1,6 +1,32 @@
 {
-  "updated_at": "2026-12-12T10:15:44.765Z",
+  "updated_at": "2026-12-12T10:20:44.713Z",
   "items": [
+    {
+      "id": "u57va8jvs3",
+      "company": "Hudson River Trading",
+      "name": "Explore HRT",
+      "tracker": "us-finance",
+      "type": "insight-programs",
+      "season": "2028",
+      "url": "https://www.hudsonrivertrading.com/hrt-job/explore-hrt/?utm_source=Trackr&utm_medium=tracker&utm_campaign=US_Finance_2028",
+      "trackr_url": "https://app.the-trackr.com/us-finance-2028/insight-programs",
+      "opening_date": "2026-12-12T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-12T10:20:44.713Z"
+    },
+    {
+      "id": "llhzug8r7h",
+      "company": "Hudson River Trading",
+      "name": "Explore HRT",
+      "tracker": "uk-tech",
+      "type": "spring-weeks",
+      "season": "2027",
+      "url": "https://www.hudsonrivertrading.com/hrt-job/explore-hrt/?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
+      "trackr_url": "https://app.the-trackr.com/uk-tech/spring-weeks",
+      "opening_date": "2026-12-12T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-12T10:20:44.713Z"
+    },
     {
       "id": "dth1z6oygc",
       "company": "Hudson River Trading",
@@ -3870,32 +3896,6 @@
       "type": "graduate-programmes",
       "season": "2027",
       "url": "https://www.careers.severntrent.com/search/?q=graduate&q2=&alertId=&locationsearch=&title=Graduate+Engineering+Design+-+Civil&department=&location=&date=&facility=&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Engineering_2027#searchresults",
-      "trackr_url": "https://app.the-trackr.com/uk-engineering/graduate-programmes",
-      "opening_date": "2026-11-21T00:00:00.000Z",
-      "closing_date": "2027-01-03T00:00:00.000Z",
-      "opened_at": "2026-11-23T13:01:00.671Z"
-    },
-    {
-      "id": "konrdwkicx",
-      "company": "Severn Trent",
-      "name": "Graduate Engineering Design - Electrical",
-      "tracker": "uk-engineering",
-      "type": "graduate-programmes",
-      "season": "2027",
-      "url": "https://www.careers.severntrent.com/search/?q=graduate&q2=&alertId=&locationsearch=&title=Graduate+Engineering+Design+-+Electrical&department=&location=&date=&facility=&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Engineering_2027#searchresults",
-      "trackr_url": "https://app.the-trackr.com/uk-engineering/graduate-programmes",
-      "opening_date": "2026-11-21T00:00:00.000Z",
-      "closing_date": "2027-01-03T00:00:00.000Z",
-      "opened_at": "2026-11-23T13:01:00.671Z"
-    },
-    {
-      "id": "hx8vggbw58",
-      "company": "Severn Trent",
-      "name": "Graduate Treatment Process Engineer Programme",
-      "tracker": "uk-engineering",
-      "type": "graduate-programmes",
-      "season": "2027",
-      "url": "https://www.careers.severntrent.com/search/?q=graduate&q2=&alertId=&locationsearch=&title=Graduate+Treatment+Process+Engineer+Programme&department=&location=&date=&facility=&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Engineering_2027#searchresults",
       "trackr_url": "https://app.the-trackr.com/uk-engineering/graduate-programmes",
       "opening_date": "2026-11-21T00:00:00.000Z",
       "closing_date": "2027-01-03T00:00:00.000Z",
