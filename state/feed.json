@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-12T17:20:45.192Z",
+  "updated_at": "2026-12-12T17:25:46.575Z",
   "items": [
+    {
+      "id": "ya1pp6atuz",
+      "company": "Houlihan Lokey",
+      "name": "Off-Cycle Internship - Corporate Finance",
+      "tracker": "hong-kong-finance",
+      "type": "off-cycle-internships",
+      "season": "2027",
+      "url": "https://hl.wd1.myworkdayjobs.com/en-US/Campus/job/Hong-Kong-China/Off-Cycle-Internship---Corporate-Finance_R3842?utm_source=Trackr&utm_medium=tracker&utm_campaign=Hong_Kong_Finance_2027&source=Trackr",
+      "trackr_url": "https://app.the-trackr.com/hong-kong-finance/off-cycle-internships",
+      "opening_date": "2026-12-12T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-12T17:25:46.575Z"
+    },
     {
       "id": "g0fsni6izr",
       "company": "AQR Capital Management",
@@ -3887,19 +3900,6 @@
       "opening_date": "2026-11-23T00:00:00.000Z",
       "closing_date": "2026-12-24T00:00:00.000Z",
       "opened_at": "2026-11-23T13:30:56.861Z"
-    },
-    {
-      "id": "zypd20cpw0",
-      "company": "National Grid",
-      "name": "Graduate Engineer",
-      "tracker": "uk-engineering",
-      "type": "graduate-programmes",
-      "season": "2027",
-      "url": "https://jobs.nationalgrid.com/uk/jobs?countries=United+Kingdom&experience=Graduate&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Engineering_2027",
-      "trackr_url": "https://app.the-trackr.com/uk-engineering/graduate-programmes",
-      "opening_date": "2026-11-09T00:00:00.000Z",
-      "closing_date": null,
-      "opened_at": "2026-11-23T13:25:46.051Z"
     }
   ]
 }
