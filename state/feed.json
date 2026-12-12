@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-12T15:36:01.210Z",
+  "updated_at": "2026-12-12T17:20:45.192Z",
   "items": [
+    {
+      "id": "g0fsni6izr",
+      "company": "AQR Capital Management",
+      "name": "AQR Discovery - Early Engagement Program",
+      "tracker": "us-finance",
+      "type": "insight-programs",
+      "season": "2028",
+      "url": "https://careers.aqr.com/jobs/open-positions/greenwich-ct/aqr-discovery-early-engagement-program/8477645?gh_jid=8477645&utm_source=Trackr&utm_medium=tracker&utm_campaign=US_Finance_2028&gh_src=Trackr",
+      "trackr_url": "https://app.the-trackr.com/us-finance-2028/insight-programs",
+      "opening_date": "2026-12-12T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-12T17:20:45.192Z"
+    },
     {
       "id": "y6r7dah49y",
       "company": "Motorola Solutions",
@@ -3887,19 +3900,6 @@
       "opening_date": "2026-11-09T00:00:00.000Z",
       "closing_date": null,
       "opened_at": "2026-11-23T13:25:46.051Z"
-    },
-    {
-      "id": "nakizs53d8",
-      "company": "Teledyne Technologies",
-      "name": "Graduate Manufacturing Technician",
-      "tracker": "uk-engineering",
-      "type": "graduate-programmes",
-      "season": "2027",
-      "url": "https://flir.wd1.myworkdayjobs.com/en-GB/flircareers/job/UK---Lincoln/Graduate-Manufacturing-Technician_REQ37557?q=graduate&locations=06e4ddafd2f3100211b32a3fad790000&locations=79a6d1ee640a1001a85cd4b863690000&locations=06e4ddafd2f3100211b3321be7090000&locations=39d17c13c0fb4856a291932acdb02783&locations=615aea441482430c95145cbca7872e1a&locations=7093c6209f0e01a2c0a16705f401245a&locations=2c29a4f72df701607c59aa281901a51d&locations=345b6d4f93e610010de1613754380000&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Engineering_2027&source=Trackr",
-      "trackr_url": "https://app.the-trackr.com/uk-engineering/graduate-programmes",
-      "opening_date": "2026-11-20T00:00:00.000Z",
-      "closing_date": null,
-      "opened_at": "2026-11-23T13:05:59.096Z"
     }
   ]
 }
