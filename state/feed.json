@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-11T18:20:52.019Z",
+  "updated_at": "2026-12-12T10:15:44.765Z",
   "items": [
+    {
+      "id": "dth1z6oygc",
+      "company": "Hudson River Trading",
+      "name": "Explore HRT",
+      "tracker": "uk-finance",
+      "type": "spring-weeks",
+      "season": "2027",
+      "url": "https://www.hudsonrivertrading.com/hrt-job/explore-hrt/?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027",
+      "trackr_url": "https://app.the-trackr.com/uk-finance/spring-weeks",
+      "opening_date": "2026-12-12T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-12T10:15:44.765Z"
+    },
     {
       "id": "llxdub5rbc",
       "company": "KBRA UK",
@@ -3883,19 +3896,6 @@
       "type": "graduate-programmes",
       "season": "2027",
       "url": "https://www.careers.severntrent.com/search/?q=graduate&q2=&alertId=&locationsearch=&title=Graduate+Treatment+Process+Engineer+Programme&department=&location=&date=&facility=&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Engineering_2027#searchresults",
-      "trackr_url": "https://app.the-trackr.com/uk-engineering/graduate-programmes",
-      "opening_date": "2026-11-21T00:00:00.000Z",
-      "closing_date": "2027-01-03T00:00:00.000Z",
-      "opened_at": "2026-11-23T13:01:00.671Z"
-    },
-    {
-      "id": "bxc4lw873x",
-      "company": "Severn Trent",
-      "name": "Graduate Modelling & Hydraulics Programme",
-      "tracker": "uk-engineering",
-      "type": "graduate-programmes",
-      "season": "2027",
-      "url": "https://www.careers.severntrent.com/job/Derby-Graduate-Modelling-&-Hydraulics-Programme-Engl/1378137757/?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Engineering_2027",
       "trackr_url": "https://app.the-trackr.com/uk-engineering/graduate-programmes",
       "opening_date": "2026-11-21T00:00:00.000Z",
       "closing_date": "2027-01-03T00:00:00.000Z",
