@@ -1,6 +1,32 @@
 {
-  "updated_at": "2026-12-12T10:20:44.713Z",
+  "updated_at": "2026-12-12T14:00:46.102Z",
   "items": [
+    {
+      "id": "hm8akeikr0",
+      "company": "Goldman Sachs",
+      "name": "2028 | Asset & Wealth Management, Tax & Trust Services | Summer Analyst",
+      "tracker": "us-finance",
+      "type": "summer-internships",
+      "season": "2028",
+      "url": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CampusHiring/job/190521?utm_source=Trackr&utm_medium=tracker&utm_campaign=US_Finance_2028&iis=Trackr&sType=Trackr",
+      "trackr_url": "https://app.the-trackr.com/us-finance-2028/summer-internships",
+      "opening_date": "2026-12-12T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-12T14:00:46.102Z"
+    },
+    {
+      "id": "h68vrr907j",
+      "company": "Goldman Sachs",
+      "name": "2028 | Asset & Wealth Management, Financial Planning | Summer Analyst",
+      "tracker": "us-finance",
+      "type": "summer-internships",
+      "season": "2028",
+      "url": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CampusHiring/job/189867?utm_source=Trackr&utm_medium=tracker&utm_campaign=US_Finance_2028&iis=Trackr&sType=Trackr",
+      "trackr_url": "https://app.the-trackr.com/us-finance-2028/summer-internships",
+      "opening_date": "2026-12-12T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-12T14:00:46.102Z"
+    },
     {
       "id": "u57va8jvs3",
       "company": "Hudson River Trading",
@@ -3872,32 +3898,6 @@
       "url": "https://www.careers.severntrent.com/job/Derby-Summer-Placement-Design-%28Waste-Treatment-&-Bioresources%29-Engl/1378098757/?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Engineering_2027",
       "trackr_url": "https://app.the-trackr.com/uk-engineering/summer-internships",
       "opening_date": "2026-11-23T00:00:00.000Z",
-      "closing_date": "2027-01-03T00:00:00.000Z",
-      "opened_at": "2026-11-23T13:01:00.671Z"
-    },
-    {
-      "id": "xu44x9l2sr",
-      "company": "Severn Trent",
-      "name": "Graduate Engineering Design - Process",
-      "tracker": "uk-engineering",
-      "type": "graduate-programmes",
-      "season": "2027",
-      "url": "https://www.careers.severntrent.com/job/Coventry-Graduate-Engineering-Design-Process-Engl/1378136657/?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Engineering_2027",
-      "trackr_url": "https://app.the-trackr.com/uk-engineering/graduate-programmes",
-      "opening_date": "2026-11-21T00:00:00.000Z",
-      "closing_date": "2027-01-03T00:00:00.000Z",
-      "opened_at": "2026-11-23T13:01:00.671Z"
-    },
-    {
-      "id": "lgz1a2nfez",
-      "company": "Severn Trent",
-      "name": "Graduate Engineering Design - Civil",
-      "tracker": "uk-engineering",
-      "type": "graduate-programmes",
-      "season": "2027",
-      "url": "https://www.careers.severntrent.com/search/?q=graduate&q2=&alertId=&locationsearch=&title=Graduate+Engineering+Design+-+Civil&department=&location=&date=&facility=&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Engineering_2027#searchresults",
-      "trackr_url": "https://app.the-trackr.com/uk-engineering/graduate-programmes",
-      "opening_date": "2026-11-21T00:00:00.000Z",
       "closing_date": "2027-01-03T00:00:00.000Z",
       "opened_at": "2026-11-23T13:01:00.671Z"
     }
