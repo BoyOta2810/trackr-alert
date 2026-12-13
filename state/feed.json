@@ -1,6 +1,45 @@
 {
-  "updated_at": "2026-12-13T13:40:46.841Z",
+  "updated_at": "2026-12-13T13:45:48.401Z",
   "items": [
+    {
+      "id": "ybay032xv4",
+      "company": "ETL Systems",
+      "name": "Early Careers - Work Experience (2027)",
+      "tracker": "uk-tech",
+      "type": "pre-university",
+      "season": "2027",
+      "url": "https://ats.rippling.com/en-GB/etl-systems/jobs/d55d9f16-e79f-4779-98a1-1859fb9e0681?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
+      "trackr_url": "https://app.the-trackr.com/uk-tech/pre-university",
+      "opening_date": "2026-12-13T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-13T13:45:48.401Z"
+    },
+    {
+      "id": "r2v6a6641r",
+      "company": "Vitesse",
+      "name": "Work Experience Programme",
+      "tracker": "uk-tech",
+      "type": "pre-university",
+      "season": "2027",
+      "url": "https://jobs.ashbyhq.com/Vitesse/b70edd8e-f5aa-4fc2-bc00-f1f32f389ae4?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
+      "trackr_url": "https://app.the-trackr.com/uk-tech/pre-university",
+      "opening_date": "2026-12-13T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-13T13:45:48.401Z"
+    },
+    {
+      "id": "v5rbacnhg9",
+      "company": "ETL Systems",
+      "name": "Early Careers - Work Experience (2027)",
+      "tracker": "uk-finance",
+      "type": "pre-university",
+      "season": "2027",
+      "url": "https://ats.rippling.com/en-GB/etl-systems/jobs/d55d9f16-e79f-4779-98a1-1859fb9e0681?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027",
+      "trackr_url": "https://app.the-trackr.com/uk-finance/pre-university",
+      "opening_date": "2026-12-13T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-13T13:45:48.401Z"
+    },
     {
       "id": "solv7moj1o",
       "company": "Vitesse",
@@ -3861,45 +3900,6 @@
       "opening_date": "2026-11-23T00:00:00.000Z",
       "closing_date": null,
       "opened_at": "2026-11-23T13:40:48.609Z"
-    },
-    {
-      "id": "r5jglpa829",
-      "company": "Arthian",
-      "name": "Graduate Structural Engineer",
-      "tracker": "uk-engineering",
-      "type": "graduate-programmes",
-      "season": "2027",
-      "url": "https://www.arthian.com/careers/graduate-structural-engineer/?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Engineering_2027",
-      "trackr_url": "https://app.the-trackr.com/uk-engineering/graduate-programmes",
-      "opening_date": "2026-11-23T00:00:00.000Z",
-      "closing_date": null,
-      "opened_at": "2026-11-23T13:40:48.609Z"
-    },
-    {
-      "id": "azo5kwrrsp",
-      "company": "Arthian",
-      "name": "Graduate Civil Engineer",
-      "tracker": "uk-engineering",
-      "type": "graduate-programmes",
-      "season": "2027",
-      "url": "https://www.arthian.com/careers/graduate-civil-engineer/?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Engineering_2027",
-      "trackr_url": "https://app.the-trackr.com/uk-engineering/graduate-programmes",
-      "opening_date": "2026-11-23T00:00:00.000Z",
-      "closing_date": null,
-      "opened_at": "2026-11-23T13:40:48.609Z"
-    },
-    {
-      "id": "a7pli5bg9r",
-      "company": "BBC",
-      "name": "Engineering Apprentice",
-      "tracker": "uk-engineering",
-      "type": "apprenticeships",
-      "season": "2027",
-      "url": "https://careers.bbc.co.uk/search/?locale=en_GB&searchResultView=LIST&q=engineer&pageNumber=0&facetFilters=%7B%22filter2%22%3A%5B%22Early+Careers+-+Engineering+and+Operations%22%5D%7D&sortBy=&markerViewed=&carouselIndex=&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Engineering_2027",
-      "trackr_url": "https://app.the-trackr.com/uk-engineering/apprenticeships",
-      "opening_date": "2026-11-01T00:00:00.000Z",
-      "closing_date": "2026-11-24T00:00:00.000Z",
-      "opened_at": "2026-11-23T13:36:02.502Z"
     }
   ]
 }
