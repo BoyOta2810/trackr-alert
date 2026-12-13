@@ -1,6 +1,32 @@
 {
-  "updated_at": "2026-12-12T17:25:46.575Z",
+  "updated_at": "2026-12-13T13:25:54.728Z",
   "items": [
+    {
+      "id": "rysny2h8qt",
+      "company": "Stone Point Capital",
+      "name": "2028 Credit Summer Analyst",
+      "tracker": "us-finance",
+      "type": "summer-internships",
+      "season": "2028",
+      "url": "https://stonepoint.bamboohr.com/careers/52?utm_source=Trackr&utm_medium=tracker&utm_campaign=US_Finance_2028&source=Trackr",
+      "trackr_url": "https://app.the-trackr.com/us-finance-2028/summer-internships",
+      "opening_date": "2026-12-13T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-13T13:25:54.728Z"
+    },
+    {
+      "id": "hpop1qyqc2",
+      "company": "Stone Point Capital",
+      "name": "2028 Private Equity Summer Analyst",
+      "tracker": "us-finance",
+      "type": "summer-internships",
+      "season": "2028",
+      "url": "https://stonepoint.bamboohr.com/careers/51?utm_source=Trackr&utm_medium=tracker&utm_campaign=US_Finance_2028&source=Trackr",
+      "trackr_url": "https://app.the-trackr.com/us-finance-2028/summer-internships",
+      "opening_date": "2026-12-13T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-13T13:25:54.728Z"
+    },
     {
       "id": "ya1pp6atuz",
       "company": "Houlihan Lokey",
@@ -3874,32 +3900,6 @@
       "opening_date": "2026-11-23T00:00:00.000Z",
       "closing_date": null,
       "opened_at": "2026-11-23T13:36:02.502Z"
-    },
-    {
-      "id": "ogbc3gg3ob",
-      "company": "National Grid",
-      "name": "Engineering Apprentice",
-      "tracker": "uk-engineering",
-      "type": "apprenticeships",
-      "season": "2027",
-      "url": "http://jobs.nationalgrid.com/uk/jobs?countries=United+Kingdom&experience=Advanced+Apprentice&experience=Higher+Apprentice&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Engineering_2027",
-      "trackr_url": "https://app.the-trackr.com/uk-engineering/apprenticeships",
-      "opening_date": "2026-11-17T00:00:00.000Z",
-      "closing_date": null,
-      "opened_at": "2026-11-23T13:30:56.861Z"
-    },
-    {
-      "id": "t0uezwot6w",
-      "company": "SAFE Fire Engineering Consultants",
-      "name": "Graduate Fire Engineer",
-      "tracker": "uk-engineering",
-      "type": "graduate-programmes",
-      "season": "2027",
-      "url": "https://safeltd.uk/graduates/?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Engineering_2027",
-      "trackr_url": "https://app.the-trackr.com/uk-engineering/graduate-programmes",
-      "opening_date": "2026-11-23T00:00:00.000Z",
-      "closing_date": "2026-12-24T00:00:00.000Z",
-      "opened_at": "2026-11-23T13:30:56.861Z"
     }
   ]
 }
