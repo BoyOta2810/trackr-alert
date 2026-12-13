@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-13T13:25:54.728Z",
+  "updated_at": "2026-12-13T13:40:46.841Z",
   "items": [
+    {
+      "id": "solv7moj1o",
+      "company": "Vitesse",
+      "name": "Work Experience Programme",
+      "tracker": "uk-finance",
+      "type": "pre-university",
+      "season": "2027",
+      "url": "https://jobs.ashbyhq.com/Vitesse/b70edd8e-f5aa-4fc2-bc00-f1f32f389ae4?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027",
+      "trackr_url": "https://app.the-trackr.com/uk-finance/pre-university",
+      "opening_date": "2026-12-13T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-13T13:40:46.841Z"
+    },
     {
       "id": "rysny2h8qt",
       "company": "Stone Point Capital",
@@ -3886,19 +3899,6 @@
       "trackr_url": "https://app.the-trackr.com/uk-engineering/apprenticeships",
       "opening_date": "2026-11-01T00:00:00.000Z",
       "closing_date": "2026-11-24T00:00:00.000Z",
-      "opened_at": "2026-11-23T13:36:02.502Z"
-    },
-    {
-      "id": "0xyqlbabo3",
-      "company": "Balfour Beatty",
-      "name": "Graduate Apprentice Civil Engineer",
-      "tracker": "uk-engineering",
-      "type": "apprenticeships",
-      "season": "2027",
-      "url": "https://www.balfourbeatty.com/careers/job-search/?searchTerm=Graduate+Apprentice+Civil+Engineer&locationTerm=&industryTerm=&filters=&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Engineering_2027",
-      "trackr_url": "https://app.the-trackr.com/uk-engineering/apprenticeships",
-      "opening_date": "2026-11-23T00:00:00.000Z",
-      "closing_date": null,
       "opened_at": "2026-11-23T13:36:02.502Z"
     }
   ]
