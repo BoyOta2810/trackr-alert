@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-14T16:55:49.211Z",
+  "updated_at": "2026-12-14T22:15:50.830Z",
   "items": [
+    {
+      "id": "fkzf25st95",
+      "company": "DRW",
+      "name": "Discover DRW",
+      "tracker": "uk-finance",
+      "type": "spring-weeks",
+      "season": "2027",
+      "url": "https://job-boards.greenhouse.io/drweng/jobs/8485009?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027&gh_src=Trackr",
+      "trackr_url": "https://app.the-trackr.com/uk-finance/spring-weeks",
+      "opening_date": "2026-12-14T00:00:00.000Z",
+      "closing_date": "2027-01-22T00:00:00.000Z",
+      "opened_at": "2026-12-14T22:15:50.830Z"
+    },
     {
       "id": "l3fnuuiz5t",
       "company": "Houlihan Lokey",
@@ -3887,19 +3900,6 @@
       "opening_date": "2026-11-24T00:00:00.000Z",
       "closing_date": "2027-02-28T00:00:00.000Z",
       "opened_at": "2026-11-24T09:40:59.823Z"
-    },
-    {
-      "id": "s9q3e6a4xa",
-      "company": "Citadel",
-      "name": "Fixed Income and Macro Central Bank Challenge",
-      "tracker": "us-finance",
-      "type": "insight-programs",
-      "season": "2028",
-      "url": "https://www.citadel.com/careers/programs-and-events/the-fixed-income-macro-central-bank-challenge/?utm_source=Trackr&utm_medium=tracker&utm_campaign=US_Finance_2028",
-      "trackr_url": "https://app.the-trackr.com/us-finance-2028/insight-programs",
-      "opening_date": "2026-11-23T00:00:00.000Z",
-      "closing_date": "2027-01-14T00:00:00.000Z",
-      "opened_at": "2026-11-23T20:41:04.542Z"
     }
   ]
 }
