@@ -1,6 +1,45 @@
 {
-  "updated_at": "2026-12-14T22:20:49.703Z",
+  "updated_at": "2026-12-14T22:26:07.661Z",
   "items": [
+    {
+      "id": "muvh7cz3lm",
+      "company": "Lidl",
+      "name": "Real Estate Placement Programme",
+      "tracker": "uk-finance",
+      "type": "industrial-placements",
+      "season": "2027",
+      "url": "https://careers.lidl.co.uk/jobs/real-estate-placement-programme-london-780773?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027",
+      "trackr_url": "https://app.the-trackr.com/uk-finance/industrial-placements",
+      "opening_date": "2026-12-14T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-14T22:26:07.661Z"
+    },
+    {
+      "id": "f9yoq7lrih",
+      "company": "Lidl",
+      "name": "Finance and Corporate Functions Placement Programme",
+      "tracker": "uk-finance",
+      "type": "industrial-placements",
+      "season": "2027",
+      "url": "https://careers.lidl.co.uk/jobs/finance-and-corporate-functions-placement-programme-london-780767?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027",
+      "trackr_url": "https://app.the-trackr.com/uk-finance/industrial-placements",
+      "opening_date": "2026-12-14T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-14T22:26:07.661Z"
+    },
+    {
+      "id": "612uqalbqd",
+      "company": "Lidl",
+      "name": "Corporate Social Responsibility Placement Programme",
+      "tracker": "uk-finance",
+      "type": "industrial-placements",
+      "season": "2027",
+      "url": "https://careers.lidl.co.uk/jobs/corporate-social-responsibility-placement-programme-london-780769?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027",
+      "trackr_url": "https://app.the-trackr.com/uk-finance/industrial-placements",
+      "opening_date": "2026-12-14T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-14T22:26:07.661Z"
+    },
     {
       "id": "fa5ghmbdwg",
       "company": "DRW",
@@ -3861,45 +3900,6 @@
       "opening_date": "2026-11-24T00:00:00.000Z",
       "closing_date": null,
       "opened_at": "2026-11-24T10:46:00.148Z"
-    },
-    {
-      "id": "fnkohmj14s",
-      "company": "Mace Construct",
-      "name": "2027 Data Analytics Industrial Placement",
-      "tracker": "uk-tech",
-      "type": "industrial-placements",
-      "season": "2027",
-      "url": "https://macegroup.engageats.co.uk/Vacancies/W/1314/0/477129/22130/2027-data-analytics-industrial-placement-london?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
-      "trackr_url": "https://app.the-trackr.com/uk-tech/industrial-placements",
-      "opening_date": "2026-11-24T00:00:00.000Z",
-      "closing_date": null,
-      "opened_at": "2026-11-24T10:40:58.004Z"
-    },
-    {
-      "id": "udlo9e02zq",
-      "company": "Runna",
-      "name": "Full Stack Engineer Intern, Core App",
-      "tracker": "uk-tech",
-      "type": "summer-internships",
-      "season": "2027",
-      "url": "https://jobs.ashbyhq.com/runna/3639d900-9433-4e57-b9f8-ad74340c4bad?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
-      "trackr_url": "https://app.the-trackr.com/uk-tech/summer-internships",
-      "opening_date": "2026-11-24T00:00:00.000Z",
-      "closing_date": "2026-12-04T00:00:00.000Z",
-      "opened_at": "2026-11-24T10:00:49.814Z"
-    },
-    {
-      "id": "u3rrus2wp8",
-      "company": "Runna",
-      "name": "Full Stack Engineer Intern, Growth",
-      "tracker": "uk-tech",
-      "type": "summer-internships",
-      "season": "2027",
-      "url": "https://jobs.ashbyhq.com/runna/0ec22638-34d3-405f-b8d4-418bd9db21a1?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
-      "trackr_url": "https://app.the-trackr.com/uk-tech/summer-internships",
-      "opening_date": "2026-11-24T00:00:00.000Z",
-      "closing_date": "2026-12-04T00:00:00.000Z",
-      "opened_at": "2026-11-24T10:00:49.814Z"
     }
   ]
 }
