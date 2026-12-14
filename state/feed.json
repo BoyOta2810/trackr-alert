@@ -1,6 +1,32 @@
 {
-  "updated_at": "2026-12-14T22:15:50.830Z",
+  "updated_at": "2026-12-14T22:20:49.703Z",
   "items": [
+    {
+      "id": "fa5ghmbdwg",
+      "company": "DRW",
+      "name": "Discover DRW Trading",
+      "tracker": "us-finance",
+      "type": "insight-programs",
+      "season": "2028",
+      "url": "https://job-boards.greenhouse.io/drweng/jobs/8470757?utm_source=Trackr&utm_medium=tracker&utm_campaign=US_Finance_2028&gh_src=Trackr",
+      "trackr_url": "https://app.the-trackr.com/us-finance-2028/insight-programs",
+      "opening_date": "2026-12-14T00:00:00.000Z",
+      "closing_date": "2027-01-22T00:00:00.000Z",
+      "opened_at": "2026-12-14T22:20:49.703Z"
+    },
+    {
+      "id": "ey73om0f2d",
+      "company": "DRW",
+      "name": "Discover DRW",
+      "tracker": "uk-tech",
+      "type": "spring-weeks",
+      "season": "2027",
+      "url": "https://job-boards.greenhouse.io/drweng/jobs/8485009?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027&gh_src=Trackr",
+      "trackr_url": "https://app.the-trackr.com/uk-tech/spring-weeks",
+      "opening_date": "2026-12-14T00:00:00.000Z",
+      "closing_date": "2027-01-22T00:00:00.000Z",
+      "opened_at": "2026-12-14T22:20:49.703Z"
+    },
     {
       "id": "fkzf25st95",
       "company": "DRW",
@@ -3874,32 +3900,6 @@
       "opening_date": "2026-11-24T00:00:00.000Z",
       "closing_date": "2026-12-04T00:00:00.000Z",
       "opened_at": "2026-11-24T10:00:49.814Z"
-    },
-    {
-      "id": "4yyfddm9ux",
-      "company": "Runna",
-      "name": "AI Engineer Intern",
-      "tracker": "uk-tech",
-      "type": "summer-internships",
-      "season": "2027",
-      "url": "https://jobs.ashbyhq.com/runna/59bd8bad-51db-4ac3-b557-ff65b6dbb56f?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
-      "trackr_url": "https://app.the-trackr.com/uk-tech/summer-internships",
-      "opening_date": "2026-11-24T00:00:00.000Z",
-      "closing_date": "2026-12-04T00:00:00.000Z",
-      "opened_at": "2026-11-24T10:00:49.814Z"
-    },
-    {
-      "id": "qcr4884j6j",
-      "company": "AJ Bell",
-      "name": "Cyber Security Degree Apprenticeship",
-      "tracker": "uk-tech",
-      "type": "pre-university",
-      "season": "2027",
-      "url": "https://jobs.smartrecruiters.com/AJBell1/744000163407430-cyber-security-degree-apprenticeship?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027&trid=Trackr&dcr_ci=Trackr",
-      "trackr_url": "https://app.the-trackr.com/uk-tech/pre-university",
-      "opening_date": "2026-11-24T00:00:00.000Z",
-      "closing_date": "2027-02-28T00:00:00.000Z",
-      "opened_at": "2026-11-24T09:40:59.823Z"
     }
   ]
 }
