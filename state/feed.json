@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-14T13:25:48.170Z",
+  "updated_at": "2026-12-14T14:50:46.569Z",
   "items": [
+    {
+      "id": "zrg3ar25an",
+      "company": "Frazer-Nash Consultancy",
+      "name": "Data Science & Software Engineer Summer Internship",
+      "tracker": "uk-tech",
+      "type": "summer-internships",
+      "season": "2027",
+      "url": "https://www.linkedin.com/jobs/search-results/?currentJobId=4501961586&keywords=Frazer-Nash+Consultancy+summer+placement&origin=SEMANTIC_SEARCH_LANDING_PAGE&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
+      "trackr_url": "https://app.the-trackr.com/uk-tech/summer-internships",
+      "opening_date": "2026-12-14T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-14T14:50:46.569Z"
+    },
     {
       "id": "zbtkez6xru",
       "company": "Euronext",
@@ -3886,19 +3899,6 @@
       "trackr_url": "https://app.the-trackr.com/france-finance/off-cycle-internships",
       "opening_date": "2026-11-23T00:00:00.000Z",
       "closing_date": "2027-01-01T00:00:00.000Z",
-      "opened_at": "2026-11-23T15:20:47.913Z"
-    },
-    {
-      "id": "rbluqt9mzu",
-      "company": "Financial Conduct Authority",
-      "name": "2027 Data, Digital & Technology Summer Internship",
-      "tracker": "uk-tech",
-      "type": "summer-internships",
-      "season": "2027",
-      "url": "https://fca.wd3.myworkdayjobs.com/en-US/FCA_earlycareers?q=2027+Data%2C+Digital+&+Technology+Summer+Internship=&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027&source=Trackr",
-      "trackr_url": "https://app.the-trackr.com/uk-tech/summer-internships",
-      "opening_date": "2026-11-23T00:00:00.000Z",
-      "closing_date": "2027-02-01T00:00:00.000Z",
       "opened_at": "2026-11-23T15:20:47.913Z"
     }
   ]
