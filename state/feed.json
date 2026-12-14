@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-14T10:50:55.694Z",
+  "updated_at": "2026-12-14T13:25:48.170Z",
   "items": [
+    {
+      "id": "zbtkez6xru",
+      "company": "Euronext",
+      "name": "Quantitative Research Intern – Factor Investing & Index Construction",
+      "tracker": "france-finance",
+      "type": "off-cycle-internships",
+      "season": "2027",
+      "url": "https://hrhub.wd3.myworkdayjobs.com/Euronext_Career_Page/job/Paris/Quantitative-Research-Intern---Factor-Investing---Index-Construction_R30049?source=Trackr&utm_source=Trackr&utm_medium=tracker&utm_campaign=France_Finance_2027",
+      "trackr_url": "https://app.the-trackr.com/france-finance/off-cycle-internships",
+      "opening_date": "2026-12-14T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-14T13:25:48.170Z"
+    },
     {
       "id": "raucy2q4mh",
       "company": "Allianz Insurance",
@@ -3887,19 +3900,6 @@
       "opening_date": "2026-11-23T00:00:00.000Z",
       "closing_date": "2027-02-01T00:00:00.000Z",
       "opened_at": "2026-11-23T15:20:47.913Z"
-    },
-    {
-      "id": "rphr2xk51x",
-      "company": "Citi",
-      "name": "Debt Capital Markets, Placement Analyst, 2027",
-      "tracker": "uk-finance",
-      "type": "off-cycle-internships",
-      "season": "2027",
-      "url": "https://jobs.citi.com/job/london/banking-financing-debt-capital-markets-placement-analyst-london-united-kingdom-2027/287/103687435696",
-      "trackr_url": "https://app.the-trackr.com/uk-finance/off-cycle-internships",
-      "opening_date": "2026-11-23T00:00:00.000Z",
-      "closing_date": null,
-      "opened_at": "2026-11-23T15:15:59.418Z"
     }
   ]
 }
