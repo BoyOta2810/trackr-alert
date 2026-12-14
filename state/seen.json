@@ -2995,7 +2995,11 @@
     "solv7moj1o": "2026-12-13T13:40:46.841Z",
     "v5rbacnhg9": "2026-12-13T13:45:48.401Z",
     "r2v6a6641r": "2026-12-13T13:45:48.401Z",
-    "ybay032xv4": "2026-12-13T13:45:48.401Z"
+    "ybay032xv4": "2026-12-13T13:45:48.401Z",
+    "aalbgtp9ar": "2026-12-14T09:10:47.864Z",
+    "bhm9c7dqs6": "2026-12-14T09:10:47.864Z",
+    "qr87yd3kf1": "2026-12-14T09:10:47.864Z",
+    "vr2hmh40at": "2026-12-14T09:10:47.864Z"
   },
   "telegram": {
     "offset": 909628764,
@@ -3039,10 +3043,5 @@
     "germany-finance/graduate-programmes": true,
     "hong-kong-finance/summer-internships": true,
     "hong-kong-finance/off-cycle-internships": true
-  },
-  "failure": {
-    "since": "2026-12-14T09:06:45.441Z",
-    "lastAlert": 1797239205441,
-    "reason": "Every notification failed for 4 programme(s)"
   }
 }
