@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-14T14:56:07.947Z",
+  "updated_at": "2026-12-14T15:50:56.918Z",
   "items": [
+    {
+      "id": "18iy0196m6",
+      "company": "Raytheon",
+      "name": "Graduate Embedded Software Engineer 2027",
+      "tracker": "uk-tech",
+      "type": "graduate-programmes",
+      "season": "2027",
+      "url": "https://careers.rtx.com/global/en/job/01891472/Graduate-Embedded-Software-Engineer-GDP-September-2027-Start?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
+      "trackr_url": "https://app.the-trackr.com/uk-tech/graduate-programmes",
+      "opening_date": "2026-12-14T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-14T15:50:56.918Z"
+    },
     {
       "id": "sayavqfuiw",
       "company": "Energia",
@@ -3887,19 +3900,6 @@
       "opening_date": "2026-11-23T00:00:00.000Z",
       "closing_date": "2027-01-29T00:00:00.000Z",
       "opened_at": "2026-11-23T20:41:04.542Z"
-    },
-    {
-      "id": "h9nabdasz6",
-      "company": "AJ Bell",
-      "name": "Software Development Degree Apprenticeship",
-      "tracker": "uk-tech",
-      "type": "pre-university",
-      "season": "2027",
-      "url": "https://jobs.smartrecruiters.com/AJBell1/744000163277029-software-development-degree-apprenticeship?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027&trid=Trackr&dcr_ci=Trackr",
-      "trackr_url": "https://app.the-trackr.com/uk-tech/pre-university",
-      "opening_date": "2026-11-23T00:00:00.000Z",
-      "closing_date": "2027-02-28T00:00:00.000Z",
-      "opened_at": "2026-11-23T17:05:51.854Z"
     }
   ]
 }
