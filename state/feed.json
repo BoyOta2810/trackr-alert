@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-14T15:50:56.918Z",
+  "updated_at": "2026-12-14T16:55:49.211Z",
   "items": [
+    {
+      "id": "l3fnuuiz5t",
+      "company": "Houlihan Lokey",
+      "name": "Off-Cycle Intern, Financial and Valuation Advisory",
+      "tracker": "uk-finance",
+      "type": "off-cycle-internships",
+      "season": "2027",
+      "url": "https://hl.wd1.myworkdayjobs.com/en-US/Campus/job/Off-Cycle-Intern--Financial-and-Valuation-Advisory---London_R3577?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027&source=Trackr",
+      "trackr_url": "https://app.the-trackr.com/uk-finance/off-cycle-internships",
+      "opening_date": "2026-09-14T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-14T16:55:49.211Z"
+    },
     {
       "id": "18iy0196m6",
       "company": "Raytheon",
@@ -3886,19 +3899,6 @@
       "trackr_url": "https://app.the-trackr.com/us-finance-2028/insight-programs",
       "opening_date": "2026-11-23T00:00:00.000Z",
       "closing_date": "2027-01-14T00:00:00.000Z",
-      "opened_at": "2026-11-23T20:41:04.542Z"
-    },
-    {
-      "id": "ofsc5sf9sj",
-      "company": "Citadel",
-      "name": "Fixed Income and Macro Central Bank Challenge",
-      "tracker": "uk-finance",
-      "type": "spring-weeks",
-      "season": "2027",
-      "url": "https://www.citadel.com/careers/programs-and-events/the-fixed-income-macro-central-bank-challenge/?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027",
-      "trackr_url": "https://app.the-trackr.com/uk-finance/spring-weeks",
-      "opening_date": "2026-11-23T00:00:00.000Z",
-      "closing_date": "2027-01-29T00:00:00.000Z",
       "opened_at": "2026-11-23T20:41:04.542Z"
     }
   ]
