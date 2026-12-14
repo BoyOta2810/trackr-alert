@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-14T14:50:46.569Z",
+  "updated_at": "2026-12-14T14:56:07.947Z",
   "items": [
+    {
+      "id": "sayavqfuiw",
+      "company": "Energia",
+      "name": "Trading Placement",
+      "tracker": "uk-finance",
+      "type": "industrial-placements",
+      "season": "2027",
+      "url": "https://energiagroup.current-vacancies.com/Jobs/Advert/4377746?cid=1964&t=Trading-Placement&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027",
+      "trackr_url": "https://app.the-trackr.com/uk-finance/industrial-placements",
+      "opening_date": "2026-12-14T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-14T14:56:07.947Z"
+    },
     {
       "id": "zrg3ar25an",
       "company": "Frazer-Nash Consultancy",
@@ -3887,19 +3900,6 @@
       "opening_date": "2026-11-23T00:00:00.000Z",
       "closing_date": "2027-02-28T00:00:00.000Z",
       "opened_at": "2026-11-23T17:05:51.854Z"
-    },
-    {
-      "id": "xo4ufrffxk",
-      "company": "Evercore",
-      "name": "2027 Off-Cycle Intern, Communications & Digital Infrastructure Team",
-      "tracker": "france-finance",
-      "type": "off-cycle-internships",
-      "season": "2027",
-      "url": "https://evercore.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-6/candidate/so/pm/1/pl/2/opp/3528-EMEA-2027-Off-Cycle-Intern-Communications-Digital-Infrastructure-Team-Paris-July-Start/en-GB?utm_source=Trackr&utm_medium=tracker&utm_campaign=France_Finance_2027",
-      "trackr_url": "https://app.the-trackr.com/france-finance/off-cycle-internships",
-      "opening_date": "2026-11-23T00:00:00.000Z",
-      "closing_date": "2027-01-01T00:00:00.000Z",
-      "opened_at": "2026-11-23T15:20:47.913Z"
     }
   ]
 }
