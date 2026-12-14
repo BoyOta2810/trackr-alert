@@ -3039,5 +3039,10 @@
     "germany-finance/graduate-programmes": true,
     "hong-kong-finance/summer-internships": true,
     "hong-kong-finance/off-cycle-internships": true
+  },
+  "failure": {
+    "since": "2026-12-14T09:06:45.441Z",
+    "lastAlert": 1797239205441,
+    "reason": "Every notification failed for 4 programme(s)"
   }
 }
