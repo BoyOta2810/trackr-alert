@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-15T17:30:56.060Z",
+  "updated_at": "2026-12-15T22:35:55.534Z",
   "items": [
+    {
+      "id": "l3sj04nmio",
+      "company": "Blackstone",
+      "name": "2027 Software Engineer Summer Analyst",
+      "tracker": "uk-tech",
+      "type": "summer-internships",
+      "season": "2027",
+      "url": "https://blackstone.wd1.myworkdayjobs.com/en-US/Blackstone_Campus_Careers/job/XMLNAME-2027-Blackstone-Technology---Innovations---Software-Engineer-Summer-Analyst_45358?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027&source=Trackr",
+      "trackr_url": "https://app.the-trackr.com/uk-tech/summer-internships",
+      "opening_date": "2026-09-07T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-15T22:35:55.534Z"
+    },
     {
       "id": "uw8yg2xgli",
       "company": "Travelport",
@@ -3887,19 +3900,6 @@
       "opening_date": "2026-11-25T00:00:00.000Z",
       "closing_date": null,
       "opened_at": "2026-11-25T09:05:57.743Z"
-    },
-    {
-      "id": "2zj9c4u37k",
-      "company": "Capgemini",
-      "name": "Work Experience",
-      "tracker": "uk-tech",
-      "type": "pre-university",
-      "season": "2027",
-      "url": "https://www.capgemini.com/gb-en/careers/join-capgemini/job-search/?page=1&size=11&experience_level=Students%2FGraduates%E2%80%8B&country_code=gb-en&keyword=%22work+experience%22&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
-      "trackr_url": "https://app.the-trackr.com/uk-tech/pre-university",
-      "opening_date": "2026-11-24T00:00:00.000Z",
-      "closing_date": "2026-12-08T00:00:00.000Z",
-      "opened_at": "2026-11-24T15:56:01.235Z"
     }
   ]
 }
