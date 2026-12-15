@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-15T12:25:57.647Z",
+  "updated_at": "2026-12-15T12:30:55.594Z",
   "items": [
+    {
+      "id": "q4i7zp6y7b",
+      "company": "KBRA UK",
+      "name": "2027 Intern - Funds",
+      "tracker": "uk-finance",
+      "type": "off-cycle-internships",
+      "season": "2027",
+      "url": "https://job-boards.greenhouse.io/krollbondratingagency/jobs/8972224002?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027&gh_src=Trackr",
+      "trackr_url": "https://app.the-trackr.com/uk-finance/off-cycle-internships",
+      "opening_date": "2026-12-15T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-15T12:30:55.594Z"
+    },
     {
       "id": "6ctf0bst4f",
       "company": "Bank of England",
@@ -3887,19 +3900,6 @@
       "opening_date": "2026-11-24T00:00:00.000Z",
       "closing_date": null,
       "opened_at": "2026-11-24T14:01:00.945Z"
-    },
-    {
-      "id": "kpmv1awufx",
-      "company": "Mace Construct",
-      "name": "2027 Data Analytics Apprenticeship",
-      "tracker": "uk-tech",
-      "type": "pre-university",
-      "season": "2027",
-      "url": "https://macegroup.engageats.co.uk/Vacancies/W/5737/0/477089/22130/2027-data-analytics-apprenticeship-london?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
-      "trackr_url": "https://app.the-trackr.com/uk-tech/pre-university",
-      "opening_date": "2026-11-24T00:00:00.000Z",
-      "closing_date": null,
-      "opened_at": "2026-11-24T10:46:00.148Z"
     }
   ]
 }
