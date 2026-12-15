@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-15T12:30:55.594Z",
+  "updated_at": "2026-12-15T15:25:54.295Z",
   "items": [
+    {
+      "id": "hsdt37uh0w",
+      "company": "Moelis & Co",
+      "name": "2027 Off-Cycle Intern, Investment Banking",
+      "tracker": "france-finance",
+      "type": "off-cycle-internships",
+      "season": "2027",
+      "url": "https://moelis-careers.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/2/opp/524-2027-Off-Cycle-Intern-Investment-Banking-Paris/en-GB?utm_source=Trackr&utm_medium=tracker&utm_campaign=France_Finance_2027",
+      "trackr_url": "https://app.the-trackr.com/france-finance/off-cycle-internships",
+      "opening_date": "2026-12-15T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-15T15:25:54.295Z"
+    },
     {
       "id": "q4i7zp6y7b",
       "company": "KBRA UK",
@@ -3887,19 +3900,6 @@
       "opening_date": "2026-11-24T00:00:00.000Z",
       "closing_date": "2026-12-06T00:00:00.000Z",
       "opened_at": "2026-11-24T14:35:46.334Z"
-    },
-    {
-      "id": "a453f5b484",
-      "company": "BNP Paribas",
-      "name": "Long Term Internship 2027 – Market Risk Intern",
-      "tracker": "uk-finance",
-      "type": "off-cycle-internships",
-      "season": "2027",
-      "url": "https://careers.bnpparibas.co.uk/jobs/london-long-term-internship-2027-market-risk-intern/?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027",
-      "trackr_url": "https://app.the-trackr.com/uk-finance/off-cycle-internships",
-      "opening_date": "2026-11-24T00:00:00.000Z",
-      "closing_date": null,
-      "opened_at": "2026-11-24T14:01:00.945Z"
     }
   ]
 }
