@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-14T22:26:07.661Z",
+  "updated_at": "2026-12-15T10:45:45.081Z",
   "items": [
+    {
+      "id": "xetcazb7wg",
+      "company": "Compass Lexecon",
+      "name": "Summer Intern | Competition Practice",
+      "tracker": "uk-finance",
+      "type": "summer-internships",
+      "season": "2027",
+      "url": "https://fticonsulting.wd108.myworkdayjobs.com/en-US/CompassLexeconCareers/job/Summer-Intern---Competition-Practice---London_JR261342?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027&source=Trackr",
+      "trackr_url": "https://app.the-trackr.com/uk-finance/summer-internships",
+      "opening_date": "2026-11-10T00:00:00.000Z",
+      "closing_date": "2027-01-29T00:00:00.000Z",
+      "opened_at": "2026-12-15T10:45:45.081Z"
+    },
     {
       "id": "muvh7cz3lm",
       "company": "Lidl",
@@ -3883,19 +3896,6 @@
       "type": "graduate-programmes",
       "season": "2027",
       "url": "https://macegroup.engageats.co.uk/Vacancies/W/1084/0/477136/22130/2027-artificial-intelligence-ai-solutions-graduate-london?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
-      "trackr_url": "https://app.the-trackr.com/uk-tech/graduate-programmes",
-      "opening_date": "2026-11-24T00:00:00.000Z",
-      "closing_date": null,
-      "opened_at": "2026-11-24T10:46:00.148Z"
-    },
-    {
-      "id": "075t6qs4zt",
-      "company": "Mace Construct",
-      "name": "2027 Data Analytics Graduate",
-      "tracker": "uk-tech",
-      "type": "graduate-programmes",
-      "season": "2027",
-      "url": "https://macegroup.engageats.co.uk/Vacancies/W/5811/0/477124/22130/2027-data-analytics-graduate-london?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
       "trackr_url": "https://app.the-trackr.com/uk-tech/graduate-programmes",
       "opening_date": "2026-11-24T00:00:00.000Z",
       "closing_date": null,
