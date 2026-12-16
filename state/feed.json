@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-16T22:25:46.113Z",
+  "updated_at": "2026-12-16T22:30:49.834Z",
   "items": [
+    {
+      "id": "gsnkzdra2t",
+      "company": "Severfield",
+      "name": "2027 Engineering Graduate Scheme",
+      "tracker": "uk-engineering",
+      "type": "graduate-programmes",
+      "season": "2027",
+      "url": "https://severfieldcareers.jobsmarket.site/pages/en-gb/jobs?searchCriteria%5B0%5D%5Bkey%5D=keywords&searchCriteria%5B0%5D%5Bvalues%5D%5B%5D=GRADUATE&searchCriteria%5B1%5D%5Bkey%5D=COUN&searchCriteria%5B1%5D%5Bvalues%5D%5B%5D=1290&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Engineering_2027",
+      "trackr_url": "https://app.the-trackr.com/uk-engineering/graduate-programmes",
+      "opening_date": "2026-12-14T00:00:00.000Z",
+      "closing_date": "2027-01-31T00:00:00.000Z",
+      "opened_at": "2026-12-16T22:30:49.834Z"
+    },
     {
       "id": "9te3wnlvn2",
       "company": "Moog Inc.",
@@ -3883,19 +3896,6 @@
       "type": "pre-university",
       "season": "2027",
       "url": "https://bankcampuscareers.tal.net/vx/lang-en-GB/mobile-0/brand-4/candidate/so/pm/1/pl/1/opp/15328-Global-Capital-Markets-Debt-Capital-Markets-2027-Apprentice-within-the-Global-Corporate-Investment-Banking-Division-London/en-GB?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027",
-      "trackr_url": "https://app.the-trackr.com/uk-finance/pre-university",
-      "opening_date": "2026-11-30T00:00:00.000Z",
-      "closing_date": "2027-02-14T00:00:00.000Z",
-      "opened_at": "2026-11-30T10:35:46.751Z"
-    },
-    {
-      "id": "n4rixuopvo",
-      "company": "Bank of America",
-      "name": "Global Operations 2027 Apprentice",
-      "tracker": "uk-finance",
-      "type": "pre-university",
-      "season": "2027",
-      "url": "https://bankcampuscareers.tal.net/vx/lang-en-GB/mobile-0/brand-4/candidate/so/pm/1/pl/1/opp/15321-EMEA-Global-Operations-2027-Apprentice-Chester/en-GB?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027",
       "trackr_url": "https://app.the-trackr.com/uk-finance/pre-university",
       "opening_date": "2026-11-30T00:00:00.000Z",
       "closing_date": "2027-02-14T00:00:00.000Z",
