@@ -1,6 +1,32 @@
 {
-  "updated_at": "2026-12-16T22:00:51.273Z",
+  "updated_at": "2026-12-16T22:05:47.767Z",
   "items": [
+    {
+      "id": "gdoxjri222",
+      "company": "Savage & Sons (Electrical)",
+      "name": "Graduate Electrical Design Engineer",
+      "tracker": "uk-engineering",
+      "type": "graduate-programmes",
+      "season": "2027",
+      "url": "https://www.gradcracker.com/hub/1527/savage-and-sons-electrical/graduate-job/88616/graduate-electrical-design-engineer?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Engineering_2027",
+      "trackr_url": "https://app.the-trackr.com/uk-engineering/graduate-programmes",
+      "opening_date": "2026-12-16T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-16T22:05:47.767Z"
+    },
+    {
+      "id": "8dj49s7st1",
+      "company": "TÜV Rheinland",
+      "name": "Graduate Civil & Structural Engineer",
+      "tracker": "uk-engineering",
+      "type": "graduate-programmes",
+      "season": "2027",
+      "url": "https://jobs.tuv.com/en/job/Graduate-Civil-Structural-Engineer-Stockton-on-Tees/22441?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Engineering_2027",
+      "trackr_url": "https://app.the-trackr.com/uk-engineering/graduate-programmes",
+      "opening_date": "2026-12-16T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-16T22:05:47.767Z"
+    },
     {
       "id": "wmrdi1mywj",
       "company": "Eadon Consulting",
@@ -3874,32 +3900,6 @@
       "opening_date": "2026-11-29T00:00:00.000Z",
       "closing_date": null,
       "opened_at": "2026-11-29T14:45:49.117Z"
-    },
-    {
-      "id": "1p8thp0dhe",
-      "company": "Apple",
-      "name": "Software Engineer Internship, Apple Services",
-      "tracker": "uk-tech",
-      "type": "summer-internships",
-      "season": "2027",
-      "url": "https://jobs.apple.com/en-gb/details/200696753-2114/software-engineer-interview-apple-services-london-uk?team=SFTWR&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
-      "trackr_url": "https://app.the-trackr.com/uk-tech/summer-internships",
-      "opening_date": "2026-11-27T00:00:00.000Z",
-      "closing_date": null,
-      "opened_at": "2026-11-28T13:00:47.134Z"
-    },
-    {
-      "id": "yescz5v0ts",
-      "company": "EDF Trading",
-      "name": "Intraday Trading Intern, European Power Market Research",
-      "tracker": "france-finance",
-      "type": "off-cycle-internships",
-      "season": "2027",
-      "url": "https://edftrading.wd1.myworkdayjobs.com/en-US/EDFTrading/job/Intraday-Trading-Intern--European-Power-Market-Research_JR1001546?utm_source=Trackr&utm_medium=tracker&utm_campaign=France_Finance_2027&source=Trackr",
-      "trackr_url": "https://app.the-trackr.com/france-finance/off-cycle-internships",
-      "opening_date": "2026-11-27T00:00:00.000Z",
-      "closing_date": null,
-      "opened_at": "2026-11-27T14:45:47.491Z"
     }
   ]
 }
