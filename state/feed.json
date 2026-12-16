@@ -1,6 +1,45 @@
 {
-  "updated_at": "2026-12-16T12:15:49.168Z",
+  "updated_at": "2026-12-16T12:20:48.003Z",
   "items": [
+    {
+      "id": "yyggkq17yo",
+      "company": "Bank of England",
+      "name": "2027 Degree Apprenticeship - Data",
+      "tracker": "uk-tech",
+      "type": "pre-university",
+      "season": "2027",
+      "url": "https://eoff.fa.em1.ukg.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/jobs?keyword=2027+Degree+Apprenticeship+-+Data&mode=location&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027&iis=Trackr&sType=Trackr",
+      "trackr_url": "https://app.the-trackr.com/uk-tech/pre-university",
+      "opening_date": "2026-12-16T00:00:00.000Z",
+      "closing_date": "2027-01-06T00:00:00.000Z",
+      "opened_at": "2026-12-16T12:20:48.003Z"
+    },
+    {
+      "id": "jwehki4ult",
+      "company": "Bank of England",
+      "name": "2027 Degree Apprenticeship - Technology",
+      "tracker": "uk-tech",
+      "type": "pre-university",
+      "season": "2027",
+      "url": "https://eoff.fa.em1.ukg.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/3016/?utm_medium=tracker&utm_source=Trackr&utm_campaign=UK_Tech_2027&iis=Trackr&sType=Trackr",
+      "trackr_url": "https://app.the-trackr.com/uk-tech/pre-university",
+      "opening_date": "2026-12-16T00:00:00.000Z",
+      "closing_date": "2027-01-06T00:00:00.000Z",
+      "opened_at": "2026-12-16T12:20:48.003Z"
+    },
+    {
+      "id": "pslomggv5q",
+      "company": "Bank of England",
+      "name": "2027 Degree Apprenticeship",
+      "tracker": "uk-finance",
+      "type": "pre-university",
+      "season": "2027",
+      "url": "https://eoff.fa.em1.ukg.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/jobs?keyword=2027+Degree+Apprenticeship&mode=location&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027&iis=Trackr&sType=Trackr",
+      "trackr_url": "https://app.the-trackr.com/uk-finance/pre-university",
+      "opening_date": "2026-12-16T00:00:00.000Z",
+      "closing_date": "2027-01-06T00:00:00.000Z",
+      "opened_at": "2026-12-16T12:20:48.003Z"
+    },
     {
       "id": "y70lk3b7v9",
       "company": "Bank of England",
@@ -3861,45 +3900,6 @@
       "opening_date": "2026-11-26T00:00:00.000Z",
       "closing_date": "2026-11-30T00:00:00.000Z",
       "opened_at": "2026-11-26T14:10:51.126Z"
-    },
-    {
-      "id": "i6vyr5sh3x",
-      "company": "Nationwide",
-      "name": "2027 Summer Internship",
-      "tracker": "uk-finance",
-      "type": "summer-internships",
-      "season": "2027",
-      "url": "https://dnn.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Nationwide/jobs?keyword=%22summer+internship+2027%22&mode=location&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027&iis=Trackr&sType=Trackr",
-      "trackr_url": "https://app.the-trackr.com/uk-finance/summer-internships",
-      "opening_date": "2026-11-26T00:00:00.000Z",
-      "closing_date": "2027-01-08T00:00:00.000Z",
-      "opened_at": "2026-11-26T14:10:51.126Z"
-    },
-    {
-      "id": "k2v2ec1upq",
-      "company": "Mansfield Energy",
-      "name": "Intern, Trading - Summer 2027",
-      "tracker": "us-finance",
-      "type": "summer-internships",
-      "season": "2027",
-      "url": "https://portal.dynamicsats.com/JobListing/94b0f36c-1730-4f72-95af-317a3f5c0c20?utm_source=Trackr&utm_medium=tracker&utm_campaign=US_Finance_2027",
-      "trackr_url": "https://app.the-trackr.com/us-finance-2027/summer-internships",
-      "opening_date": "2026-11-25T00:00:00.000Z",
-      "closing_date": null,
-      "opened_at": "2026-11-25T23:35:48.291Z"
-    },
-    {
-      "id": "nztcqdm5i2",
-      "company": "AJ Bell",
-      "name": "Investment Operations Specialist Apprenticeship",
-      "tracker": "uk-finance",
-      "type": "pre-university",
-      "season": "2027",
-      "url": "https://jobs.smartrecruiters.com/AJBell1/744000163407569-investment-operations-specialist-apprenticeship?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027&trid=Trackr&dcr_ci=Trackr",
-      "trackr_url": "https://app.the-trackr.com/uk-finance/pre-university",
-      "opening_date": "2026-11-25T00:00:00.000Z",
-      "closing_date": "2027-02-28T00:00:00.000Z",
-      "opened_at": "2026-11-25T23:30:49.290Z"
     }
   ]
 }
