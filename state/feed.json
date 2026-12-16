@@ -1,6 +1,45 @@
 {
-  "updated_at": "2026-12-16T11:45:44.360Z",
+  "updated_at": "2026-12-16T12:15:49.168Z",
   "items": [
+    {
+      "id": "y70lk3b7v9",
+      "company": "Bank of England",
+      "name": "2027 Graduate Development Programme - Technology",
+      "tracker": "uk-tech",
+      "type": "graduate-programmes",
+      "season": "2027",
+      "url": "https://eoff.fa.em1.ukg.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/3028/?utm_medium=tracker&utm_source=Trackr&utm_campaign=UK_Tech_2027&iis=Trackr&sType=Trackr",
+      "trackr_url": "https://app.the-trackr.com/uk-tech/graduate-programmes",
+      "opening_date": "2026-12-16T00:00:00.000Z",
+      "closing_date": "2027-01-06T00:00:00.000Z",
+      "opened_at": "2026-12-16T12:15:49.168Z"
+    },
+    {
+      "id": "cyzr2du3ix",
+      "company": "Bank of England",
+      "name": "2027 Graduate Development Programme - Data",
+      "tracker": "uk-tech",
+      "type": "graduate-programmes",
+      "season": "2027",
+      "url": "https://eoff.fa.em1.ukg.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/jobs?keyword=2027+Graduate+Development+Programme+-+Data&mode=location&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027&iis=Trackr&sType=Trackr",
+      "trackr_url": "https://app.the-trackr.com/uk-tech/graduate-programmes",
+      "opening_date": "2026-12-16T00:00:00.000Z",
+      "closing_date": "2027-01-06T00:00:00.000Z",
+      "opened_at": "2026-12-16T12:15:49.168Z"
+    },
+    {
+      "id": "qddymrhxa9",
+      "company": "Bank of England",
+      "name": "2027 Graduate Development Programme",
+      "tracker": "uk-finance",
+      "type": "graduate-programmes",
+      "season": "2027",
+      "url": "https://eoff.fa.em1.ukg.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/jobs?keyword=2027+Graduate+Development+Programme&mode=location&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027&iis=Trackr&sType=Trackr",
+      "trackr_url": "https://app.the-trackr.com/uk-finance/graduate-programmes",
+      "opening_date": "2026-12-16T00:00:00.000Z",
+      "closing_date": "2027-01-06T00:00:00.000Z",
+      "opened_at": "2026-12-16T12:15:49.168Z"
+    },
     {
       "id": "dcfukr05tg",
       "company": "Société Générale",
@@ -3861,45 +3900,6 @@
       "opening_date": "2026-11-25T00:00:00.000Z",
       "closing_date": "2027-02-28T00:00:00.000Z",
       "opened_at": "2026-11-25T23:30:49.290Z"
-    },
-    {
-      "id": "me8iw6hx79",
-      "company": "Aon",
-      "name": "Apprenticeship Programme 2027",
-      "tracker": "uk-finance",
-      "type": "pre-university",
-      "season": "2027",
-      "url": "https://jobs.aon.com/jobs?keywords=apprenticeship&sortBy=relevance&page=1&location=GB&stretch=10&stretchUnit=MILES&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027&categories=Apprentices+%26+Trainees",
-      "trackr_url": "https://app.the-trackr.com/uk-finance/pre-university",
-      "opening_date": "2026-11-25T00:00:00.000Z",
-      "closing_date": "2027-01-25T00:00:00.000Z",
-      "opened_at": "2026-11-25T23:25:44.586Z"
-    },
-    {
-      "id": "y0lotvord1",
-      "company": "Levl",
-      "name": "Graduate Solution Engineer",
-      "tracker": "uk-tech",
-      "type": "graduate-programmes",
-      "season": "2027",
-      "url": "https://app.the-trackr.com/job/d43ba006-b1c5-4f59-ad6b-b0d8148c41bd?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
-      "trackr_url": "https://app.the-trackr.com/uk-tech/graduate-programmes",
-      "opening_date": "2026-11-25T00:00:00.000Z",
-      "closing_date": null,
-      "opened_at": "2026-11-25T16:21:03.637Z"
-    },
-    {
-      "id": "ja12m1b2ru",
-      "company": "First Wealth",
-      "name": "Summer Internship 2027",
-      "tracker": "uk-finance",
-      "type": "pre-university",
-      "season": "2027",
-      "url": "https://app.the-trackr.com/job/1a984cd8-03f7-47a5-8eba-e8f172e0f37b?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027",
-      "trackr_url": "https://app.the-trackr.com/uk-finance/pre-university",
-      "opening_date": "2026-11-25T00:00:00.000Z",
-      "closing_date": null,
-      "opened_at": "2026-11-25T16:21:03.637Z"
     }
   ]
 }
