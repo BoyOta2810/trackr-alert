@@ -1,6 +1,32 @@
 {
-  "updated_at": "2026-12-16T22:15:56.623Z",
+  "updated_at": "2026-12-16T22:20:51.370Z",
   "items": [
+    {
+      "id": "956o0wvuo9",
+      "company": "Arup",
+      "name": "Degree Apprenticeship Programme",
+      "tracker": "uk-engineering",
+      "type": "apprenticeships",
+      "season": "2027",
+      "url": "https://jobs.arup.com/jobs/search/23845012?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Engineering_2027#",
+      "trackr_url": "https://app.the-trackr.com/uk-engineering/apprenticeships",
+      "opening_date": "2026-12-14T00:00:00.000Z",
+      "closing_date": "2027-01-22T00:00:00.000Z",
+      "opened_at": "2026-12-16T22:20:51.370Z"
+    },
+    {
+      "id": "n1lt3xwmb5",
+      "company": "GHD Group",
+      "name": "Consulting Intern",
+      "tracker": "uk-engineering",
+      "type": "summer-internships",
+      "season": "2027",
+      "url": "https://ejov.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/jobs?keyword=intern&lastSelectedFacet=LOCATIONS&mode=location&selectedLocationsFacet=300000000294958&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Engineering_2027&iis=Trackr&sType=Trackr",
+      "trackr_url": "https://app.the-trackr.com/uk-engineering/summer-internships",
+      "opening_date": "2026-12-14T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-16T22:20:51.370Z"
+    },
     {
       "id": "w4vp3mv8ry",
       "company": "Precision Castparts Corp.",
@@ -3874,32 +3900,6 @@
       "opening_date": "2026-11-30T00:00:00.000Z",
       "closing_date": "2027-03-11T00:00:00.000Z",
       "opened_at": "2026-11-30T10:25:59.856Z"
-    },
-    {
-      "id": "e38iefqjcc",
-      "company": "Qube RT",
-      "name": "2027 – Placement Year Internship, Networks Site Reliability Engineer",
-      "tracker": "uk-tech",
-      "type": "industrial-placements",
-      "season": "2027",
-      "url": "https://www.qube-rt.com/careers/job?gh_jid=8964939002&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027&gh_src=Trackr",
-      "trackr_url": "https://app.the-trackr.com/uk-tech/industrial-placements",
-      "opening_date": "2026-11-30T00:00:00.000Z",
-      "closing_date": null,
-      "opened_at": "2026-11-30T10:10:45.375Z"
-    },
-    {
-      "id": "ckd5xd815a",
-      "company": "Swiss Re",
-      "name": "Quantitative Risk Analyst - Graduate",
-      "tracker": "uk-finance",
-      "type": "graduate-programmes",
-      "season": "2027",
-      "url": "https://www.swissre.com/careers/job/Quantitative-Risk-Analyst-Graduate/1461584133?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027",
-      "trackr_url": "https://app.the-trackr.com/uk-finance/graduate-programmes",
-      "opening_date": "2026-11-30T00:00:00.000Z",
-      "closing_date": "2026-12-14T00:00:00.000Z",
-      "opened_at": "2026-11-30T09:40:49.046Z"
     }
   ]
 }
