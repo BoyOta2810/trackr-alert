@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-16T22:20:51.370Z",
+  "updated_at": "2026-12-16T22:25:46.113Z",
   "items": [
+    {
+      "id": "9te3wnlvn2",
+      "company": "Moog Inc.",
+      "name": "Engineering Intern 2027",
+      "tracker": "uk-engineering",
+      "type": "industrial-placements",
+      "season": "2027",
+      "url": "https://moog.wd5.myworkdayjobs.com/en-US/MOOG_External_Career_Site?workerSubType=5601b8111949102e1147d236ce4a0000&locations=5601b8111949102e1e361d2746d00000&locations=5601b8111949102e1e3615f55c830000&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Engineering_2027&source=Trackr",
+      "trackr_url": "https://app.the-trackr.com/uk-engineering/industrial-placements",
+      "opening_date": "2026-11-17T00:00:00.000Z",
+      "closing_date": "2027-01-04T00:00:00.000Z",
+      "opened_at": "2026-12-16T22:25:46.113Z"
+    },
     {
       "id": "956o0wvuo9",
       "company": "Arup",
@@ -3887,19 +3900,6 @@
       "opening_date": "2026-11-30T00:00:00.000Z",
       "closing_date": "2027-02-14T00:00:00.000Z",
       "opened_at": "2026-11-30T10:35:46.751Z"
-    },
-    {
-      "id": "kxtt5e15v0",
-      "company": "Babcock International",
-      "name": "Finance Apprenticeship",
-      "tracker": "uk-finance",
-      "type": "pre-university",
-      "season": "2027",
-      "url": "https://jobs.babcockinternational.com/Babcock/job/Devonport%2C-Plymouth-Finance-Apprenticeship-PL2-2BG/1457513433/?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027",
-      "trackr_url": "https://app.the-trackr.com/uk-finance/pre-university",
-      "opening_date": "2026-11-30T00:00:00.000Z",
-      "closing_date": "2027-03-11T00:00:00.000Z",
-      "opened_at": "2026-11-30T10:25:59.856Z"
     }
   ]
 }
