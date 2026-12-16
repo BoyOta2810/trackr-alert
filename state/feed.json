@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-16T20:30:52.265Z",
+  "updated_at": "2026-12-16T21:55:46.028Z",
   "items": [
+    {
+      "id": "oodl0vuz9b",
+      "company": "Rolls-Royce",
+      "name": "Engineering Apprenticeship",
+      "tracker": "uk-engineering",
+      "type": "apprenticeships",
+      "season": "2027",
+      "url": "https://careers.rolls-royce.com/en/jobs?country=United+Kingdom&seniority=Apprentice&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Engineering_2027",
+      "trackr_url": "https://app.the-trackr.com/uk-engineering/apprenticeships",
+      "opening_date": "2026-12-10T00:00:00.000Z",
+      "closing_date": "2027-02-19T00:00:00.000Z",
+      "opened_at": "2026-12-16T21:55:46.028Z"
+    },
     {
       "id": "960bh4sewa",
       "company": "Citadel Securities",
@@ -3887,19 +3900,6 @@
       "opening_date": "2026-11-27T00:00:00.000Z",
       "closing_date": null,
       "opened_at": "2026-11-27T14:45:47.491Z"
-    },
-    {
-      "id": "3qmn725nd4",
-      "company": "Standard Chartered",
-      "name": "Audit Internship Programme 2027",
-      "tracker": "uk-finance",
-      "type": "summer-internships",
-      "season": "2027",
-      "url": "https://jobs.standardchartered.com/job/Audit-Internship-Programme-UK-2027/66325-en_GB?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027",
-      "trackr_url": "https://app.the-trackr.com/uk-finance/summer-internships",
-      "opening_date": "2026-11-27T00:00:00.000Z",
-      "closing_date": "2026-12-31T00:00:00.000Z",
-      "opened_at": "2026-11-27T13:25:55.795Z"
     }
   ]
 }
