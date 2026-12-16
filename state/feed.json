@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-16T11:25:46.747Z",
+  "updated_at": "2026-12-16T11:40:47.380Z",
   "items": [
+    {
+      "id": "k79n7fsusy",
+      "company": "TEKsystems",
+      "name": "Business Development Intern",
+      "tracker": "hong-kong-finance",
+      "type": "summer-internships",
+      "season": "2027",
+      "url": "https://jobs.en-hk.teksystems.com/l/recruiting/jobapplication/e37907e3-b200-11f1-bc01-02420a6c7775/e9fcb1a1-f944-11f1-a2e8-024253b85853/false?step=1&utm_source=Trackr&utm_medium=tracker&utm_campaign=Hong_Kong_Finance_2027",
+      "trackr_url": "https://app.the-trackr.com/hong-kong-finance/summer-internships",
+      "opening_date": "2026-12-16T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-16T11:40:47.380Z"
+    },
     {
       "id": "v43z609wcf",
       "company": "AMETEK, Inc.",
@@ -3886,19 +3899,6 @@
       "trackr_url": "https://app.the-trackr.com/uk-finance/spring-weeks",
       "opening_date": "2026-11-25T00:00:00.000Z",
       "closing_date": null,
-      "opened_at": "2026-11-25T16:21:03.637Z"
-    },
-    {
-      "id": "zbyismcu8o",
-      "company": "Plural Strategy",
-      "name": "Strategy Consulting Intern",
-      "tracker": "uk-finance",
-      "type": "summer-internships",
-      "season": "2027",
-      "url": "https://www.pluralstrategy.com/job/strategy-consulting-intern-5/?gh_jid=8209088003&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027&gh_src=Trackr",
-      "trackr_url": "https://app.the-trackr.com/uk-finance/summer-internships",
-      "opening_date": "2026-11-25T00:00:00.000Z",
-      "closing_date": "2027-01-21T00:00:00.000Z",
       "opened_at": "2026-11-25T16:21:03.637Z"
     }
   ]
