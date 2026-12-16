@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-16T11:40:47.380Z",
+  "updated_at": "2026-12-16T11:45:44.360Z",
   "items": [
+    {
+      "id": "dcfukr05tg",
+      "company": "Société Générale",
+      "name": "Private Banking Internship",
+      "tracker": "france-finance",
+      "type": "off-cycle-internships",
+      "season": "2027",
+      "url": "https://careers.societegenerale.com/offres-d-emploi/stage-banque-privee-1901-fr?src=Trackr&utm_source=Trackr&utm_medium=tracker&utm_campaign=France_Finance_2027",
+      "trackr_url": "https://app.the-trackr.com/france-finance/off-cycle-internships",
+      "opening_date": "2026-12-16T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-16T11:45:44.360Z"
+    },
     {
       "id": "k79n7fsusy",
       "company": "TEKsystems",
@@ -3884,19 +3897,6 @@
       "season": "2027",
       "url": "https://app.the-trackr.com/job/1a984cd8-03f7-47a5-8eba-e8f172e0f37b?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027",
       "trackr_url": "https://app.the-trackr.com/uk-finance/pre-university",
-      "opening_date": "2026-11-25T00:00:00.000Z",
-      "closing_date": null,
-      "opened_at": "2026-11-25T16:21:03.637Z"
-    },
-    {
-      "id": "maac6syegw",
-      "company": "First Wealth",
-      "name": "Summer Internship 2027",
-      "tracker": "uk-finance",
-      "type": "spring-weeks",
-      "season": "2027",
-      "url": "https://app.the-trackr.com/job/1a984cd8-03f7-47a5-8eba-e8f172e0f37b?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027",
-      "trackr_url": "https://app.the-trackr.com/uk-finance/spring-weeks",
       "opening_date": "2026-11-25T00:00:00.000Z",
       "closing_date": null,
       "opened_at": "2026-11-25T16:21:03.637Z"
