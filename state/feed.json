@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-16T09:45:46.623Z",
+  "updated_at": "2026-12-16T09:50:47.992Z",
   "items": [
+    {
+      "id": "rojfrakou8",
+      "company": "Barclays",
+      "name": "2027 Data Science Graduate Programme",
+      "tracker": "uk-tech",
+      "type": "graduate-programmes",
+      "season": "2027",
+      "url": "https://barclays.wd3.myworkdayjobs.com/en-US/External_Career_Site_Barclays/job/Canary-Wharf-1-Churchill-Place/XMLNAME-2027-Customer-and-Digital---Data-Science-Graduate-Programme-London_JR-0000129330?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027&source=Trackr",
+      "trackr_url": "https://app.the-trackr.com/uk-tech/graduate-programmes",
+      "opening_date": "2026-12-16T00:00:00.000Z",
+      "closing_date": "2027-01-31T00:00:00.000Z",
+      "opened_at": "2026-12-16T09:50:47.992Z"
+    },
     {
       "id": "l9b5rbiirq",
       "company": "Battery",
@@ -3887,19 +3900,6 @@
       "opening_date": "2026-11-25T00:00:00.000Z",
       "closing_date": null,
       "opened_at": "2026-11-25T10:50:55.693Z"
-    },
-    {
-      "id": "3yxchr7cjg",
-      "company": "Plural Strategy",
-      "name": "Strategy Consulting Intern",
-      "tracker": "us-finance",
-      "type": "summer-internships",
-      "season": "2027",
-      "url": "https://www.pluralstrategy.com/job/strategy-consulting-intern-4/?gh_jid=8208516003&utm_source=Trackr&utm_medium=tracker&utm_campaign=US_Finance_2027&gh_src=Trackr",
-      "trackr_url": "https://app.the-trackr.com/us-finance-2027/summer-internships",
-      "opening_date": "2026-11-25T00:00:00.000Z",
-      "closing_date": "2027-01-04T00:00:00.000Z",
-      "opened_at": "2026-11-25T09:10:46.273Z"
     }
   ]
 }
