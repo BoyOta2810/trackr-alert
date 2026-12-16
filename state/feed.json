@@ -1,6 +1,45 @@
 {
-  "updated_at": "2026-12-16T16:55:55.450Z",
+  "updated_at": "2026-12-16T17:10:46.820Z",
   "items": [
+    {
+      "id": "u62t0uf1w6",
+      "company": "Balyasny Asset Management",
+      "name": "Fundamental L/S Analyst - Equities Investment Teams (Summer Internship)",
+      "tracker": "hong-kong-finance",
+      "type": "summer-internships",
+      "season": "2027",
+      "url": "https://bambusdev.my.site.com/s/details?jobReq=Fundamental-L-S-Analyst---Equities-Investment-Teams--Summer-Internship-_REQ8475&utm_source=Trackr&utm_medium=tracker&utm_campaign=Hong_Kong_Finance_2027",
+      "trackr_url": "https://app.the-trackr.com/hong-kong-finance/summer-internships",
+      "opening_date": "2026-12-16T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-16T17:10:46.820Z"
+    },
+    {
+      "id": "yuysmc207h",
+      "company": "William Blair",
+      "name": "Investment Banking Analyst, Services & Industrials",
+      "tracker": "uk-finance",
+      "type": "graduate-programmes",
+      "season": "2027",
+      "url": "https://www.williamblair.com/Careers/job-description?gh_jid=5327536007&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027&gh_src=Trackr",
+      "trackr_url": "https://app.the-trackr.com/uk-finance/graduate-programmes",
+      "opening_date": "2026-12-16T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-16T17:10:46.820Z"
+    },
+    {
+      "id": "cltytubqu2",
+      "company": "William Blair",
+      "name": "Investment Banking Analyst, Tech Enabled Services",
+      "tracker": "uk-finance",
+      "type": "graduate-programmes",
+      "season": "2027",
+      "url": "https://www.williamblair.com/Careers/job-description?gh_jid=5327534007&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027&gh_src=Trackr",
+      "trackr_url": "https://app.the-trackr.com/uk-finance/graduate-programmes",
+      "opening_date": "2026-12-16T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-16T17:10:46.820Z"
+    },
     {
       "id": "pkfvwmens8",
       "company": "Tradeweb",
@@ -3861,45 +3900,6 @@
       "opening_date": "2026-11-27T00:00:00.000Z",
       "closing_date": null,
       "opened_at": "2026-11-27T10:10:59.062Z"
-    },
-    {
-      "id": "otm1vvt381",
-      "company": "Verisk",
-      "name": "2027 Summer Internship Program - Integration Analyst Intern",
-      "tracker": "uk-tech",
-      "type": "summer-internships",
-      "season": "2027",
-      "url": "https://fa-ewmy-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4213?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027&iis=Trackr&sType=Trackr",
-      "trackr_url": "https://app.the-trackr.com/uk-tech/summer-internships",
-      "opening_date": "2026-11-26T00:00:00.000Z",
-      "closing_date": null,
-      "opened_at": "2026-11-26T16:50:44.816Z"
-    },
-    {
-      "id": "dp49nuryhl",
-      "company": "Hatch",
-      "name": "Graduate Programme",
-      "tracker": "uk-engineering",
-      "type": "graduate-programmes",
-      "season": "2027",
-      "url": "https://jobs.hatch.com/search/?createNewAlert=false&q=&locationsearch=gb&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Engineering_2027",
-      "trackr_url": "https://app.the-trackr.com/uk-engineering/graduate-programmes",
-      "opening_date": "2026-11-11T00:00:00.000Z",
-      "closing_date": null,
-      "opened_at": "2026-11-26T15:25:51.471Z"
-    },
-    {
-      "id": "gbic6599ce",
-      "company": "DESNZ",
-      "name": "Energy Statistics Placement Student",
-      "tracker": "uk-tech",
-      "type": "industrial-placements",
-      "season": "2027",
-      "url": "https://www.civilservicejobs.service.gov.uk/csr/jobs.cgi?jcode=2022928&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
-      "trackr_url": "https://app.the-trackr.com/uk-tech/industrial-placements",
-      "opening_date": "2026-11-26T00:00:00.000Z",
-      "closing_date": null,
-      "opened_at": "2026-11-26T15:20:44.366Z"
     }
   ]
 }
