@@ -1,6 +1,32 @@
 {
-  "updated_at": "2026-12-16T13:55:48.261Z",
+  "updated_at": "2026-12-16T16:55:55.450Z",
   "items": [
+    {
+      "id": "pkfvwmens8",
+      "company": "Tradeweb",
+      "name": "2027 Summer Internship",
+      "tracker": "hong-kong-finance",
+      "type": "summer-internships",
+      "season": "2027",
+      "url": "https://ecnf.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/302041?utm_source=Trackr&utm_medium=tracker&utm_campaign=Hong_Kong_Finance_2027&iis=Trackr&sType=Trackr",
+      "trackr_url": "https://app.the-trackr.com/hong-kong-finance/summer-internships",
+      "opening_date": "2026-12-14T00:00:00.000Z",
+      "closing_date": "2026-12-21T00:00:00.000Z",
+      "opened_at": "2026-12-16T16:55:55.450Z"
+    },
+    {
+      "id": "jpetms81sw",
+      "company": "AlphaSights",
+      "name": "Summer Internship Program, Client Service (2027 Start)",
+      "tracker": "hong-kong-finance",
+      "type": "summer-internships",
+      "season": "2027",
+      "url": "https://www.alphasights.com/job/summer-internship-program-client-service-2027-start/?utm_source=Trackr&utm_medium=tracker&utm_campaign=Hong_Kong_Finance_2027",
+      "trackr_url": "https://app.the-trackr.com/hong-kong-finance/summer-internships",
+      "opening_date": "2026-08-30T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-16T16:55:55.450Z"
+    },
     {
       "id": "d1wt6ay7zb",
       "company": "QinetiQ",
@@ -3874,32 +3900,6 @@
       "opening_date": "2026-11-26T00:00:00.000Z",
       "closing_date": null,
       "opened_at": "2026-11-26T15:20:44.366Z"
-    },
-    {
-      "id": "y0d678vwlg",
-      "company": "Xeinadin",
-      "name": "Graduate Audit Trainee",
-      "tracker": "uk-finance",
-      "type": "graduate-programmes",
-      "season": "2027",
-      "url": "https://xeinadin.my.salesforce-sites.com/recruit/fRecruit__ApplyJob?vacancyNo=VN2565&portal=Xeinadin+Candidate+Portal&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027",
-      "trackr_url": "https://app.the-trackr.com/uk-finance/graduate-programmes",
-      "opening_date": "2026-11-26T00:00:00.000Z",
-      "closing_date": null,
-      "opened_at": "2026-11-26T15:16:01.069Z"
-    },
-    {
-      "id": "tuz7jb7al5",
-      "company": "Pinterest",
-      "name": "Software Engineering Intern 2027",
-      "tracker": "uk-tech",
-      "type": "summer-internships",
-      "season": "2027",
-      "url": "https://www.pinterestcareers.com/jobs/8138034/software-engineering-intern-2027-dublin/?gh_jid=8138034&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027&gh_src=Trackr",
-      "trackr_url": "https://app.the-trackr.com/uk-tech/summer-internships",
-      "opening_date": "2026-11-26T00:00:00.000Z",
-      "closing_date": null,
-      "opened_at": "2026-11-26T15:10:55.086Z"
     }
   ]
 }
