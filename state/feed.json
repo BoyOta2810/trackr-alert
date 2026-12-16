@@ -1,6 +1,32 @@
 {
-  "updated_at": "2026-12-16T21:55:46.028Z",
+  "updated_at": "2026-12-16T22:00:51.273Z",
   "items": [
+    {
+      "id": "wmrdi1mywj",
+      "company": "Eadon Consulting",
+      "name": "Graduate Engineer, Sheffield",
+      "tracker": "uk-engineering",
+      "type": "graduate-programmes",
+      "season": "2027",
+      "url": "https://eadonconsulting.co.uk/graduateengineer/?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Engineering_2027",
+      "trackr_url": "https://app.the-trackr.com/uk-engineering/graduate-programmes",
+      "opening_date": "2026-12-16T00:00:00.000Z",
+      "closing_date": "2027-01-03T00:00:00.000Z",
+      "opened_at": "2026-12-16T22:00:51.273Z"
+    },
+    {
+      "id": "mz8yjfn4fn",
+      "company": "Sedrow Fire Engineering",
+      "name": "GRADUATE FIRE ENGINEER ",
+      "tracker": "uk-engineering",
+      "type": "graduate-programmes",
+      "season": "2027",
+      "url": "https://tally.so/r/PRDJV0?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Engineering_2027",
+      "trackr_url": "https://app.the-trackr.com/uk-engineering/graduate-programmes",
+      "opening_date": "2026-12-16T00:00:00.000Z",
+      "closing_date": "2027-01-03T00:00:00.000Z",
+      "opened_at": "2026-12-16T22:00:51.273Z"
+    },
     {
       "id": "oodl0vuz9b",
       "company": "Rolls-Royce",
@@ -3870,32 +3896,6 @@
       "type": "off-cycle-internships",
       "season": "2027",
       "url": "https://edftrading.wd1.myworkdayjobs.com/en-US/EDFTrading/job/Intraday-Trading-Intern--European-Power-Market-Research_JR1001546?utm_source=Trackr&utm_medium=tracker&utm_campaign=France_Finance_2027&source=Trackr",
-      "trackr_url": "https://app.the-trackr.com/france-finance/off-cycle-internships",
-      "opening_date": "2026-11-27T00:00:00.000Z",
-      "closing_date": null,
-      "opened_at": "2026-11-27T14:45:47.491Z"
-    },
-    {
-      "id": "vpjnwk6gqg",
-      "company": "EDF Trading",
-      "name": "Optimisation and Trading Analyst Intern (Short-Term Power Markets)",
-      "tracker": "france-finance",
-      "type": "off-cycle-internships",
-      "season": "2027",
-      "url": "https://edftrading.wd1.myworkdayjobs.com/en-US/EDFTrading/job/Optimisation-and-Trading-Analyst-Intern--Short-Term-Power-Markets-_JR1001554?utm_source=Trackr&utm_medium=tracker&utm_campaign=France_Finance_2027&source=Trackr",
-      "trackr_url": "https://app.the-trackr.com/france-finance/off-cycle-internships",
-      "opening_date": "2026-11-27T00:00:00.000Z",
-      "closing_date": null,
-      "opened_at": "2026-11-27T14:45:47.491Z"
-    },
-    {
-      "id": "omkavpqm3o",
-      "company": "EDF Trading",
-      "name": "Short-Term Analyst Intern",
-      "tracker": "france-finance",
-      "type": "off-cycle-internships",
-      "season": "2027",
-      "url": "https://edftrading.wd1.myworkdayjobs.com/en-US/EDFTrading/job/Short-Term-Analyst-Intern_JR1001545?utm_source=Trackr&utm_medium=tracker&utm_campaign=France_Finance_2027&source=Trackr",
       "trackr_url": "https://app.the-trackr.com/france-finance/off-cycle-internships",
       "opening_date": "2026-11-27T00:00:00.000Z",
       "closing_date": null,
