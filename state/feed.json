@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-17T16:01:00.308Z",
+  "updated_at": "2026-12-17T16:15:48.677Z",
   "items": [
+    {
+      "id": "v5vdc7axjb",
+      "company": "Barclays",
+      "name": "Sales, Trading and Structuring Off Cycle Internship Programme",
+      "tracker": "france-finance",
+      "type": "off-cycle-internships",
+      "season": "2027",
+      "url": "https://barclays.wd3.myworkdayjobs.com/en-US/Private/job/Paris-52-avenue-Hoche/Sales--Trading-and-Structuring-Off-Cycle-Internship-Programme-2027-Paris_JR-0000124763-1?utm_source=Trackr&utm_medium=tracker&utm_campaign=France_Finance_2027&source=Trackr",
+      "trackr_url": "https://app.the-trackr.com/france-finance/off-cycle-internships",
+      "opening_date": "2026-12-17T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-17T16:15:48.677Z"
+    },
     {
       "id": "vvef605lwf",
       "company": "Bending Spoons",
@@ -3886,19 +3899,6 @@
       "trackr_url": "https://app.the-trackr.com/uk-law/vacation-schemes",
       "opening_date": "2026-12-01T00:00:00.000Z",
       "closing_date": "2027-02-01T00:00:00.000Z",
-      "opened_at": "2026-12-01T00:01:01.533Z"
-    },
-    {
-      "id": "9u3jetig5r",
-      "company": "Stevens & Bolton",
-      "name": "Spring Vacation Scheme",
-      "tracker": "uk-law",
-      "type": "vacation-schemes",
-      "season": "2027",
-      "url": "https://www.stevens-bolton.com/careers-page/early-legal-careers/?utm_source=Trackr&utm_medium=tracker&utm_campaign=uk_law_2027",
-      "trackr_url": "https://app.the-trackr.com/uk-law/vacation-schemes",
-      "opening_date": "2026-12-01T00:00:00.000Z",
-      "closing_date": "2027-01-31T00:00:00.000Z",
       "opened_at": "2026-12-01T00:01:01.533Z"
     }
   ]
