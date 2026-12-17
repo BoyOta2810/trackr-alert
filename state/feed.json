@@ -1,6 +1,32 @@
 {
-  "updated_at": "2026-12-17T16:30:52.364Z",
+  "updated_at": "2026-12-17T16:50:47.412Z",
   "items": [
+    {
+      "id": "vqwvfsl4qu",
+      "company": "Bending Spoons",
+      "name": "Sales & account manager",
+      "tracker": "uk-finance",
+      "type": "graduate-programmes",
+      "season": "2027",
+      "url": "https://jobs.bendingspoons.com/positions/6b1995a7d9683cff026ab5f6?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027&source=Trackr",
+      "trackr_url": "https://app.the-trackr.com/uk-finance/graduate-programmes",
+      "opening_date": "2026-12-17T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-17T16:50:47.412Z"
+    },
+    {
+      "id": "89myr9c9ut",
+      "company": "Bending Spoons",
+      "name": "Business development representative",
+      "tracker": "uk-finance",
+      "type": "graduate-programmes",
+      "season": "2027",
+      "url": "https://jobs.bendingspoons.com/positions/6b19964d0639774cf762a951?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027&source=Trackr",
+      "trackr_url": "https://app.the-trackr.com/uk-finance/graduate-programmes",
+      "opening_date": "2026-12-17T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-17T16:50:47.412Z"
+    },
     {
       "id": "r7hkz888wq",
       "company": "Bending Spoons",
@@ -3874,32 +3900,6 @@
       "opening_date": "2026-12-01T00:00:00.000Z",
       "closing_date": "2026-12-14T00:00:00.000Z",
       "opened_at": "2026-12-01T09:06:05.304Z"
-    },
-    {
-      "id": "ealf8fcvl7",
-      "company": "Jefferies",
-      "name": "2028 Sales & Trading Summer Analyst",
-      "tracker": "us-finance",
-      "type": "summer-internships",
-      "season": "2028",
-      "url": "https://jefferies.tal.net/vx/lang-en-GB/mobile-0/appcentre-ext/brand-4/candidate/jobboard/vacancy/2/adv/?f_Item_Opportunity_84825_lk=749&f_Item_Opportunity_60426_lk=520145&f_Item_Opportunity_59801_lk=523766&utm_source=Trackr&utm_medium=tracker&utm_campaign=US_Finance_2028",
-      "trackr_url": "https://app.the-trackr.com/us-finance-2028/summer-internships",
-      "opening_date": "2026-12-01T00:00:00.000Z",
-      "closing_date": null,
-      "opened_at": "2026-12-01T09:06:05.304Z"
-    },
-    {
-      "id": "iv0zcajoa1",
-      "company": "Piper Sandler",
-      "name": "2028 Investment Banking Summer Analyst",
-      "tracker": "us-finance",
-      "type": "summer-internships",
-      "season": "2028",
-      "url": "https://pipersandler.wd501.myworkdayjobs.com/en-US/Piper_Sandler_Careers/jobs?q=2028&source=Trackr&workerSubType=42b5b20ee77f1000d359943f8bac0000&utm_source=Trackr&utm_medium=tracker&utm_campaign=US_Finance_2028",
-      "trackr_url": "https://app.the-trackr.com/us-finance-2028/summer-internships",
-      "opening_date": "2026-12-01T00:00:00.000Z",
-      "closing_date": "2026-12-31T00:00:00.000Z",
-      "opened_at": "2026-12-01T09:00:55.818Z"
     }
   ]
 }
