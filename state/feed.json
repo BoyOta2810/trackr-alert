@@ -1,6 +1,45 @@
 {
-  "updated_at": "2026-12-17T16:20:57.484Z",
+  "updated_at": "2026-12-17T16:30:52.364Z",
   "items": [
+    {
+      "id": "r7hkz888wq",
+      "company": "Bending Spoons",
+      "name": "Software engineer, summer intern",
+      "tracker": "uk-tech",
+      "type": "summer-internships",
+      "season": "2027",
+      "url": "https://jobs.bendingspoons.com/positions/6b1af2dd917559da834794c7?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027&source=Trackr",
+      "trackr_url": "https://app.the-trackr.com/uk-tech/summer-internships",
+      "opening_date": "2026-12-17T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-17T16:30:52.364Z"
+    },
+    {
+      "id": "qp4t9rkln9",
+      "company": "Bending Spoons",
+      "name": "Product manager, summer intern",
+      "tracker": "uk-tech",
+      "type": "summer-internships",
+      "season": "2027",
+      "url": "https://jobs.bendingspoons.com/positions/6b1ffc5e791fdb8d4d0fbc00?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027&source=Trackr",
+      "trackr_url": "https://app.the-trackr.com/uk-tech/summer-internships",
+      "opening_date": "2026-12-17T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-17T16:30:52.364Z"
+    },
+    {
+      "id": "il73fogqa7",
+      "company": "Bending Spoons",
+      "name": "Growth manager, summer intern",
+      "tracker": "uk-tech",
+      "type": "summer-internships",
+      "season": "2027",
+      "url": "https://jobs.bendingspoons.com/positions/6b1ffbb4791fdb8d4d0fbbee?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027&source=Trackr",
+      "trackr_url": "https://app.the-trackr.com/uk-tech/summer-internships",
+      "opening_date": "2026-12-17T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-17T16:30:52.364Z"
+    },
     {
       "id": "6naexliqpw",
       "company": "Nomura",
@@ -3861,45 +3900,6 @@
       "opening_date": "2026-12-01T00:00:00.000Z",
       "closing_date": "2026-12-31T00:00:00.000Z",
       "opened_at": "2026-12-01T09:00:55.818Z"
-    },
-    {
-      "id": "wr1o2al27d",
-      "company": "Piper Sandler",
-      "name": "2027 Spring Week Programme",
-      "tracker": "uk-finance",
-      "type": "spring-weeks",
-      "season": "2027",
-      "url": "https://pipersandler.wd501.myworkdayjobs.com/en-US/Piper_Sandler_Careers/job/XMLNAME-2027-UK-Spring-Week---London-Office_R-100814?source=Trackr&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027",
-      "trackr_url": "https://app.the-trackr.com/uk-finance/spring-weeks",
-      "opening_date": "2026-12-01T00:00:00.000Z",
-      "closing_date": "2026-12-07T00:00:00.000Z",
-      "opened_at": "2026-12-01T08:55:48.064Z"
-    },
-    {
-      "id": "l34dkp7ock",
-      "company": "Ashfords",
-      "name": "First Year Insight Day",
-      "tracker": "uk-law",
-      "type": "first-year-schemes",
-      "season": "2027",
-      "url": "https://www.ashfords.co.uk/careers/early-careers/trainee-opportunities?utm_source=Trackr&utm_medium=tracker&utm_campaign=uk_law_2027",
-      "trackr_url": "https://app.the-trackr.com/uk-law/first-year-schemes",
-      "opening_date": "2026-12-01T00:00:00.000Z",
-      "closing_date": "2027-02-08T00:00:00.000Z",
-      "opened_at": "2026-12-01T00:01:01.533Z"
-    },
-    {
-      "id": "3ysoz6y8ns",
-      "company": "DLA Piper",
-      "name": "Law Unlocked",
-      "tracker": "uk-law",
-      "type": "first-year-schemes",
-      "season": "2027",
-      "url": "https://careers.dlapiper.com/early-careers/?utm_source=Trackr&utm_medium=tracker&utm_campaign=uk_law_2027",
-      "trackr_url": "https://app.the-trackr.com/uk-law/first-year-schemes",
-      "opening_date": "2026-12-01T00:00:00.000Z",
-      "closing_date": "2027-02-01T00:00:00.000Z",
-      "opened_at": "2026-12-01T00:01:01.533Z"
     }
   ]
 }
