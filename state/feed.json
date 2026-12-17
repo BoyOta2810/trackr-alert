@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-16T22:55:59.401Z",
+  "updated_at": "2026-12-17T09:20:45.373Z",
   "items": [
+    {
+      "id": "dqzmovsst1",
+      "company": "Canaccord Genuity",
+      "name": "IB Advisory Off-Cycle Internship Programme 2027 - Healthcare",
+      "tracker": "uk-finance",
+      "type": "off-cycle-internships",
+      "season": "2027",
+      "url": "https://canaccordgenuityltd.peoplehr.net/Pages/JobBoard/Opening.aspx?v=c5eba88a-a561-432e-9a1e-d67c8a50739d&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027",
+      "trackr_url": "https://app.the-trackr.com/uk-finance/off-cycle-internships",
+      "opening_date": "2026-12-17T00:00:00.000Z",
+      "closing_date": "2027-01-31T00:00:00.000Z",
+      "opened_at": "2026-12-17T09:20:45.373Z"
+    },
     {
       "id": "11mcrnhwnm",
       "company": "QinetiQ",
@@ -3886,19 +3899,6 @@
       "trackr_url": "https://app.the-trackr.com/uk-tech/pre-university",
       "opening_date": "2026-11-30T00:00:00.000Z",
       "closing_date": "2027-02-14T00:00:00.000Z",
-      "opened_at": "2026-11-30T16:40:58.561Z"
-    },
-    {
-      "id": "29w3vzeyip",
-      "company": "IBM",
-      "name": "Software Developer Intern 2027 (12 month Placement)",
-      "tracker": "uk-tech",
-      "type": "industrial-placements",
-      "season": "2027",
-      "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=147282&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
-      "trackr_url": "https://app.the-trackr.com/uk-tech/industrial-placements",
-      "opening_date": "2026-11-30T00:00:00.000Z",
-      "closing_date": null,
       "opened_at": "2026-11-30T16:40:58.561Z"
     }
   ]
