@@ -1,6 +1,32 @@
 {
-  "updated_at": "2026-12-17T16:50:47.412Z",
+  "updated_at": "2026-12-17T17:25:45.631Z",
   "items": [
+    {
+      "id": "ffnuc2ppup",
+      "company": "William Blair",
+      "name": "Investment Banking Summer Analyst, Fund Placement",
+      "tracker": "uk-finance",
+      "type": "summer-internships",
+      "season": "2027",
+      "url": "https://www.williamblair.com/careers/job-description?gh_jid=5329362007&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027&gh_src=Trackr",
+      "trackr_url": "https://app.the-trackr.com/uk-finance/summer-internships",
+      "opening_date": "2026-12-17T00:00:00.000Z",
+      "closing_date": "2027-01-15T00:00:00.000Z",
+      "opened_at": "2026-12-17T17:25:45.631Z"
+    },
+    {
+      "id": "0u604uq5gw",
+      "company": "William Blair",
+      "name": "Investment Banking Summer Analyst, Secondary Advisory",
+      "tracker": "uk-finance",
+      "type": "summer-internships",
+      "season": "2027",
+      "url": "https://www.williamblair.com/careers/job-description?gh_jid=5326167007&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027&gh_src=Trackr",
+      "trackr_url": "https://app.the-trackr.com/uk-finance/summer-internships",
+      "opening_date": "2026-12-17T00:00:00.000Z",
+      "closing_date": "2027-01-15T00:00:00.000Z",
+      "opened_at": "2026-12-17T17:25:45.631Z"
+    },
     {
       "id": "vqwvfsl4qu",
       "company": "Bending Spoons",
@@ -3874,32 +3900,6 @@
       "opening_date": "2026-12-01T00:00:00.000Z",
       "closing_date": "2026-12-16T00:00:00.000Z",
       "opened_at": "2026-12-01T09:10:47.641Z"
-    },
-    {
-      "id": "iggwfdfyfi",
-      "company": "Harris Williams",
-      "name": "2028 Capital Solutions Summer Analyst",
-      "tracker": "us-finance",
-      "type": "summer-internships",
-      "season": "2028",
-      "url": "https://pnc.wd5.myworkdayjobs.com/en-US/HarrisWilliams/job/XMLNAME-2028-Capital-Solutions-Summer-Analyst---New-York_R243263?utm_source=Trackr&utm_medium=tracker&utm_campaign=US_Finance_2028&source=Trackr",
-      "trackr_url": "https://app.the-trackr.com/us-finance-2028/summer-internships",
-      "opening_date": "2026-12-01T00:00:00.000Z",
-      "closing_date": "2027-01-01T00:00:00.000Z",
-      "opened_at": "2026-12-01T09:10:47.641Z"
-    },
-    {
-      "id": "nbbvhq6wzn",
-      "company": "Wells Fargo",
-      "name": "2028 Investment Banking Summer Internship",
-      "tracker": "us-finance",
-      "type": "summer-internships",
-      "season": "2028",
-      "url": "https://wd1.myworkdaysite.com/en-US/recruiting/wf/WellsFargoJobs?q=2028&workerSubType=2d264dd4beb00100f05a7d60652a0000&utm_source=Trackr&utm_medium=tracker&utm_campaign=US_Finance_2028",
-      "trackr_url": "https://app.the-trackr.com/us-finance-2028/summer-internships",
-      "opening_date": "2026-12-01T00:00:00.000Z",
-      "closing_date": "2026-12-14T00:00:00.000Z",
-      "opened_at": "2026-12-01T09:06:05.304Z"
     }
   ]
 }
