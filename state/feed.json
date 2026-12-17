@@ -1,6 +1,58 @@
 {
-  "updated_at": "2026-12-17T17:25:45.631Z",
+  "updated_at": "2026-12-17T18:40:49.851Z",
   "items": [
+    {
+      "id": "zuphg4gj09",
+      "company": "Arbuthnot Latham",
+      "name": "Media Banking Apprenticeship 2027",
+      "tracker": "uk-finance",
+      "type": "pre-university",
+      "season": "2027",
+      "url": "https://careers.arbuthnotlatham.co.uk/vacancies/2909/media-banking-apprenticeship-2027.html?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027",
+      "trackr_url": "https://app.the-trackr.com/uk-finance/pre-university",
+      "opening_date": "2026-12-17T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-17T18:40:49.851Z"
+    },
+    {
+      "id": "qs47dqqpby",
+      "company": "Arbuthnot Latham",
+      "name": "Wealth Management - Business Support Executive Apprenticeship 2027",
+      "tracker": "uk-finance",
+      "type": "pre-university",
+      "season": "2027",
+      "url": "https://careers.arbuthnotlatham.co.uk/vacancies/2906/wealth-management--business-support-executive-apprenticeship-2027.html?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027",
+      "trackr_url": "https://app.the-trackr.com/uk-finance/pre-university",
+      "opening_date": "2026-12-17T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-17T18:40:49.851Z"
+    },
+    {
+      "id": "97mjxx7sah",
+      "company": "Arbuthnot Latham",
+      "name": "ACABL - Asset Based Lending Apprenticeship 2027",
+      "tracker": "uk-finance",
+      "type": "pre-university",
+      "season": "2027",
+      "url": "https://careers.arbuthnotlatham.co.uk/vacancies/2907/acabl--asset-based-lending-apprenticeship-2027.html?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027",
+      "trackr_url": "https://app.the-trackr.com/uk-finance/pre-university",
+      "opening_date": "2026-12-17T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-17T18:40:49.851Z"
+    },
+    {
+      "id": "f2glk3nl6u",
+      "company": "Man Group",
+      "name": "2027 Systematic Quant Researcher Internship (6-Month Off-Cycle)",
+      "tracker": "uk-finance",
+      "type": "off-cycle-internships",
+      "season": "2027",
+      "url": "https://job-boards.eu.greenhouse.io/mangroup/jobs/5082551101?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027&gh_src=Trackr",
+      "trackr_url": "https://app.the-trackr.com/uk-finance/off-cycle-internships",
+      "opening_date": "2026-12-17T00:00:00.000Z",
+      "closing_date": "2026-12-31T00:00:00.000Z",
+      "opened_at": "2026-12-17T18:40:49.851Z"
+    },
     {
       "id": "ffnuc2ppup",
       "company": "William Blair",
@@ -3848,58 +3900,6 @@
       "opening_date": "2026-12-01T00:00:00.000Z",
       "closing_date": null,
       "opened_at": "2026-12-01T11:25:45.330Z"
-    },
-    {
-      "id": "ygpuv4i79g",
-      "company": "Santander",
-      "name": "2028 Markets (Sales & Trading) Summer Analyst Program",
-      "tracker": "us-finance",
-      "type": "summer-internships",
-      "season": "2028",
-      "url": "https://santander.wd3.myworkdayjobs.com/en-US/SantanderCareers/details/XMLNAME-2028-Markets--Sales---Trading--Summer-Analyst-Program_Req1638400?q=%222028+Markets+%28Sales+&+Trading%29+Summer+Analyst+Program%22=&Source=Source_LinkedIn&workerSubType=c26ab0efcb8401233f6601097836b01a&utm_source=Trackr&utm_medium=tracker&utm_campaign=US_Finance_2028&source=Trackr",
-      "trackr_url": "https://app.the-trackr.com/us-finance-2028/summer-internships",
-      "opening_date": "2026-12-01T00:00:00.000Z",
-      "closing_date": "2026-12-31T00:00:00.000Z",
-      "opened_at": "2026-12-01T10:55:45.375Z"
-    },
-    {
-      "id": "scfkom9yec",
-      "company": "Norwest",
-      "name": "2028 Growth Equity Summer Internship",
-      "tracker": "us-finance",
-      "type": "summer-internships",
-      "season": "2028",
-      "url": "https://job-boards.greenhouse.io/norwestinternships/jobs/4512063009?utm_source=Trackr&utm_medium=tracker&utm_campaign=US_Finance_2028&gh_src=Trackr",
-      "trackr_url": "https://app.the-trackr.com/us-finance-2028/summer-internships",
-      "opening_date": "2026-12-01T00:00:00.000Z",
-      "closing_date": null,
-      "opened_at": "2026-12-01T10:55:45.375Z"
-    },
-    {
-      "id": "yq4zfvcaa7",
-      "company": "Harris Williams",
-      "name": "2028 M&A Summer Analyst",
-      "tracker": "us-finance",
-      "type": "summer-internships",
-      "season": "2028",
-      "url": "https://pnc.wd5.myworkdayjobs.com/en-US/HarrisWilliams/job/XMLNAME-2028-M-A-Summer-Analyst---San-Francisco_R243265?utm_source=Trackr&utm_medium=tracker&utm_campaign=US_Finance_2028&source=Trackr",
-      "trackr_url": "https://app.the-trackr.com/us-finance-2028/summer-internships",
-      "opening_date": "2026-12-01T00:00:00.000Z",
-      "closing_date": "2027-01-01T00:00:00.000Z",
-      "opened_at": "2026-12-01T09:10:47.641Z"
-    },
-    {
-      "id": "uxpl8zfvy5",
-      "company": "Ares Management",
-      "name": "2028 Summer Intern",
-      "tracker": "us-finance",
-      "type": "summer-internships",
-      "season": "2028",
-      "url": "https://aresmgmt.wd1.myworkdayjobs.com/External/job/New-York-NY/XMLNAME-2028-Summer-Intern_R8842?utm_source=Trackr&utm_medium=tracker&utm_campaign=US_Finance_2028&source=Trackr",
-      "trackr_url": "https://app.the-trackr.com/us-finance-2028/summer-internships",
-      "opening_date": "2026-12-01T00:00:00.000Z",
-      "closing_date": "2026-12-16T00:00:00.000Z",
-      "opened_at": "2026-12-01T09:10:47.641Z"
     }
   ]
 }
