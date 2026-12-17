@@ -1,6 +1,45 @@
 {
-  "updated_at": "2026-12-17T14:50:47.751Z",
+  "updated_at": "2026-12-17T16:01:00.308Z",
   "items": [
+    {
+      "id": "vvef605lwf",
+      "company": "Bending Spoons",
+      "name": "IT support specialist",
+      "tracker": "uk-tech",
+      "type": "graduate-programmes",
+      "season": "2027",
+      "url": "https://jobs.bendingspoons.com/positions/6b198a1b0639774cf762a83f?utm_source=Trackr&utm_medium=tracker&utm_campaign=careers",
+      "trackr_url": "https://app.the-trackr.com/uk-tech/graduate-programmes",
+      "opening_date": "2026-12-17T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-17T16:01:00.308Z"
+    },
+    {
+      "id": "i4lc4yyma6",
+      "company": "Bending Spoons",
+      "name": "Registration of interest - Software engineer",
+      "tracker": "uk-tech",
+      "type": "graduate-programmes",
+      "season": "2027",
+      "url": "https://jobs.bendingspoons.com/positions/6b1d7ac3f9fa2ea8a94be7de?utm_source=Trackr&utm_medium=tracker&utm_campaign=careers",
+      "trackr_url": "https://app.the-trackr.com/uk-tech/graduate-programmes",
+      "opening_date": "2026-12-17T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-17T16:01:00.308Z"
+    },
+    {
+      "id": "hdfa3z68yw",
+      "company": "Bending Spoons",
+      "name": "IT team assistant",
+      "tracker": "uk-tech",
+      "type": "graduate-programmes",
+      "season": "2027",
+      "url": "https://jobs.bendingspoons.com/positions/6b1a5148d761ee0f437411f8",
+      "trackr_url": "https://app.the-trackr.com/uk-tech/graduate-programmes",
+      "opening_date": "2026-12-17T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-17T16:01:00.308Z"
+    },
     {
       "id": "ifa4g777x0",
       "company": "Burford Capital",
@@ -3860,45 +3899,6 @@
       "trackr_url": "https://app.the-trackr.com/uk-law/vacation-schemes",
       "opening_date": "2026-12-01T00:00:00.000Z",
       "closing_date": "2027-01-31T00:00:00.000Z",
-      "opened_at": "2026-12-01T00:01:01.533Z"
-    },
-    {
-      "id": "wgnpbrfmk1",
-      "company": "Wiggin",
-      "name": "Training Contract",
-      "tracker": "uk-law",
-      "type": "training-contracts",
-      "season": "2027",
-      "url": "https://www.wiggin.co.uk/careers/training-contract-applications/?utm_source=Trackr&utm_medium=tracker&utm_campaign=uk_law_2027",
-      "trackr_url": "https://app.the-trackr.com/uk-law/training-contracts",
-      "opening_date": "2026-12-01T00:00:00.000Z",
-      "closing_date": "2027-03-31T00:00:00.000Z",
-      "opened_at": "2026-12-01T00:01:01.533Z"
-    },
-    {
-      "id": "k9kyjsytnp",
-      "company": "Winckworth Sherwood",
-      "name": "Training Contract",
-      "tracker": "uk-law",
-      "type": "training-contracts",
-      "season": "2027",
-      "url": "https://wslaw.co.uk/join-us/trainee-hub/the-application-process/?utm_source=Trackr&utm_medium=tracker&utm_campaign=uk_law_2027",
-      "trackr_url": "https://app.the-trackr.com/uk-law/training-contracts",
-      "opening_date": "2026-12-01T00:00:00.000Z",
-      "closing_date": "2027-02-28T00:00:00.000Z",
-      "opened_at": "2026-12-01T00:01:01.533Z"
-    },
-    {
-      "id": "h5fykr4rlf",
-      "company": "Bates Wells",
-      "name": "Training Contract",
-      "tracker": "uk-law",
-      "type": "training-contracts",
-      "season": "2027",
-      "url": "https://bateswells.grad.allhires.com/app/?utm_source=Trackr&utm_medium=tracker&utm_campaign=uk_law_2027",
-      "trackr_url": "https://app.the-trackr.com/uk-law/training-contracts",
-      "opening_date": "2026-12-01T00:00:00.000Z",
-      "closing_date": "2027-04-02T00:00:00.000Z",
       "opened_at": "2026-12-01T00:01:01.533Z"
     }
   ]
