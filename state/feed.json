@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-18T09:55:47.580Z",
+  "updated_at": "2026-12-18T13:00:49.339Z",
   "items": [
+    {
+      "id": "qnbzagc7vs",
+      "company": "Redevco",
+      "name": "Graduate Traineeship 2027 - Real Estate Investment Management",
+      "tracker": "uk-finance",
+      "type": "graduate-programmes",
+      "season": "2027",
+      "url": "https://apptrkr.io/redevco-real-estate-investment-management-2027?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027",
+      "trackr_url": "https://app.the-trackr.com/uk-finance/graduate-programmes",
+      "opening_date": "2026-12-18T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-18T13:00:49.339Z"
+    },
     {
       "id": "0qiroz69rp",
       "company": "Invesco",
@@ -3887,19 +3900,6 @@
       "opening_date": "2026-12-01T00:00:00.000Z",
       "closing_date": null,
       "opened_at": "2026-12-01T15:05:56.640Z"
-    },
-    {
-      "id": "s8x5h5iape",
-      "company": "SMBC",
-      "name": "2028 Summer Intern Program – Coverage Banking",
-      "tracker": "us-finance",
-      "type": "summer-internships",
-      "season": "2028",
-      "url": "https://smbc.recsolu.com/jobs/FWDD8heolSKwlq61ecBxNw?job_board_id=eaXXV_6DqjCnE-NZ7B8R6A&utm_source=Trackr&utm_medium=tracker&utm_campaign=US_Finance_2028",
-      "trackr_url": "https://app.the-trackr.com/us-finance-2028/summer-internships",
-      "opening_date": "2026-12-01T00:00:00.000Z",
-      "closing_date": "2026-12-23T00:00:00.000Z",
-      "opened_at": "2026-12-01T14:55:56.837Z"
     }
   ]
 }
