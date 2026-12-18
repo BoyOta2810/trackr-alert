@@ -1,6 +1,32 @@
 {
-  "updated_at": "2026-12-18T16:50:53.439Z",
+  "updated_at": "2026-12-18T17:16:00.659Z",
   "items": [
+    {
+      "id": "tnplmzxa5i",
+      "company": "Flok Health",
+      "name": "Software Engineering Summer Internship",
+      "tracker": "uk-tech",
+      "type": "summer-internships",
+      "season": "2027",
+      "url": "https://people-jobs.com/flok-health/position/software-engineering-summer-internship-15f103be-7eaf-43d3-a919-a49d1742eaca?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
+      "trackr_url": "https://app.the-trackr.com/uk-tech/summer-internships",
+      "opening_date": "2026-12-18T00:00:00.000Z",
+      "closing_date": "2027-01-29T00:00:00.000Z",
+      "opened_at": "2026-12-18T17:16:00.659Z"
+    },
+    {
+      "id": "csra00nfya",
+      "company": "Eurazeo",
+      "name": "Internship - Eurazeo Planetary Boundaries Fund - Private Equity",
+      "tracker": "uk-finance",
+      "type": "off-cycle-internships",
+      "season": "2027",
+      "url": "https://eurazeo.csod.com/ux/ats/careersite/1/home/requisition/236?c=eurazeo&source=Trackr&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027",
+      "trackr_url": "https://app.the-trackr.com/uk-finance/off-cycle-internships",
+      "opening_date": "2026-12-18T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-18T17:16:00.659Z"
+    },
     {
       "id": "so07mqe3xb",
       "company": "Rothschild & Co.",
@@ -3873,32 +3899,6 @@
       "trackr_url": "https://app.the-trackr.com/uk-finance/summer-internships",
       "opening_date": "2026-12-01T00:00:00.000Z",
       "closing_date": "2026-12-15T00:00:00.000Z",
-      "opened_at": "2026-12-01T15:15:56.477Z"
-    },
-    {
-      "id": "fts0nn1xtu",
-      "company": "JLL",
-      "name": "Quantity Surveying Intern (July 2027 Start)",
-      "tracker": "uk-finance",
-      "type": "summer-internships",
-      "season": "2027",
-      "url": "https://jll.wd1.myworkdayjobs.com/en-US/jllcareers/details/Quantity-Surveying-Intern---Manchester--July-2027-Start-_REQ535031?q=Quantity+Surveying+Intern&jobFamilyGroup=45ddfa36f2261001377c164c6f390000&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027&source=Trackr",
-      "trackr_url": "https://app.the-trackr.com/uk-finance/summer-internships",
-      "opening_date": "2026-12-01T00:00:00.000Z",
-      "closing_date": "2026-12-24T00:00:00.000Z",
-      "opened_at": "2026-12-01T15:15:56.477Z"
-    },
-    {
-      "id": "br88k83y8c",
-      "company": "JLL",
-      "name": "Residential Surveying Intern (July 2027 Start)",
-      "tracker": "uk-finance",
-      "type": "summer-internships",
-      "season": "2027",
-      "url": "https://jll.wd1.myworkdayjobs.com/en-US/jllcareers/job/Residential-Surveying-Intern---London--July-2027-Start-_REQ535012?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027&source=Trackr",
-      "trackr_url": "https://app.the-trackr.com/uk-finance/summer-internships",
-      "opening_date": "2026-12-01T00:00:00.000Z",
-      "closing_date": "2026-12-24T00:00:00.000Z",
       "opened_at": "2026-12-01T15:15:56.477Z"
     }
   ]
