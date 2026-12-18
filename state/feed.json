@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-18T14:00:48.803Z",
+  "updated_at": "2026-12-18T14:10:44.011Z",
   "items": [
+    {
+      "id": "7vutd6ng5l",
+      "company": "Marsh McLennan",
+      "name": "Investment Sales Intern (6-Month)",
+      "tracker": "hong-kong-finance",
+      "type": "off-cycle-internships",
+      "season": "2027",
+      "url": "https://careers.marsh.com/global/en/job/R_376583/Investment-Sales-Intern-6-Month-Full-Time-Internship?utm_source=Trackr&utm_medium=tracker&utm_campaign=Hong_Kong_Finance_2027",
+      "trackr_url": "https://app.the-trackr.com/hong-kong-finance/off-cycle-internships",
+      "opening_date": "2026-12-18T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-18T14:10:44.011Z"
+    },
     {
       "id": "e7r2ropk6o",
       "company": "PJT Partners",
@@ -3886,19 +3899,6 @@
       "trackr_url": "https://app.the-trackr.com/uk-finance/summer-internships",
       "opening_date": "2026-12-01T00:00:00.000Z",
       "closing_date": "2026-12-18T00:00:00.000Z",
-      "opened_at": "2026-12-01T15:15:56.477Z"
-    },
-    {
-      "id": "3r9lyyu4n7",
-      "company": "JLL",
-      "name": "Building Surveying Intern (July 2027 Start)",
-      "tracker": "uk-finance",
-      "type": "summer-internships",
-      "season": "2027",
-      "url": "https://jll.wd1.myworkdayjobs.com/en-US/jllcareers/details/Building-Surveying-Intern---Leeds--July-2027-Start-_REQ535033?q=Building+Surveying+Intern&jobFamilyGroup=45ddfa36f2261001377c164c6f390000&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027&source=Trackr",
-      "trackr_url": "https://app.the-trackr.com/uk-finance/summer-internships",
-      "opening_date": "2026-12-01T00:00:00.000Z",
-      "closing_date": "2026-12-24T00:00:00.000Z",
       "opened_at": "2026-12-01T15:15:56.477Z"
     }
   ]
