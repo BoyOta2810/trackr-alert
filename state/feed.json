@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-18T14:10:44.011Z",
+  "updated_at": "2026-12-18T16:50:53.439Z",
   "items": [
+    {
+      "id": "so07mqe3xb",
+      "company": "Rothschild & Co.",
+      "name": "2027 UK Global Advisory Off-Cycle Internship",
+      "tracker": "uk-finance",
+      "type": "off-cycle-internships",
+      "season": "2027",
+      "url": "https://rothschildandco.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/2/opp/1063-2027-UK-Global-Advisory-Off-Cycle-Internship/en-GB?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027",
+      "trackr_url": "https://app.the-trackr.com/uk-finance/off-cycle-internships",
+      "opening_date": "2026-12-18T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-18T16:50:53.439Z"
+    },
     {
       "id": "7vutd6ng5l",
       "company": "Marsh McLennan",
@@ -3886,19 +3899,6 @@
       "trackr_url": "https://app.the-trackr.com/uk-finance/summer-internships",
       "opening_date": "2026-12-01T00:00:00.000Z",
       "closing_date": "2026-12-24T00:00:00.000Z",
-      "opened_at": "2026-12-01T15:15:56.477Z"
-    },
-    {
-      "id": "b155i8we5e",
-      "company": "JLL",
-      "name": "Commercial Surveying Intern (July 2027 Start)",
-      "tracker": "uk-finance",
-      "type": "summer-internships",
-      "season": "2027",
-      "url": "https://jll.wd1.myworkdayjobs.com/en-US/jllcareers/job/Commercial-Surveying-Intern---London--July-2027-Start-_REQ535020?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027&source=Trackr",
-      "trackr_url": "https://app.the-trackr.com/uk-finance/summer-internships",
-      "opening_date": "2026-12-01T00:00:00.000Z",
-      "closing_date": "2026-12-18T00:00:00.000Z",
       "opened_at": "2026-12-01T15:15:56.477Z"
     }
   ]
