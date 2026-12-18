@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-18T13:20:52.699Z",
+  "updated_at": "2026-12-18T14:00:48.803Z",
   "items": [
+    {
+      "id": "e7r2ropk6o",
+      "company": "PJT Partners",
+      "name": "2028 Summer Analyst",
+      "tracker": "us-finance",
+      "type": "summer-internships",
+      "season": "2028",
+      "url": "https://pjtpartners.wd1.myworkdayjobs.com/Students?q=%222028+summer+analyst%22&utm_source=Trackr&utm_medium=tracker&utm_campaign=US_Finance_2028&source=Trackr",
+      "trackr_url": "https://app.the-trackr.com/us-finance-2028/summer-internships",
+      "opening_date": "2026-12-18T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-18T14:00:48.803Z"
+    },
     {
       "id": "seznp26awp",
       "company": "CITIC CLSA",
@@ -3886,19 +3899,6 @@
       "trackr_url": "https://app.the-trackr.com/uk-finance/summer-internships",
       "opening_date": "2026-12-01T00:00:00.000Z",
       "closing_date": "2026-12-24T00:00:00.000Z",
-      "opened_at": "2026-12-01T15:15:56.477Z"
-    },
-    {
-      "id": "08bgg66ol7",
-      "company": "JLL",
-      "name": "Asset Management Intern (July 2027 Start)",
-      "tracker": "uk-finance",
-      "type": "summer-internships",
-      "season": "2027",
-      "url": "https://jll.wd1.myworkdayjobs.com/en-US/jllcareers/job/Asset-Management-Intern---London--July-2027-Start-_REQ535038?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027&source=Trackr",
-      "trackr_url": "https://app.the-trackr.com/uk-finance/summer-internships",
-      "opening_date": "2026-12-01T00:00:00.000Z",
-      "closing_date": "2026-12-15T00:00:00.000Z",
       "opened_at": "2026-12-01T15:15:56.477Z"
     }
   ]
