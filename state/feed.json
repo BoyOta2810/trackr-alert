@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-18T13:05:48.288Z",
+  "updated_at": "2026-12-18T13:20:52.699Z",
   "items": [
+    {
+      "id": "seznp26awp",
+      "company": "CITIC CLSA",
+      "name": "International Internship Programme 2027",
+      "tracker": "uk-finance",
+      "type": "summer-internships",
+      "season": "2027",
+      "url": "https://citicclsa.wd3.myworkdayjobs.com/en-US/External/job/London/CITIC-Securities-International-Internship-Programme-2027_JR003595-1?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027&source=Trackr",
+      "trackr_url": "https://app.the-trackr.com/uk-finance/summer-internships",
+      "opening_date": "2026-12-18T00:00:00.000Z",
+      "closing_date": "2027-01-31T00:00:00.000Z",
+      "opened_at": "2026-12-18T13:20:52.699Z"
+    },
     {
       "id": "hn61tygrxy",
       "company": "CIBC",
@@ -3887,19 +3900,6 @@
       "opening_date": "2026-12-01T00:00:00.000Z",
       "closing_date": "2026-12-15T00:00:00.000Z",
       "opened_at": "2026-12-01T15:15:56.477Z"
-    },
-    {
-      "id": "ilux89l2ho",
-      "company": "J.P. Morgan",
-      "name": "2028 Investment Banking Summer Analyst",
-      "tracker": "us-finance",
-      "type": "summer-internships",
-      "season": "2028",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs?keyword=%222028+global+investment+banking+summer+analyst+program%22&mode=location&utm_source=Trackr&utm_medium=tracker&utm_campaign=US_Finance_2028&iis=Trackr&sType=Trackr",
-      "trackr_url": "https://app.the-trackr.com/us-finance-2028/summer-internships",
-      "opening_date": "2026-12-01T00:00:00.000Z",
-      "closing_date": null,
-      "opened_at": "2026-12-01T15:05:56.640Z"
     }
   ]
 }
