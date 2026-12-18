@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-18T17:16:00.659Z",
+  "updated_at": "2026-12-18T23:20:51.406Z",
   "items": [
+    {
+      "id": "96lnn3pt8y",
+      "company": "Weiss Asset Management",
+      "name": "Summer 2028 Internship - Fundamental",
+      "tracker": "us-finance",
+      "type": "summer-internships",
+      "season": "2028",
+      "url": "https://job-boards.greenhouse.io/weissassetmanagement/jobs/8894681002?utm_medium=tracker&utm_source=Trackr&utm_campaign=US_Finance_2028&gh_src=Trackr",
+      "trackr_url": "https://app.the-trackr.com/us-finance-2028/summer-internships",
+      "opening_date": "2026-12-18T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-18T23:20:51.406Z"
+    },
     {
       "id": "tnplmzxa5i",
       "company": "Flok Health",
@@ -3887,19 +3900,6 @@
       "opening_date": "2026-12-01T00:00:00.000Z",
       "closing_date": "2026-12-24T00:00:00.000Z",
       "opened_at": "2026-12-01T15:20:55.110Z"
-    },
-    {
-      "id": "njh66pwkvk",
-      "company": "JLL",
-      "name": "Capital Markets Intern (July 2027 Start)",
-      "tracker": "uk-finance",
-      "type": "summer-internships",
-      "season": "2027",
-      "url": "https://jll.wd1.myworkdayjobs.com/en-US/jllcareers/job/Capital-Markets-Intern---London--July-2027-Start-_REQ535018?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027&source=Trackr",
-      "trackr_url": "https://app.the-trackr.com/uk-finance/summer-internships",
-      "opening_date": "2026-12-01T00:00:00.000Z",
-      "closing_date": "2026-12-15T00:00:00.000Z",
-      "opened_at": "2026-12-01T15:15:56.477Z"
     }
   ]
 }
