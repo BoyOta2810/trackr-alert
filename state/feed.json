@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-18T23:20:51.406Z",
+  "updated_at": "2026-12-19T13:35:47.194Z",
   "items": [
+    {
+      "id": "quig4d87tl",
+      "company": "Teneo",
+      "name": "Financial Advisory Internship 2027",
+      "tracker": "uk-finance",
+      "type": "summer-internships",
+      "season": "2027",
+      "url": "https://brightnetwork.ambertrack.co.uk/teneo2027/createaccount.aspx?cookieCheck=true&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027",
+      "trackr_url": "https://app.the-trackr.com/uk-finance/summer-internships",
+      "opening_date": "2026-12-19T00:00:00.000Z",
+      "closing_date": "2027-01-04T00:00:00.000Z",
+      "opened_at": "2026-12-19T13:35:47.194Z"
+    },
     {
       "id": "96lnn3pt8y",
       "company": "Weiss Asset Management",
@@ -3883,19 +3896,6 @@
       "type": "industrial-placements",
       "season": "2027",
       "url": "https://jll.wd1.myworkdayjobs.com/en-US/jllcareers/job/Quantity-Surveying-Placement---London--July-2027-Start-_REQ535055?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027&source=Trackr",
-      "trackr_url": "https://app.the-trackr.com/uk-finance/industrial-placements",
-      "opening_date": "2026-12-01T00:00:00.000Z",
-      "closing_date": "2026-12-24T00:00:00.000Z",
-      "opened_at": "2026-12-01T15:20:55.110Z"
-    },
-    {
-      "id": "1auunz07cf",
-      "company": "JLL",
-      "name": "Building Surveying Placement (July 2027 Start)",
-      "tracker": "uk-finance",
-      "type": "industrial-placements",
-      "season": "2027",
-      "url": "https://jll.wd1.myworkdayjobs.com/en-US/jllcareers/details/Building-Surveying-Intern---Leeds--July-2027-Start-_REQ535033?q=Building+Surveying+Placement&jobFamilyGroup=45ddfa36f2261001377c164c6f390000&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027&source=Trackr",
       "trackr_url": "https://app.the-trackr.com/uk-finance/industrial-placements",
       "opening_date": "2026-12-01T00:00:00.000Z",
       "closing_date": "2026-12-24T00:00:00.000Z",
