@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-19T13:35:47.194Z",
+  "updated_at": "2026-12-20T17:20:51.162Z",
   "items": [
+    {
+      "id": "a7twu27zef",
+      "company": "Markel",
+      "name": "Apprenticeship Programme",
+      "tracker": "uk-finance",
+      "type": "pre-university",
+      "season": "2027",
+      "url": "https://clientsites.sanctuarygraduates.co.uk/markel2027/operations-excellence-apprenticeship?ref=TRACKR&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027",
+      "trackr_url": "https://app.the-trackr.com/uk-finance/pre-university",
+      "opening_date": "2026-12-20T00:00:00.000Z",
+      "closing_date": "2027-02-15T00:00:00.000Z",
+      "opened_at": "2026-12-20T17:20:51.162Z"
+    },
     {
       "id": "quig4d87tl",
       "company": "Teneo",
@@ -3883,19 +3896,6 @@
       "type": "industrial-placements",
       "season": "2027",
       "url": "https://jll.wd1.myworkdayjobs.com/en-US/jllcareers/job/Residential-Surveying-Placement---London--July-2027-Start-_REQ535050?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027&source=Trackr",
-      "trackr_url": "https://app.the-trackr.com/uk-finance/industrial-placements",
-      "opening_date": "2026-12-01T00:00:00.000Z",
-      "closing_date": "2026-12-24T00:00:00.000Z",
-      "opened_at": "2026-12-01T15:20:55.110Z"
-    },
-    {
-      "id": "cp2a4on6ms",
-      "company": "JLL",
-      "name": "Quantity Surveying Placement (July 2027 Start)",
-      "tracker": "uk-finance",
-      "type": "industrial-placements",
-      "season": "2027",
-      "url": "https://jll.wd1.myworkdayjobs.com/en-US/jllcareers/job/Quantity-Surveying-Placement---London--July-2027-Start-_REQ535055?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027&source=Trackr",
       "trackr_url": "https://app.the-trackr.com/uk-finance/industrial-placements",
       "opening_date": "2026-12-01T00:00:00.000Z",
       "closing_date": "2026-12-24T00:00:00.000Z",
