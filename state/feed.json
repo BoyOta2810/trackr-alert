@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-20T17:20:51.162Z",
+  "updated_at": "2026-12-20T23:25:55.065Z",
   "items": [
+    {
+      "id": "gnhc3vgxkh",
+      "company": "Royal London",
+      "name": "Graduate - Technology & AI",
+      "tracker": "uk-tech",
+      "type": "graduate-programmes",
+      "season": "2027",
+      "url": "https://jobs.royallondon.com/search/?q=graduate&locationsearch=&searchResultView=LIST&pageNumber=0&facetFilters=%7B%7D&sortBy=&markerViewed=&carouselIndex=&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
+      "trackr_url": "https://app.the-trackr.com/uk-tech/graduate-programmes",
+      "opening_date": "2026-12-20T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-20T23:25:55.065Z"
+    },
     {
       "id": "a7twu27zef",
       "company": "Markel",
@@ -3887,19 +3900,6 @@
       "opening_date": "2026-12-01T00:00:00.000Z",
       "closing_date": null,
       "opened_at": "2026-12-01T15:35:49.743Z"
-    },
-    {
-      "id": "vbjr12de08",
-      "company": "JLL",
-      "name": "Residential Surveying Placement (July 2027 Start)",
-      "tracker": "uk-finance",
-      "type": "industrial-placements",
-      "season": "2027",
-      "url": "https://jll.wd1.myworkdayjobs.com/en-US/jllcareers/job/Residential-Surveying-Placement---London--July-2027-Start-_REQ535050?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027&source=Trackr",
-      "trackr_url": "https://app.the-trackr.com/uk-finance/industrial-placements",
-      "opening_date": "2026-12-01T00:00:00.000Z",
-      "closing_date": "2026-12-24T00:00:00.000Z",
-      "opened_at": "2026-12-01T15:20:55.110Z"
     }
   ]
 }
