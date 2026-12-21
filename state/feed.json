@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-21T17:50:47.927Z",
+  "updated_at": "2026-12-21T21:50:43.754Z",
   "items": [
+    {
+      "id": "rh0p6c84y7",
+      "company": "Travelport",
+      "name": "Cloud Platform Intern",
+      "tracker": "uk-tech",
+      "type": "industrial-placements",
+      "season": "2027",
+      "url": "https://ejzg.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2807?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027&iis=Trackr&sType=Trackr",
+      "trackr_url": "https://app.the-trackr.com/uk-tech/industrial-placements",
+      "opening_date": "2026-12-21T00:00:00.000Z",
+      "closing_date": "2027-01-25T00:00:00.000Z",
+      "opened_at": "2026-12-21T21:50:43.754Z"
+    },
     {
       "id": "083s54pccy",
       "company": "Oracle",
@@ -3883,19 +3896,6 @@
       "type": "industrial-placements",
       "season": "2027",
       "url": "https://job-boards.greenhouse.io/engelhart/jobs/8429192?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027&gh_src=Trackr",
-      "trackr_url": "https://app.the-trackr.com/uk-tech/industrial-placements",
-      "opening_date": "2026-12-01T00:00:00.000Z",
-      "closing_date": null,
-      "opened_at": "2026-12-01T18:20:48.827Z"
-    },
-    {
-      "id": "gc6mvcur41",
-      "company": "Engelhart",
-      "name": "Data Engineer Intern (sandwich placement year)",
-      "tracker": "uk-tech",
-      "type": "industrial-placements",
-      "season": "2027",
-      "url": "https://job-boards.greenhouse.io/engelhart/jobs/8430171?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027&gh_src=Trackr",
       "trackr_url": "https://app.the-trackr.com/uk-tech/industrial-placements",
       "opening_date": "2026-12-01T00:00:00.000Z",
       "closing_date": null,
