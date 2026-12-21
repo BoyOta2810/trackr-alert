@@ -1,6 +1,45 @@
 {
-  "updated_at": "2026-12-21T15:10:53.846Z",
+  "updated_at": "2026-12-21T15:15:51.480Z",
   "items": [
+    {
+      "id": "loxqsugwis",
+      "company": "Raymond James",
+      "name": "2028 Investment Banking Summer Analyst",
+      "tracker": "us-finance",
+      "type": "summer-internships",
+      "season": "2028",
+      "url": "https://raymondjames.wd1.myworkdayjobs.com/en-US/RaymondJamesEarlyCareers/job/New-York-New-York---United-States/XMLNAME-2028-Investment-Banking-Summer-Analyst-Program-Multiple-Locations_R-0014150?utm_source=Trackr&utm_medium=tracker&utm_campaign=US_Finance_2028&source=Trackr",
+      "trackr_url": "https://app.the-trackr.com/us-finance-2028/summer-internships",
+      "opening_date": "2026-12-21T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-21T15:15:51.480Z"
+    },
+    {
+      "id": "8gao6btt09",
+      "company": "Financial Times",
+      "name": "FT Operations Intern (6 month, starting January 2027)",
+      "tracker": "uk-finance",
+      "type": "off-cycle-internships",
+      "season": "2027",
+      "url": "https://job-boards.eu.greenhouse.io/financialtimes33/jobs/5083242101?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027&gh_src=Trackr",
+      "trackr_url": "https://app.the-trackr.com/uk-finance/off-cycle-internships",
+      "opening_date": "2026-12-21T00:00:00.000Z",
+      "closing_date": "2027-01-08T00:00:00.000Z",
+      "opened_at": "2026-12-21T15:15:51.480Z"
+    },
+    {
+      "id": "nmqqhm25ff",
+      "company": "TD Securities",
+      "name": "2027 Summer Internship - Investment Banking (Energy, Power and Utilities)",
+      "tracker": "uk-finance",
+      "type": "summer-internships",
+      "season": "2027",
+      "url": "https://td.wd3.myworkdayjobs.com/en-US/TD_Bank_Careers/job/London-United-Kingdom/XMLNAME-2027-Summer-Internship---Investment-Banking_R_1513486-1?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027&source=Trackr",
+      "trackr_url": "https://app.the-trackr.com/uk-finance/summer-internships",
+      "opening_date": "2026-12-21T00:00:00.000Z",
+      "closing_date": "2027-01-11T00:00:00.000Z",
+      "opened_at": "2026-12-21T15:15:51.480Z"
+    },
     {
       "id": "prd4ctad6q",
       "company": "William Blair",
@@ -3861,45 +3900,6 @@
       "opening_date": "2026-12-01T00:00:00.000Z",
       "closing_date": null,
       "opened_at": "2026-12-01T18:15:50.214Z"
-    },
-    {
-      "id": "c6tpjshnqm",
-      "company": "Engelhart",
-      "name": "Compliance Analyst Intern (sandwich placement year)",
-      "tracker": "uk-finance",
-      "type": "industrial-placements",
-      "season": "2027",
-      "url": "https://job-boards.greenhouse.io/engelhart/jobs/8429175?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027&gh_src=Trackr",
-      "trackr_url": "https://app.the-trackr.com/uk-finance/industrial-placements",
-      "opening_date": "2026-12-01T00:00:00.000Z",
-      "closing_date": null,
-      "opened_at": "2026-12-01T18:15:50.214Z"
-    },
-    {
-      "id": "0vxhsjksh6",
-      "company": "Engelhart",
-      "name": "Treasury & FP&A Intern (sandwich placement year)",
-      "tracker": "uk-finance",
-      "type": "industrial-placements",
-      "season": "2027",
-      "url": "https://job-boards.greenhouse.io/engelhart/jobs/8429214?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027&gh_src=Trackr",
-      "trackr_url": "https://app.the-trackr.com/uk-finance/industrial-placements",
-      "opening_date": "2026-12-01T00:00:00.000Z",
-      "closing_date": null,
-      "opened_at": "2026-12-01T18:15:50.214Z"
-    },
-    {
-      "id": "obmmm0xgor",
-      "company": "Baird",
-      "name": "Internship - Investment Banking Analyst (Summer 2028)",
-      "tracker": "us-finance",
-      "type": "summer-internships",
-      "season": "2028",
-      "url": "https://wd1.myworkdaysite.com/en-US/recruiting/baird/Careers/jobs/details/Internship---Investment-Banking-Analyst--Charlotte--NC--Summer-2028-_R20261356?q=%22Internship+-+Investment+Banking+Analyst%22&utm_source=Trackr&utm_medium=tracker&utm_campaign=US_Finance_2028",
-      "trackr_url": "https://app.the-trackr.com/us-finance-2028/summer-internships",
-      "opening_date": "2026-12-01T00:00:00.000Z",
-      "closing_date": null,
-      "opened_at": "2026-12-01T16:55:53.330Z"
     }
   ]
 }
