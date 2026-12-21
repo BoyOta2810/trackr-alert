@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-21T10:20:48.902Z",
+  "updated_at": "2026-12-21T10:30:56.145Z",
   "items": [
+    {
+      "id": "ij8kaqwmwp",
+      "company": "CVC",
+      "name": "Off-Cycle Intern Programme 2027 - Liquid Credit",
+      "tracker": "uk-finance",
+      "type": "off-cycle-internships",
+      "season": "2027",
+      "url": "https://apptrkr.io/liquid-credit-off-cycle-internship-london-h2-2027?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027",
+      "trackr_url": "https://app.the-trackr.com/uk-finance/off-cycle-internships",
+      "opening_date": "2026-12-21T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-21T10:30:56.145Z"
+    },
     {
       "id": "h9i218fwpq",
       "company": "Oxford Instruments",
@@ -3887,19 +3900,6 @@
       "opening_date": "2026-11-30T00:00:00.000Z",
       "closing_date": null,
       "opened_at": "2026-12-01T16:20:50.648Z"
-    },
-    {
-      "id": "htr8d9x4ps",
-      "company": "National Audit Office",
-      "name": "Data Science Internship 2027",
-      "tracker": "uk-tech",
-      "type": "industrial-placements",
-      "season": "2027",
-      "url": "https://nao.my.site.com/xcdrecruit__Site_ExternalPositionDetails?id=aJmQ40000000B6jKAE&NAO=Linkedin&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
-      "trackr_url": "https://app.the-trackr.com/uk-tech/industrial-placements",
-      "opening_date": "2026-12-01T00:00:00.000Z",
-      "closing_date": "2026-12-14T00:00:00.000Z",
-      "opened_at": "2026-12-01T15:45:45.789Z"
     }
   ]
 }
