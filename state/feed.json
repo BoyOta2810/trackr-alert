@@ -1,6 +1,32 @@
 {
-  "updated_at": "2026-12-21T17:45:45.596Z",
+  "updated_at": "2026-12-21T17:50:47.927Z",
   "items": [
+    {
+      "id": "083s54pccy",
+      "company": "Oracle",
+      "name": "Intern",
+      "tracker": "uk-finance",
+      "type": "spring-weeks",
+      "season": "2027",
+      "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/jobs?keyword=%22intern%22&mode=location&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027&iis=Trackr&sType=Trackr",
+      "trackr_url": "https://app.the-trackr.com/uk-finance/spring-weeks",
+      "opening_date": "2026-12-21T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-21T17:50:47.927Z"
+    },
+    {
+      "id": "nk94lqpsx4",
+      "company": "Oracle",
+      "name": "Intern",
+      "tracker": "uk-finance",
+      "type": "summer-internships",
+      "season": "2027",
+      "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/jobs?keyword=%22intern%22&mode=location&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027&iis=Trackr&sType=Trackr",
+      "trackr_url": "https://app.the-trackr.com/uk-finance/summer-internships",
+      "opening_date": "2026-12-21T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-21T17:50:47.927Z"
+    },
     {
       "id": "y9cgdmhgee",
       "company": "Evercore",
@@ -3874,32 +3900,6 @@
       "opening_date": "2026-12-01T00:00:00.000Z",
       "closing_date": null,
       "opened_at": "2026-12-01T18:20:48.827Z"
-    },
-    {
-      "id": "96ao3zuftf",
-      "company": "Engelhart",
-      "name": "AI & Agentic Platform Intern (sandwich placement year)",
-      "tracker": "uk-tech",
-      "type": "industrial-placements",
-      "season": "2027",
-      "url": "https://job-boards.greenhouse.io/engelhart/jobs/8429849?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027&gh_src=Trackr",
-      "trackr_url": "https://app.the-trackr.com/uk-tech/industrial-placements",
-      "opening_date": "2026-12-01T00:00:00.000Z",
-      "closing_date": null,
-      "opened_at": "2026-12-01T18:20:48.827Z"
-    },
-    {
-      "id": "e2y71hf9hb",
-      "company": "Capstone Partners",
-      "name": "Summer Internship 2028",
-      "tracker": "us-finance",
-      "type": "summer-internships",
-      "season": "2028",
-      "url": "https://huntington.wd12.myworkdayjobs.com/en-US/HNBcareers/job/Capstone-Partners---Summer-Internship-2028_R0078049?utm_source=Trackr&utm_medium=tracker&utm_campaign=US_Finance_2028&source=Trackr",
-      "trackr_url": "https://app.the-trackr.com/us-finance-2028/summer-internships",
-      "opening_date": "2026-12-01T00:00:00.000Z",
-      "closing_date": "2026-12-31T00:00:00.000Z",
-      "opened_at": "2026-12-01T18:15:50.214Z"
     }
   ]
 }
