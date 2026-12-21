@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-21T15:15:51.480Z",
+  "updated_at": "2026-12-21T17:45:45.596Z",
   "items": [
+    {
+      "id": "y9cgdmhgee",
+      "company": "Evercore",
+      "name": "PCA Capital Formation Off Cycle Internship",
+      "tracker": "uk-finance",
+      "type": "off-cycle-internships",
+      "season": "2027",
+      "url": "https://evercore.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-6/candidate/so/pm/1/pl/2/opp/3560-PCA-Capital-Formation-Off-Cycle-Internship/en-GB?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027",
+      "trackr_url": "https://app.the-trackr.com/uk-finance/off-cycle-internships",
+      "opening_date": "2026-12-21T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-21T17:45:45.596Z"
+    },
     {
       "id": "loxqsugwis",
       "company": "Raymond James",
@@ -3886,19 +3899,6 @@
       "trackr_url": "https://app.the-trackr.com/us-finance-2028/summer-internships",
       "opening_date": "2026-12-01T00:00:00.000Z",
       "closing_date": "2026-12-31T00:00:00.000Z",
-      "opened_at": "2026-12-01T18:15:50.214Z"
-    },
-    {
-      "id": "cdsp39awk6",
-      "company": "Engelhart",
-      "name": "Trading Operations Intern (sandwich placement year)",
-      "tracker": "uk-finance",
-      "type": "industrial-placements",
-      "season": "2027",
-      "url": "https://job-boards.greenhouse.io/engelhart/jobs/8429802?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027&gh_src=Trackr",
-      "trackr_url": "https://app.the-trackr.com/uk-finance/industrial-placements",
-      "opening_date": "2026-12-01T00:00:00.000Z",
-      "closing_date": null,
       "opened_at": "2026-12-01T18:15:50.214Z"
     }
   ]
