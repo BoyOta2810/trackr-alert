@@ -1,6 +1,32 @@
 {
-  "updated_at": "2026-12-21T10:30:56.145Z",
+  "updated_at": "2026-12-21T10:35:44.717Z",
   "items": [
+    {
+      "id": "11jsuny935",
+      "company": "CVC",
+      "name": "Off-Cycle Intern Programme 2027 - Private Credit",
+      "tracker": "germany-finance",
+      "type": "off-cycle-internships",
+      "season": "2027",
+      "url": "https://apptrkr.io/private-credit-off-cycle-internship-frankfurt-h2-2027?utm_source=Trackr&utm_medium=tracker&utm_campaign=Germany_Finance_2027",
+      "trackr_url": "https://app.the-trackr.com/germany-finance/off-cycle-internships",
+      "opening_date": "2026-12-21T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-21T10:35:44.717Z"
+    },
+    {
+      "id": "j4ldzojnkv",
+      "company": "CVC",
+      "name": "Off-Cycle Intern Programme 2027 - Private Credit",
+      "tracker": "france-finance",
+      "type": "off-cycle-internships",
+      "season": "2027",
+      "url": "https://apptrkr.io/private-credit-off-cycle-internship-paris-h2-2027?utm_source=Trackr&utm_medium=tracker&utm_campaign=France_Finance_2027",
+      "trackr_url": "https://app.the-trackr.com/france-finance/off-cycle-internships",
+      "opening_date": "2026-12-21T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-21T10:35:44.717Z"
+    },
     {
       "id": "ij8kaqwmwp",
       "company": "CVC",
@@ -3874,32 +3900,6 @@
       "opening_date": "2026-08-21T00:00:00.000Z",
       "closing_date": null,
       "opened_at": "2026-12-01T16:25:50.780Z"
-    },
-    {
-      "id": "r2hrey23xt",
-      "company": "BNY Mellon",
-      "name": "2027 BNY Summer Internship Program - Product Management",
-      "tracker": "hong-kong-finance",
-      "type": "summer-internships",
-      "season": "2027",
-      "url": "https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BNY-Careers/job/84560/?utm_medium=tracker&utm_source=Trackr&utm_campaign=Hong_Kong_Finance_2027&iis=Trackr&sType=Trackr",
-      "trackr_url": "https://app.the-trackr.com/hong-kong-finance/summer-internships",
-      "opening_date": "2026-12-01T00:00:00.000Z",
-      "closing_date": null,
-      "opened_at": "2026-12-01T16:20:50.648Z"
-    },
-    {
-      "id": "c506zq4vw0",
-      "company": "The Bank of East Asia (BEA)",
-      "name": "2027 Summer Internship - Wealth Management",
-      "tracker": "hong-kong-finance",
-      "type": "summer-internships",
-      "season": "2027",
-      "url": "https://careers.hkbea.com/psc/hcmprd/EMPLOYEE/HRMS/c/HRS_HRAM.HRS_APP_SCHJOB.GBL?Page=HRS_APP_SCHJOB&FOCUS=Applicant&FolderPath=PORTAL_ROOT_OBJECT.HC_HRS_CE_GBL2&IsFolder=false&IgnoreParamTempl=FolderPath%2525252cIsFolder&utm_source=Trackr&utm_medium=tracker&utm_campaign=Hong_Kong_Finance_2027",
-      "trackr_url": "https://app.the-trackr.com/hong-kong-finance/summer-internships",
-      "opening_date": "2026-11-30T00:00:00.000Z",
-      "closing_date": null,
-      "opened_at": "2026-12-01T16:20:50.648Z"
     }
   ]
 }
