@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-20T23:25:55.065Z",
+  "updated_at": "2026-12-21T10:15:45.549Z",
   "items": [
+    {
+      "id": "ghl33glogw",
+      "company": "Oxford Instruments",
+      "name": "Software Engineering Placement Student",
+      "tracker": "uk-tech",
+      "type": "industrial-placements",
+      "season": "2027",
+      "url": "https://jobs.oxinst.com/job/Belfast-Software-Engineering-Placement-Student/1380687257/?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
+      "trackr_url": "https://app.the-trackr.com/uk-tech/industrial-placements",
+      "opening_date": "2026-12-21T00:00:00.000Z",
+      "closing_date": "2027-01-10T00:00:00.000Z",
+      "opened_at": "2026-12-21T10:15:45.549Z"
+    },
     {
       "id": "gnhc3vgxkh",
       "company": "Royal London",
@@ -3887,19 +3900,6 @@
       "opening_date": "2026-12-01T00:00:00.000Z",
       "closing_date": "2027-01-06T00:00:00.000Z",
       "opened_at": "2026-12-01T15:40:49.145Z"
-    },
-    {
-      "id": "6wsqdchr9f",
-      "company": "Guggenheim Partners",
-      "name": "2028 Investment Banking Summer Analyst",
-      "tracker": "us-finance",
-      "type": "summer-internships",
-      "season": "2028",
-      "url": "https://guggenheim.wd1.myworkdayjobs.com/en-US/Guggenheim_Careers_Campus?q=%22investment+banking+summer+analyst%22&utm_source=Trackr&utm_medium=tracker&utm_campaign=US_Finance_2028&source=Trackr",
-      "trackr_url": "https://app.the-trackr.com/us-finance-2028/summer-internships",
-      "opening_date": "2026-12-01T00:00:00.000Z",
-      "closing_date": null,
-      "opened_at": "2026-12-01T15:35:49.743Z"
     }
   ]
 }
