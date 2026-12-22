@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-22T09:35:49.601Z",
+  "updated_at": "2026-12-22T18:30:52.647Z",
   "items": [
+    {
+      "id": "ae3m3m8c82",
+      "company": "CD&R",
+      "name": "Private Equity Spring Insight 2027",
+      "tracker": "uk-finance",
+      "type": "summer-internships",
+      "season": "2027",
+      "url": "https://apptrkr.io/cdr/cdr-spring-insight-programme-2027/private-equity-spring-insight-application-2027?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027",
+      "trackr_url": "https://app.the-trackr.com/uk-finance/summer-internships",
+      "opening_date": "2026-12-22T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-22T18:30:52.647Z"
+    },
     {
       "id": "fyc87jyr8s",
       "company": "Audax Group",
@@ -3883,19 +3896,6 @@
       "type": "graduate-programmes",
       "season": "2027",
       "url": "https://ebet.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/MK/job/100444/?utm_medium=tracker&utm_source=Trackr&utm_campaign=UK_Tech_2027&iis=Trackr&sType=Trackr",
-      "trackr_url": "https://app.the-trackr.com/uk-tech/graduate-programmes",
-      "opening_date": "2026-12-01T00:00:00.000Z",
-      "closing_date": null,
-      "opened_at": "2026-12-01T18:25:48.846Z"
-    },
-    {
-      "id": "dk5vctast9",
-      "company": "Compare The Market",
-      "name": "Data Graduate",
-      "tracker": "uk-tech",
-      "type": "graduate-programmes",
-      "season": "2027",
-      "url": "https://ebet.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/MK/jobs?keyword=%22graduate%22+data&mode=location&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027&iis=Trackr&sType=Trackr",
       "trackr_url": "https://app.the-trackr.com/uk-tech/graduate-programmes",
       "opening_date": "2026-12-01T00:00:00.000Z",
       "closing_date": null,
