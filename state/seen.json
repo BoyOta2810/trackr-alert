@@ -3185,5 +3185,10 @@
     "germany-finance/graduate-programmes": true,
     "hong-kong-finance/summer-internships": true,
     "hong-kong-finance/off-cycle-internships": true
+  },
+  "failure": {
+    "since": "2026-12-22T19:12:28.636Z",
+    "lastAlert": 1797966748636,
+    "reason": "A workflow step failed (see the run log)."
   }
 }
