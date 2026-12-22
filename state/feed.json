@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-22T18:30:52.647Z",
+  "updated_at": "2026-12-22T20:00:50.887Z",
   "items": [
+    {
+      "id": "krg6elyzmg",
+      "company": "ING",
+      "name": "Graduate Programme 2027",
+      "tracker": "uk-finance",
+      "type": "graduate-programmes",
+      "season": "2027",
+      "url": "https://www.manpower.co.uk/en/job/financial-services-and-banking/banking-graduate-programme/451922?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027",
+      "trackr_url": "https://app.the-trackr.com/uk-finance/graduate-programmes",
+      "opening_date": "2026-12-22T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-22T20:00:50.887Z"
+    },
     {
       "id": "ae3m3m8c82",
       "company": "CD&R",
@@ -3883,19 +3896,6 @@
       "type": "graduate-programmes",
       "season": "2027",
       "url": "https://ebet.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/MK/jobs?keyword=%22machine+learning+graduate%22&mode=location&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027&iis=Trackr&sType=Trackr",
-      "trackr_url": "https://app.the-trackr.com/uk-tech/graduate-programmes",
-      "opening_date": "2026-12-01T00:00:00.000Z",
-      "closing_date": null,
-      "opened_at": "2026-12-01T18:25:48.846Z"
-    },
-    {
-      "id": "xj6rspxgcm",
-      "company": "Compare The Market",
-      "name": "Software Engineering Graduate",
-      "tracker": "uk-tech",
-      "type": "graduate-programmes",
-      "season": "2027",
-      "url": "https://ebet.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/MK/job/100444/?utm_medium=tracker&utm_source=Trackr&utm_campaign=UK_Tech_2027&iis=Trackr&sType=Trackr",
       "trackr_url": "https://app.the-trackr.com/uk-tech/graduate-programmes",
       "opening_date": "2026-12-01T00:00:00.000Z",
       "closing_date": null,
