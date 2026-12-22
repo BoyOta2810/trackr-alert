@@ -3184,5 +3184,10 @@
     "germany-finance/graduate-programmes": true,
     "hong-kong-finance/summer-internships": true,
     "hong-kong-finance/off-cycle-internships": true
+  },
+  "failure": {
+    "since": "2026-12-22T18:01:26.510Z",
+    "lastAlert": 1797962486510,
+    "reason": "15 Trackr tab(s) failed: Trackr /programmes for uk-finance/summer-internships returned HTTP 500 (blocked?); Trackr /programmes for uk-finance/spring-weeks returned HTTP 500 (blocked?); Trackr /programmes for uk-finance/off-cycle-internships returned HTTP 500 (blocked?); Trackr /programmes for uk-finance/industrial-placements returned HTTP 500 (blocked?); Trackr /programmes for uk-finance/graduate-programmes returned HTTP 500 (blocked?); Trackr /programmes for uk-tech/summer-internships returned "
   }
 }
