@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-22T00:15:42.790Z",
+  "updated_at": "2026-12-22T09:35:49.601Z",
   "items": [
+    {
+      "id": "fyc87jyr8s",
+      "company": "Audax Group",
+      "name": "Summer Analyst, Private Debt (2028)",
+      "tracker": "us-finance",
+      "type": "summer-internships",
+      "season": "2028",
+      "url": "https://job-boards.greenhouse.io/audaxprivatedebt/jobs/4764330005?utm_source=Trackr&utm_medium=tracker&utm_campaign=US_Finance_2028&gh_src=Trackr",
+      "trackr_url": "https://app.the-trackr.com/us-finance-2028/summer-internships",
+      "opening_date": "2026-12-22T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-22T09:35:49.601Z"
+    },
     {
       "id": "udldh99my2",
       "company": "Electronic Arts",
@@ -3883,19 +3896,6 @@
       "type": "graduate-programmes",
       "season": "2027",
       "url": "https://ebet.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/MK/jobs?keyword=%22graduate%22+data&mode=location&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027&iis=Trackr&sType=Trackr",
-      "trackr_url": "https://app.the-trackr.com/uk-tech/graduate-programmes",
-      "opening_date": "2026-12-01T00:00:00.000Z",
-      "closing_date": null,
-      "opened_at": "2026-12-01T18:25:48.846Z"
-    },
-    {
-      "id": "au23hgjny7",
-      "company": "Compare The Market",
-      "name": "AI Engineering Graduate",
-      "tracker": "uk-tech",
-      "type": "graduate-programmes",
-      "season": "2027",
-      "url": "https://ebet.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/MK/job/100441/?utm_medium=tracker&utm_source=Trackr&utm_campaign=UK_Tech_2027&iis=Trackr&sType=Trackr",
       "trackr_url": "https://app.the-trackr.com/uk-tech/graduate-programmes",
       "opening_date": "2026-12-01T00:00:00.000Z",
       "closing_date": null,
