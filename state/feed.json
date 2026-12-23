@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-22T20:15:46.067Z",
+  "updated_at": "2026-12-23T09:20:47.892Z",
   "items": [
+    {
+      "id": "cno6h78jrj",
+      "company": "Silversmith Capital Partners",
+      "name": "Summer Analyst 2028",
+      "tracker": "us-finance",
+      "type": "summer-internships",
+      "season": "2028",
+      "url": "https://www.silversmith.com/careers?utm_source=Trackr&utm_medium=tracker&utm_campaign=US_Finance_2028",
+      "trackr_url": "https://app.the-trackr.com/us-finance-2028/summer-internships",
+      "opening_date": "2026-12-23T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-23T09:20:47.892Z"
+    },
     {
       "id": "qzvnaduhxl",
       "company": "ING",
@@ -3883,19 +3896,6 @@
       "type": "summer-internships",
       "season": "2028",
       "url": "https://apply.careers.hsbc.com/emergingtalent/job/New-York-Markets-Sales-and-Trading-Internship-NY-10001/1378833857/?feedId=434057&utm_source=Trackr&utm_campaign=US_Finance_2028&utm_medium=tracker",
-      "trackr_url": "https://app.the-trackr.com/us-finance-2028/summer-internships",
-      "opening_date": "2026-12-01T00:00:00.000Z",
-      "closing_date": "2027-01-12T00:00:00.000Z",
-      "opened_at": "2026-12-02T09:10:46.220Z"
-    },
-    {
-      "id": "p1krrfq8vz",
-      "company": "HSBC",
-      "name": "Relationship Management - Corporate and Institutional Banking - Internship",
-      "tracker": "us-finance",
-      "type": "summer-internships",
-      "season": "2028",
-      "url": "https://www.hsbc.com/careers/students-and-graduates/find-a-programme?location=usa&page=1&area-of-interest=relationship-management&utm_source=Trackr&utm_medium=tracker&utm_campaign=US_Finance_2028",
       "trackr_url": "https://app.the-trackr.com/us-finance-2028/summer-internships",
       "opening_date": "2026-12-01T00:00:00.000Z",
       "closing_date": "2027-01-12T00:00:00.000Z",
