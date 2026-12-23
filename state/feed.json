@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-23T15:00:50.707Z",
+  "updated_at": "2026-12-23T15:05:45.393Z",
   "items": [
+    {
+      "id": "bmvgwqdbmm",
+      "company": "Morgan Stanley",
+      "name": "2027 Equity Research Off-Cycle Internship",
+      "tracker": "uk-finance",
+      "type": "off-cycle-internships",
+      "season": "2027",
+      "url": "https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/so/pm/1/pl/1/opp/21517-2027-Equity-Research-Off-Cycle-Internship-London/en-GB?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027",
+      "trackr_url": "https://app.the-trackr.com/uk-finance/off-cycle-internships",
+      "opening_date": "2026-12-23T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-23T15:05:45.393Z"
+    },
     {
       "id": "nicplpxz72",
       "company": "Lincoln International",
@@ -3887,19 +3900,6 @@
       "opening_date": "2026-12-02T00:00:00.000Z",
       "closing_date": "2027-02-01T00:00:00.000Z",
       "opened_at": "2026-12-02T16:55:57.315Z"
-    },
-    {
-      "id": "epvsz904ov",
-      "company": "Legal & General",
-      "name": "Graduate - Investment Programme - 2027",
-      "tracker": "uk-finance",
-      "type": "graduate-programmes",
-      "season": "2027",
-      "url": "https://careers.legalandgeneral.com/job/graduate-investment-programme-london-2027-in-london-jid-9448?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027",
-      "trackr_url": "https://app.the-trackr.com/uk-finance/graduate-programmes",
-      "opening_date": "2026-12-02T00:00:00.000Z",
-      "closing_date": null,
-      "opened_at": "2026-12-02T16:50:59.228Z"
     }
   ]
 }
