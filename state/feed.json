@@ -1,6 +1,32 @@
 {
-  "updated_at": "2026-12-23T14:45:44.941Z",
+  "updated_at": "2026-12-23T15:00:50.707Z",
   "items": [
+    {
+      "id": "nicplpxz72",
+      "company": "Lincoln International",
+      "name": "Financial Sponsors Group (FSG) Internship 2027",
+      "tracker": "germany-finance",
+      "type": "off-cycle-internships",
+      "season": "2027",
+      "url": "https://www.lincolninternational.com/greenhouse/?gh_jid=8508833&utm_source=Trackr&utm_medium=tracker&utm_campaign=Germany_Finance_2027&gh_src=Trackr",
+      "trackr_url": "https://app.the-trackr.com/germany-finance/off-cycle-internships",
+      "opening_date": "2026-12-23T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-23T15:00:50.707Z"
+    },
+    {
+      "id": "9e970cahim",
+      "company": "Barclays",
+      "name": "Banking Off Cycle Internship Programme 2027",
+      "tracker": "france-finance",
+      "type": "off-cycle-internships",
+      "season": "2027",
+      "url": "https://barclays.wd3.myworkdayjobs.com/en-US/External_Career_Site_Barclays/job/Paris-52-avenue-Hoche/Banking-Off-Cycle-Internship-Programme-2027-Paris_JR-0000124856?utm_source=Trackr&utm_medium=tracker&utm_campaign=France_Finance_2027&source=Trackr",
+      "trackr_url": "https://app.the-trackr.com/france-finance/off-cycle-internships",
+      "opening_date": "2026-12-22T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-23T15:00:50.707Z"
+    },
     {
       "id": "ht629bblea",
       "company": "Centrica",
@@ -3874,32 +3900,6 @@
       "opening_date": "2026-12-02T00:00:00.000Z",
       "closing_date": null,
       "opened_at": "2026-12-02T16:50:59.228Z"
-    },
-    {
-      "id": "hgyfofxzz2",
-      "company": "Vitol",
-      "name": "Early Careers 2027 - Technology",
-      "tracker": "uk-tech",
-      "type": "graduate-programmes",
-      "season": "2027",
-      "url": "https://smrtr.io/D6bhM",
-      "trackr_url": "https://app.the-trackr.com/uk-tech/graduate-programmes",
-      "opening_date": "2026-12-02T00:00:00.000Z",
-      "closing_date": "2027-01-03T00:00:00.000Z",
-      "opened_at": "2026-12-02T16:36:01.676Z"
-    },
-    {
-      "id": "n0ykta07tr",
-      "company": "Vitol",
-      "name": "Early Careers 2027 - Commercial Analyst",
-      "tracker": "uk-finance",
-      "type": "graduate-programmes",
-      "season": "2027",
-      "url": "https://smrtr.io/D6bgy",
-      "trackr_url": "https://app.the-trackr.com/uk-finance/graduate-programmes",
-      "opening_date": "2026-12-02T00:00:00.000Z",
-      "closing_date": "2027-01-03T00:00:00.000Z",
-      "opened_at": "2026-12-02T16:36:01.676Z"
     }
   ]
 }
