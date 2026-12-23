@@ -1,6 +1,32 @@
 {
-  "updated_at": "2026-12-23T10:15:49.561Z",
+  "updated_at": "2026-12-23T10:20:48.213Z",
   "items": [
+    {
+      "id": "5jdpva0o4b",
+      "company": "Sculptor Capital Management",
+      "name": "Real Estate Intern, Acquisitions (NY-based, London Track) – Summer 2028",
+      "tracker": "uk-finance",
+      "type": "spring-weeks",
+      "season": "2027",
+      "url": "https://sculptor.wd12.myworkdayjobs.com/Sculptor_External_Career_Site/job/New-York-NY/Real-Estate-Intern--Acquisitions--NY-based--London-Track----Summer-2028_JR1107?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027&source=Trackr",
+      "trackr_url": "https://app.the-trackr.com/uk-finance/spring-weeks",
+      "opening_date": "2026-12-23T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-23T10:20:48.213Z"
+    },
+    {
+      "id": "t5sx6ty35f",
+      "company": "Sculptor Capital Management",
+      "name": "Real Estate Intern, Acquisitions (NY-based, London Track) – Summer 2028",
+      "tracker": "uk-finance",
+      "type": "summer-internships",
+      "season": "2027",
+      "url": "https://sculptor.wd12.myworkdayjobs.com/Sculptor_External_Career_Site/job/New-York-NY/Real-Estate-Intern--Acquisitions--NY-based--London-Track----Summer-2028_JR1107?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027&source=Trackr",
+      "trackr_url": "https://app.the-trackr.com/uk-finance/summer-internships",
+      "opening_date": "2026-12-23T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-23T10:20:48.213Z"
+    },
     {
       "id": "1y4bca53gi",
       "company": "UBS",
@@ -3874,32 +3900,6 @@
       "opening_date": "2026-12-02T00:00:00.000Z",
       "closing_date": null,
       "opened_at": "2026-12-02T09:45:44.905Z"
-    },
-    {
-      "id": "pucixw9n7m",
-      "company": "Frontier Economics",
-      "name": "2027 Economic Apprentice Analyst",
-      "tracker": "uk-finance",
-      "type": "pre-university",
-      "season": "2027",
-      "url": "https://frontiereconomics.wd3.myworkdayjobs.com/en-US/Frontier_Economics_Careers/job/London/XMLNAME-2027-Economic-Apprentice-Analyst_JR10260?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027&source=Trackr",
-      "trackr_url": "https://app.the-trackr.com/uk-finance/pre-university",
-      "opening_date": "2026-12-02T00:00:00.000Z",
-      "closing_date": null,
-      "opened_at": "2026-12-02T09:45:44.905Z"
-    },
-    {
-      "id": "qqg6tu4qht",
-      "company": "IMC Trading",
-      "name": "2027 Launchpad Quant Trading Program",
-      "tracker": "us-finance",
-      "type": "insight-programs",
-      "season": "2028",
-      "url": "https://job-boards.eu.greenhouse.io/imc/jobs/5040483101?utm_source=Trackr&utm_medium=tracker&utm_campaign=US_Finance_2028&gh_src=Trackr",
-      "trackr_url": "https://app.the-trackr.com/us-finance-2028/insight-programs",
-      "opening_date": "2026-12-02T00:00:00.000Z",
-      "closing_date": null,
-      "opened_at": "2026-12-02T09:15:45.391Z"
     }
   ]
 }
