@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-23T10:20:48.213Z",
+  "updated_at": "2026-12-23T10:25:51.362Z",
   "items": [
+    {
+      "id": "chil3dh48q",
+      "company": "Sculptor Capital Management",
+      "name": "Real Estate Intern, Acquisitions (NY-based, London Track) – Summer 2028",
+      "tracker": "us-finance",
+      "type": "summer-internships",
+      "season": "2028",
+      "url": "https://sculptor.wd12.myworkdayjobs.com/Sculptor_External_Career_Site/job/New-York-NY/Real-Estate-Intern--Acquisitions--NY-based--London-Track----Summer-2028_JR1107?utm_source=Trackr&utm_medium=tracker&utm_campaign=US_Finance_2028&source=Trackr",
+      "trackr_url": "https://app.the-trackr.com/us-finance-2028/summer-internships",
+      "opening_date": "2026-12-23T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-23T10:25:51.362Z"
+    },
     {
       "id": "5jdpva0o4b",
       "company": "Sculptor Capital Management",
@@ -3887,19 +3900,6 @@
       "opening_date": "2026-12-02T00:00:00.000Z",
       "closing_date": "2027-01-17T00:00:00.000Z",
       "opened_at": "2026-12-02T10:16:00.230Z"
-    },
-    {
-      "id": "ssvw8dek9r",
-      "company": "Zeuspace Group",
-      "name": "Quantitative Research Intern",
-      "tracker": "hong-kong-finance",
-      "type": "off-cycle-internships",
-      "season": "2027",
-      "url": "https://www.linkedin.com/jobs/view/4495156930/?utm_source=Trackr&utm_medium=tracker&utm_campaign=Hong_Kong_Finance_2027",
-      "trackr_url": "https://app.the-trackr.com/hong-kong-finance/off-cycle-internships",
-      "opening_date": "2026-12-02T00:00:00.000Z",
-      "closing_date": null,
-      "opened_at": "2026-12-02T09:45:44.905Z"
     }
   ]
 }
