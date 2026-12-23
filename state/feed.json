@@ -1,6 +1,58 @@
 {
-  "updated_at": "2026-12-23T11:05:59.341Z",
+  "updated_at": "2026-12-23T14:45:44.941Z",
   "items": [
+    {
+      "id": "ht629bblea",
+      "company": "Centrica",
+      "name": "Technology Summer Intern",
+      "tracker": "uk-tech",
+      "type": "summer-internships",
+      "season": "2027",
+      "url": "https://centrica.wd3.myworkdayjobs.com/en-US/Centrica/job/Technology-Summer-Intern_R0093714?aid=15162&source=Trackr&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
+      "trackr_url": "https://app.the-trackr.com/uk-tech/summer-internships",
+      "opening_date": "2026-12-23T00:00:00.000Z",
+      "closing_date": "2027-01-09T00:00:00.000Z",
+      "opened_at": "2026-12-23T14:45:44.941Z"
+    },
+    {
+      "id": "xihfsjlhmx",
+      "company": "Centrica",
+      "name": "Business Management Summer Intern",
+      "tracker": "uk-finance",
+      "type": "summer-internships",
+      "season": "2027",
+      "url": "https://centrica.wd3.myworkdayjobs.com/en-US/Centrica/job/Business-Management-Summer-Intern_R0093721?aid=15162&source=Trackr&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027",
+      "trackr_url": "https://app.the-trackr.com/uk-finance/summer-internships",
+      "opening_date": "2026-12-23T00:00:00.000Z",
+      "closing_date": "2027-01-09T00:00:00.000Z",
+      "opened_at": "2026-12-23T14:45:44.941Z"
+    },
+    {
+      "id": "u90ffc8sht",
+      "company": "Centrica",
+      "name": "Finance Summer Internship",
+      "tracker": "uk-finance",
+      "type": "summer-internships",
+      "season": "2027",
+      "url": "https://centrica.wd3.myworkdayjobs.com/en-US/Centrica/job/Finance-Summer-Intern_R0093722?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027&source=Trackr",
+      "trackr_url": "https://app.the-trackr.com/uk-finance/summer-internships",
+      "opening_date": "2026-12-23T00:00:00.000Z",
+      "closing_date": "2027-01-09T00:00:00.000Z",
+      "opened_at": "2026-12-23T14:45:44.941Z"
+    },
+    {
+      "id": "lqyqifpj5d",
+      "company": "Centrica",
+      "name": "Commercial Analyst Summer Intern",
+      "tracker": "uk-finance",
+      "type": "summer-internships",
+      "season": "2027",
+      "url": "https://centrica.wd3.myworkdayjobs.com/en-US/Centrica/job/Commercial-Analyst-Summer-Intern_R0093720?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027&source=Trackr",
+      "trackr_url": "https://app.the-trackr.com/uk-finance/summer-internships",
+      "opening_date": "2026-12-23T00:00:00.000Z",
+      "closing_date": "2027-01-09T00:00:00.000Z",
+      "opened_at": "2026-12-23T14:45:44.941Z"
+    },
     {
       "id": "fhy62vq6u6",
       "company": "LMR Partners",
@@ -3848,58 +3900,6 @@
       "opening_date": "2026-12-02T00:00:00.000Z",
       "closing_date": "2027-01-03T00:00:00.000Z",
       "opened_at": "2026-12-02T16:36:01.676Z"
-    },
-    {
-      "id": "auqte514am",
-      "company": "Raymond James",
-      "name": "Internship - Investment Banking",
-      "tracker": "france-finance",
-      "type": "off-cycle-internships",
-      "season": "2027",
-      "url": "https://www.welcometothejungle.com/en/companies/raymond-james/jobs/internship-investment-banking_paris_RJCFS_54mq0rx?utm_source=Trackr&utm_medium=tracker&utm_campaign=France_Finance_2027",
-      "trackr_url": "https://app.the-trackr.com/france-finance/off-cycle-internships",
-      "opening_date": "2026-11-26T00:00:00.000Z",
-      "closing_date": null,
-      "opened_at": "2026-12-02T16:30:49.042Z"
-    },
-    {
-      "id": "fsh2jndrjp",
-      "company": "Deliveroo",
-      "name": "Software Engineering Summer Internship 2027",
-      "tracker": "uk-tech",
-      "type": "summer-internships",
-      "season": "2027",
-      "url": "https://job-boards.greenhouse.io/deliveroo/jobs/8398982?gh_src=Trackr&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
-      "trackr_url": "https://app.the-trackr.com/uk-tech/summer-internships",
-      "opening_date": "2026-12-02T00:00:00.000Z",
-      "closing_date": null,
-      "opened_at": "2026-12-02T15:00:48.447Z"
-    },
-    {
-      "id": "86do5909wm",
-      "company": "Mubadala Capital",
-      "name": "Private Equity Off-Cycle Internship (July 2027)",
-      "tracker": "uk-finance",
-      "type": "off-cycle-internships",
-      "season": "2027",
-      "url": "https://www.linkedin.com/jobs/view/4497635071/?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027",
-      "trackr_url": "https://app.the-trackr.com/uk-finance/off-cycle-internships",
-      "opening_date": "2026-12-02T00:00:00.000Z",
-      "closing_date": null,
-      "opened_at": "2026-12-02T13:25:44.107Z"
-    },
-    {
-      "id": "v3dfnyrvp9",
-      "company": "Vertiv",
-      "name": "Placement Student - Software Engineering",
-      "tracker": "uk-tech",
-      "type": "industrial-placements",
-      "season": "2027",
-      "url": "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20284865/?utm_medium=tracker&utm_source=Trackr&utm_campaign=UK_Tech_2027&iis=Trackr&sType=Trackr",
-      "trackr_url": "https://app.the-trackr.com/uk-tech/industrial-placements",
-      "opening_date": "2026-12-02T00:00:00.000Z",
-      "closing_date": null,
-      "opened_at": "2026-12-02T11:05:56.328Z"
     }
   ]
 }
