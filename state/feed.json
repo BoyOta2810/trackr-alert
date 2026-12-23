@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-23T09:20:47.892Z",
+  "updated_at": "2026-12-23T10:15:49.561Z",
   "items": [
+    {
+      "id": "1y4bca53gi",
+      "company": "UBS",
+      "name": "2027 Off-Cycle Internship - Global Banking PFG",
+      "tracker": "uk-finance",
+      "type": "off-cycle-internships",
+      "season": "2027",
+      "url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027&partnerid=25008&siteid=5131&PageType=JobDetails&jobid=350205",
+      "trackr_url": "https://app.the-trackr.com/uk-finance/off-cycle-internships",
+      "opening_date": "2026-08-24T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-23T10:15:49.561Z"
+    },
     {
       "id": "cno6h78jrj",
       "company": "Silversmith Capital Partners",
@@ -3887,19 +3900,6 @@
       "opening_date": "2026-12-02T00:00:00.000Z",
       "closing_date": null,
       "opened_at": "2026-12-02T09:15:45.391Z"
-    },
-    {
-      "id": "w566s4l21g",
-      "company": "HSBC",
-      "name": "Markets - Sales and Trading - Internship",
-      "tracker": "us-finance",
-      "type": "summer-internships",
-      "season": "2028",
-      "url": "https://apply.careers.hsbc.com/emergingtalent/job/New-York-Markets-Sales-and-Trading-Internship-NY-10001/1378833857/?feedId=434057&utm_source=Trackr&utm_campaign=US_Finance_2028&utm_medium=tracker",
-      "trackr_url": "https://app.the-trackr.com/us-finance-2028/summer-internships",
-      "opening_date": "2026-12-01T00:00:00.000Z",
-      "closing_date": "2027-01-12T00:00:00.000Z",
-      "opened_at": "2026-12-02T09:10:46.220Z"
     }
   ]
 }
