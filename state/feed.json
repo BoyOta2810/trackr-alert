@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-23T10:25:51.362Z",
+  "updated_at": "2026-12-23T11:05:59.341Z",
   "items": [
+    {
+      "id": "fhy62vq6u6",
+      "company": "LMR Partners",
+      "name": "Investments Summer Internship 2027",
+      "tracker": "uk-finance",
+      "type": "summer-internships",
+      "season": "2027",
+      "url": "https://apptrkr.io/lmr-partners/lmr-partners-summer-internship-2027/lmr-partners-investments-summer-internship-2027?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027",
+      "trackr_url": "https://app.the-trackr.com/uk-finance/summer-internships",
+      "opening_date": "2026-12-23T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-23T11:05:59.341Z"
+    },
     {
       "id": "chil3dh48q",
       "company": "Sculptor Capital Management",
@@ -3887,19 +3900,6 @@
       "opening_date": "2026-12-02T00:00:00.000Z",
       "closing_date": null,
       "opened_at": "2026-12-02T11:05:56.328Z"
-    },
-    {
-      "id": "ponu7ojhbf",
-      "company": "MUFG",
-      "name": "2027 Work Experience Programme",
-      "tracker": "uk-finance",
-      "type": "pre-university",
-      "season": "2027",
-      "url": "https://mufgub.wd3.myworkdayjobs.com/MUFG-EarlyCareers/job/London/XMLNAME-2027-UK-MUFG-Work-Experience-Programme_10081210-WD?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027&source=Trackr",
-      "trackr_url": "https://app.the-trackr.com/uk-finance/pre-university",
-      "opening_date": "2026-12-02T00:00:00.000Z",
-      "closing_date": "2027-01-17T00:00:00.000Z",
-      "opened_at": "2026-12-02T10:16:00.230Z"
     }
   ]
 }
