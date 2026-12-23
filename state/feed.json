@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-23T15:05:45.393Z",
+  "updated_at": "2026-12-23T17:15:50.432Z",
   "items": [
+    {
+      "id": "y3j1tl8p6b",
+      "company": "BGF",
+      "name": "Summer Internship 2027",
+      "tracker": "uk-finance",
+      "type": "summer-internships",
+      "season": "2027",
+      "url": "https://bgf.breezy.hr/p/f73778c7640701-summer-internship-2027?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027",
+      "trackr_url": "https://app.the-trackr.com/uk-finance/summer-internships",
+      "opening_date": "2026-12-23T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-23T17:15:50.432Z"
+    },
     {
       "id": "bmvgwqdbmm",
       "company": "Morgan Stanley",
@@ -3887,19 +3900,6 @@
       "opening_date": "2026-11-30T00:00:00.000Z",
       "closing_date": null,
       "opened_at": "2026-12-02T19:30:58.094Z"
-    },
-    {
-      "id": "rym71n8d70",
-      "company": "Citi",
-      "name": "Investment Banking, Summer Analyst, 2028",
-      "tracker": "us-finance",
-      "type": "summer-internships",
-      "season": "2028",
-      "url": "https://citi.wd5.myworkdayjobs.com/2/jobs?q=2028&Country_and_Jurisdiction=bc33aa3152ec42d4995f4791a106ed09&utm_source=Trackr&utm_medium=tracker&utm_campaign=US_Finance_2028&source=Trackr",
-      "trackr_url": "https://app.the-trackr.com/us-finance-2028/summer-internships",
-      "opening_date": "2026-12-02T00:00:00.000Z",
-      "closing_date": "2027-02-01T00:00:00.000Z",
-      "opened_at": "2026-12-02T16:55:57.315Z"
     }
   ]
 }
