@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-24T16:50:44.756Z",
+  "updated_at": "2026-12-24T17:40:54.994Z",
   "items": [
+    {
+      "id": "fpf1kh8sgh",
+      "company": "LEGO",
+      "name": "Analytics Intern",
+      "tracker": "uk-tech",
+      "type": "industrial-placements",
+      "season": "2027",
+      "url": "https://lego.wd103.myworkdayjobs.com/en-US/LEGO_External/job/Analytics-Intern_0000040842?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027&source=Trackr",
+      "trackr_url": "https://app.the-trackr.com/uk-tech/industrial-placements",
+      "opening_date": "2026-12-23T00:00:00.000Z",
+      "closing_date": "2027-01-10T00:00:00.000Z",
+      "opened_at": "2026-12-24T17:40:54.994Z"
+    },
     {
       "id": "5o4a8xt3ie",
       "company": "PAI Partners",
@@ -3883,19 +3896,6 @@
       "type": "graduate-programmes",
       "season": "2027",
       "url": "https://www.roxelgroup.com/en/roxuk00200-safety-health-and-enviromental-graduate/?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Engineering_2027",
-      "trackr_url": "https://app.the-trackr.com/uk-engineering/graduate-programmes",
-      "opening_date": "2026-12-01T00:00:00.000Z",
-      "closing_date": null,
-      "opened_at": "2026-12-02T19:36:05.391Z"
-    },
-    {
-      "id": "l8eimyagpf",
-      "company": "Roxel",
-      "name": "ROXUK00197 Manufacturing Engineering Graduate",
-      "tracker": "uk-engineering",
-      "type": "graduate-programmes",
-      "season": "2027",
-      "url": "https://www.roxelgroup.com/en/roxuk00197-manufacturing-graduate/?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Engineering_2027",
       "trackr_url": "https://app.the-trackr.com/uk-engineering/graduate-programmes",
       "opening_date": "2026-12-01T00:00:00.000Z",
       "closing_date": null,
