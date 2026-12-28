@@ -1,6 +1,32 @@
 {
-  "updated_at": "2026-12-24T17:40:54.994Z",
+  "updated_at": "2026-12-28T10:45:50.374Z",
   "items": [
+    {
+      "id": "ypp6wlzih4",
+      "company": "Hastings Direct",
+      "name": "Data Science Graduate",
+      "tracker": "uk-tech",
+      "type": "graduate-programmes",
+      "season": "2027",
+      "url": "https://hastingsdirect.wd3.myworkdayjobs.com/en-GB/external_careers?q=%22data%22+graduate&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027&source=Trackr",
+      "trackr_url": "https://app.the-trackr.com/uk-tech/graduate-programmes",
+      "opening_date": "2026-12-01T00:00:00.000Z",
+      "closing_date": "2027-01-19T00:00:00.000Z",
+      "opened_at": "2026-12-28T10:45:50.374Z"
+    },
+    {
+      "id": "xphn2iuqk5",
+      "company": "Dare",
+      "name": "Trading Summer Internship 2027",
+      "tracker": "uk-finance",
+      "type": "summer-internships",
+      "season": "2027",
+      "url": "https://careers.dare.global/jobs/8862519-trading-summer-internship-2027?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027",
+      "trackr_url": "https://app.the-trackr.com/uk-finance/summer-internships",
+      "opening_date": "2026-12-28T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-28T10:45:50.374Z"
+    },
     {
       "id": "fpf1kh8sgh",
       "company": "LEGO",
@@ -3874,32 +3900,6 @@
       "opening_date": "2026-12-01T00:00:00.000Z",
       "closing_date": null,
       "opened_at": "2026-12-02T20:21:07.117Z"
-    },
-    {
-      "id": "yozsyz8l0d",
-      "company": "Amentum",
-      "name": "Graduate Engineer 2027",
-      "tracker": "uk-engineering",
-      "type": "graduate-programmes",
-      "season": "2027",
-      "url": "https://www.amentumcareers.com/jobs/search?page=1&country_codes%5B%5D=GB&query=Graduate&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Engineering_2027",
-      "trackr_url": "https://app.the-trackr.com/uk-engineering/graduate-programmes",
-      "opening_date": "2026-12-01T00:00:00.000Z",
-      "closing_date": "2026-12-15T00:00:00.000Z",
-      "opened_at": "2026-12-02T19:36:05.391Z"
-    },
-    {
-      "id": "sx35o8edm7",
-      "company": "Roxel",
-      "name": "ROXUK00200 Safety, Health and Environmental Graduate",
-      "tracker": "uk-engineering",
-      "type": "graduate-programmes",
-      "season": "2027",
-      "url": "https://www.roxelgroup.com/en/roxuk00200-safety-health-and-enviromental-graduate/?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Engineering_2027",
-      "trackr_url": "https://app.the-trackr.com/uk-engineering/graduate-programmes",
-      "opening_date": "2026-12-01T00:00:00.000Z",
-      "closing_date": null,
-      "opened_at": "2026-12-02T19:36:05.391Z"
     }
   ]
 }
