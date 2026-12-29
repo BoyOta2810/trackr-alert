@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-29T12:30:48.752Z",
+  "updated_at": "2026-12-29T22:40:44.618Z",
   "items": [
+    {
+      "id": "2bkbpninn3",
+      "company": "AQ Technology Partners",
+      "name": "Investment Banking Summer Analyst 2028",
+      "tracker": "us-finance",
+      "type": "summer-internships",
+      "season": "2028",
+      "url": "https://metis.aqtpartners.com/apply/investment-banking-summer-analyst-2028-d363?src=Trackr&utm_source=Trackr&utm_medium=tracker&utm_campaign=US_Finance_2028",
+      "trackr_url": "https://app.the-trackr.com/us-finance-2028/summer-internships",
+      "opening_date": "2026-12-29T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-29T22:40:44.618Z"
+    },
     {
       "id": "9irbq3x5oh",
       "company": "Perella Weinberg Partners",
@@ -3887,19 +3900,6 @@
       "opening_date": "2026-12-03T00:00:00.000Z",
       "closing_date": "2026-12-11T00:00:00.000Z",
       "opened_at": "2026-12-03T19:11:04.506Z"
-    },
-    {
-      "id": "9flv5wurkq",
-      "company": "Legal & General",
-      "name": "Graduate - Responsible Investment Programme - 2027",
-      "tracker": "uk-finance",
-      "type": "graduate-programmes",
-      "season": "2027",
-      "url": "https://careers.legalandgeneral.com/job/graduate-responsible-investment-programme-london-2027-in-london-jid-9449?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027",
-      "trackr_url": "https://app.the-trackr.com/uk-finance/graduate-programmes",
-      "opening_date": "2026-12-03T00:00:00.000Z",
-      "closing_date": null,
-      "opened_at": "2026-12-03T12:10:50.905Z"
     }
   ]
 }
