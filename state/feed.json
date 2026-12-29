@@ -1,6 +1,32 @@
 {
-  "updated_at": "2026-12-29T09:55:45.046Z",
+  "updated_at": "2026-12-29T12:30:48.752Z",
   "items": [
+    {
+      "id": "9irbq3x5oh",
+      "company": "Perella Weinberg Partners",
+      "name": "2028 Capital Markets Advisory Summer Analyst",
+      "tracker": "us-finance",
+      "type": "summer-internships",
+      "season": "2028",
+      "url": "https://pwpcareers.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/wid-1/candidate/so/pm/1/pl/2/opp/1146-2028-Capital-Markets-Advisory-Summer-Analyst-NY/en-GB?utm_source=Trackr&utm_medium=tracker&utm_campaign=US_Finance_2028",
+      "trackr_url": "https://app.the-trackr.com/us-finance-2028/summer-internships",
+      "opening_date": "2026-12-29T00:00:00.000Z",
+      "closing_date": "2027-01-17T00:00:00.000Z",
+      "opened_at": "2026-12-29T12:30:48.752Z"
+    },
+    {
+      "id": "82bb9yof4o",
+      "company": "Capital Southwest",
+      "name": "Summer Analyst (2028) - Investment Team",
+      "tracker": "us-finance",
+      "type": "summer-internships",
+      "season": "2028",
+      "url": "https://job-boards.greenhouse.io/cswc/jobs/4434946009?utm_source=Trackr&utm_medium=tracker&utm_campaign=US_Finance_2028&gh_src=Trackr",
+      "trackr_url": "https://app.the-trackr.com/us-finance-2028/summer-internships",
+      "opening_date": "2026-12-29T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-29T12:30:48.752Z"
+    },
     {
       "id": "ehltqyrupu",
       "company": "Viridien",
@@ -3874,32 +3900,6 @@
       "opening_date": "2026-12-03T00:00:00.000Z",
       "closing_date": null,
       "opened_at": "2026-12-03T12:10:50.905Z"
-    },
-    {
-      "id": "wl8f5r9g7r",
-      "company": "MI5, MI6 and GCHQ",
-      "name": "Technology Graduate Development Programme",
-      "tracker": "uk-tech",
-      "type": "graduate-programmes",
-      "season": "2027",
-      "url": "https://recruitmentservices.applicationtrack.com/vx/lang-en-GB/mobile-0/appcentre-2/brand-6/user-4597189/xf-74f0c9ae74e5/candidate/so/pm/1/pl/5/opp/3895-Technology-Graduate-Development-Programme-with-MI6-Ref-3895/en-GB?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
-      "trackr_url": "https://app.the-trackr.com/uk-tech/graduate-programmes",
-      "opening_date": "2026-12-03T00:00:00.000Z",
-      "closing_date": "2026-12-10T00:00:00.000Z",
-      "opened_at": "2026-12-03T10:50:54.688Z"
-    },
-    {
-      "id": "p4nd5m6xsb",
-      "company": "Midsummer Energy",
-      "name": "Graduate Software Design Engineer",
-      "tracker": "uk-tech",
-      "type": "graduate-programmes",
-      "season": "2027",
-      "url": "https://midsummerwholesale.co.uk/graduate-software-design-engineer?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
-      "trackr_url": "https://app.the-trackr.com/uk-tech/graduate-programmes",
-      "opening_date": "2026-12-03T00:00:00.000Z",
-      "closing_date": null,
-      "opened_at": "2026-12-03T10:25:54.423Z"
     }
   ]
 }
