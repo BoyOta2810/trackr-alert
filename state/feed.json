@@ -1,6 +1,58 @@
 {
-  "updated_at": "2026-12-29T22:40:44.618Z",
+  "updated_at": "2026-12-30T11:25:44.989Z",
   "items": [
+    {
+      "id": "zuoglxfx0t",
+      "company": "Société Générale",
+      "name": "2028 Global Markets Summer Analyst Program (Sophomore Applicants)",
+      "tracker": "us-finance",
+      "type": "summer-internships",
+      "season": "2028",
+      "url": "https://careers.societegenerale.com/en/job-offers/2028-global-markets-summer-analyst-program-sophomore-applicants-new-york-26000OF5-en?utm_source=Trackr&utm_medium=tracker&utm_campaign=US_Finance_2028",
+      "trackr_url": "https://app.the-trackr.com/us-finance-2028/summer-internships",
+      "opening_date": "2026-12-29T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-30T11:25:44.989Z"
+    },
+    {
+      "id": "trhxa1k57u",
+      "company": "Société Générale",
+      "name": "2028 Global Markets Summer Analyst Program (Freshmen Applicants)",
+      "tracker": "us-finance",
+      "type": "summer-internships",
+      "season": "2028",
+      "url": "https://careers.societegenerale.com/en/job-offers/2028-global-markets-summer-analyst-program-freshmen-applicants-new-york-26000OF4-en?utm_source=Trackr&utm_medium=tracker&utm_campaign=US_Finance_2028",
+      "trackr_url": "https://app.the-trackr.com/us-finance-2028/summer-internships",
+      "opening_date": "2026-12-29T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-30T11:25:44.989Z"
+    },
+    {
+      "id": "4gaji3skm9",
+      "company": "Société Générale",
+      "name": "2028 Global Transaction & Payment Services Summer Analyst Program",
+      "tracker": "us-finance",
+      "type": "summer-internships",
+      "season": "2028",
+      "url": "https://careers.societegenerale.com/en/job-offers/2028-global-transaction-payment-services-summer-analyst-program-26000OF6-en?utm_source=Trackr&utm_medium=tracker&utm_campaign=US_Finance_2028",
+      "trackr_url": "https://app.the-trackr.com/us-finance-2028/summer-internships",
+      "opening_date": "2026-12-29T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-30T11:25:44.989Z"
+    },
+    {
+      "id": "1nvzuzbbme",
+      "company": "Société Générale",
+      "name": "2028 Investment Banking Summer Analyst Program",
+      "tracker": "us-finance",
+      "type": "summer-internships",
+      "season": "2028",
+      "url": "https://careers.societegenerale.com/en/job-offers/2028-investment-banking-summer-analyst-program-new-york-26000OEN-en?utm_source=Trackr&utm_medium=tracker&utm_campaign=US_Finance_2028",
+      "trackr_url": "https://app.the-trackr.com/us-finance-2028/summer-internships",
+      "opening_date": "2026-12-29T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-30T11:25:44.989Z"
+    },
     {
       "id": "2bkbpninn3",
       "company": "AQ Technology Partners",
@@ -3848,58 +3900,6 @@
       "opening_date": "2026-12-01T00:00:00.000Z",
       "closing_date": "2027-01-10T00:00:00.000Z",
       "opened_at": "2026-12-03T23:50:51.483Z"
-    },
-    {
-      "id": "jo1cosa9io",
-      "company": "First Analysis",
-      "name": "Investment Banking / Venture Capital Intern Summer 2027",
-      "tracker": "us-finance",
-      "type": "summer-internships",
-      "season": "2027",
-      "url": "https://apply.workable.com/first-analysis/j/E00CB4D5A0/?utm_source=Trackr&utm_medium=tracker&utm_campaign=US_Finance_2027",
-      "trackr_url": "https://app.the-trackr.com/us-finance-2027/summer-internships",
-      "opening_date": "2026-12-03T00:00:00.000Z",
-      "closing_date": null,
-      "opened_at": "2026-12-03T23:40:45.207Z"
-    },
-    {
-      "id": "p2rdpzjtfc",
-      "company": "T-Mobile",
-      "name": "Summer 2027 Software Engineering Internship",
-      "tracker": "us-tech",
-      "type": "summer-internships",
-      "season": "2027",
-      "url": "https://careers.t-mobile.com/summer-2027-software-engineering-internship/job/52924718EB16CC1D9C09DF10BBFB4360?source=Trackr&codes=INT-LinkedIn&utm_source=Trackr&utm_medium=tracker&utm_campaign=US_Tech_2027",
-      "trackr_url": "https://app.the-trackr.com/us-tech/summer-internships",
-      "opening_date": "2026-12-02T00:00:00.000Z",
-      "closing_date": null,
-      "opened_at": "2026-12-03T23:35:47.733Z"
-    },
-    {
-      "id": "v1pj5hy54o",
-      "company": "Valeo Financial Advisors",
-      "name": "Summer 2028: Buy-Side Investment Research Analyst Internship",
-      "tracker": "us-finance",
-      "type": "summer-internships",
-      "season": "2028",
-      "url": "https://apply.clearcompany.com/valeofinancial?noheader=False&jobId=fda8d4db-7d12-9cb9-3df4-28f788b5079f&utm_source=Trackr&utm_medium=tracker&utm_campaign=US_Finance_2028",
-      "trackr_url": "https://app.the-trackr.com/us-finance-2028/summer-internships",
-      "opening_date": "2026-12-03T00:00:00.000Z",
-      "closing_date": null,
-      "opened_at": "2026-12-03T23:30:45.875Z"
-    },
-    {
-      "id": "2kl9avm0ii",
-      "company": "J.P. Morgan",
-      "name": "2027 Corporate Banking - Mid-Cap - Off-Cycle Internship Program",
-      "tracker": "france-finance",
-      "type": "off-cycle-internships",
-      "season": "2027",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210742431?utm_source=Trackr&utm_medium=tracker&utm_campaign=France_Finance_2027&iis=Trackr&sType=Trackr",
-      "trackr_url": "https://app.the-trackr.com/france-finance/off-cycle-internships",
-      "opening_date": "2026-12-03T00:00:00.000Z",
-      "closing_date": "2026-12-11T00:00:00.000Z",
-      "opened_at": "2026-12-03T19:11:04.506Z"
     }
   ]
 }
