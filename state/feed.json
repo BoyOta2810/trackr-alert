@@ -1,6 +1,32 @@
 {
-  "updated_at": "2026-12-30T11:25:44.989Z",
+  "updated_at": "2026-12-30T20:45:56.068Z",
   "items": [
+    {
+      "id": "ra0siufh6r",
+      "company": "Aspect Capital",
+      "name": "Finance Assistant - Placement",
+      "tracker": "uk-finance",
+      "type": "industrial-placements",
+      "season": "2027",
+      "url": "https://aspectcapital-94a5ce.careers.hibob.com/jobs/89a69648-39b6-480c-b603-c08133e27594?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027",
+      "trackr_url": "https://app.the-trackr.com/uk-finance/industrial-placements",
+      "opening_date": "2026-10-30T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-30T20:45:56.068Z"
+    },
+    {
+      "id": "a73ml23s0t",
+      "company": "Aspect Capital",
+      "name": "MBO Assistant - Placement",
+      "tracker": "uk-finance",
+      "type": "industrial-placements",
+      "season": "2027",
+      "url": "https://aspectcapital-94a5ce.careers.hibob.com/jobs/9ab0ab1a-744a-43ca-aa27-dbc1a9e0f229?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027",
+      "trackr_url": "https://app.the-trackr.com/uk-finance/industrial-placements",
+      "opening_date": "2026-11-23T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-30T20:45:56.068Z"
+    },
     {
       "id": "zuoglxfx0t",
       "company": "Société Générale",
@@ -3874,32 +3900,6 @@
       "opening_date": "2026-12-04T00:00:00.000Z",
       "closing_date": "2027-01-14T00:00:00.000Z",
       "opened_at": "2026-12-04T09:50:51.281Z"
-    },
-    {
-      "id": "xmllaq67ad",
-      "company": "BDO Global",
-      "name": "Explore BDO Insight Programme",
-      "tracker": "uk-finance",
-      "type": "spring-weeks",
-      "season": "2027",
-      "url": "https://bdouk.wd3.myworkdayjobs.com/BDO_Early_in_Career/job/London/Explore-BDO-Insight-Programme_R21820?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027&source=Trackr",
-      "trackr_url": "https://app.the-trackr.com/uk-finance/spring-weeks",
-      "opening_date": "2026-12-04T00:00:00.000Z",
-      "closing_date": "2027-01-14T00:00:00.000Z",
-      "opened_at": "2026-12-04T09:50:51.281Z"
-    },
-    {
-      "id": "7njwso6wjk",
-      "company": "Clearsight Advisors",
-      "name": "2028 Summer Analyst Program",
-      "tracker": "us-finance",
-      "type": "summer-internships",
-      "season": "2028",
-      "url": "https://clearsightadvisors.com/careers/?utm_source=Trackr&utm_medium=tracker&utm_campaign=US_Finance_2028",
-      "trackr_url": "https://app.the-trackr.com/us-finance-2028/summer-internships",
-      "opening_date": "2026-12-01T00:00:00.000Z",
-      "closing_date": "2027-01-10T00:00:00.000Z",
-      "opened_at": "2026-12-03T23:50:51.483Z"
     }
   ]
 }
