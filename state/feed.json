@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-31T14:30:46.432Z",
+  "updated_at": "2026-12-31T15:15:45.786Z",
   "items": [
+    {
+      "id": "xfns43ngly",
+      "company": "Allianz Insurance",
+      "name": "Pricing Graduate 2027",
+      "tracker": "uk-finance",
+      "type": "graduate-programmes",
+      "season": "2027",
+      "url": "https://careers.allianz.com/gb/en/job/111203/Allianz-UK-Pricing-Graduate-2027?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027",
+      "trackr_url": "https://app.the-trackr.com/uk-finance/graduate-programmes",
+      "opening_date": "2026-12-31T00:00:00.000Z",
+      "closing_date": "2027-01-31T00:00:00.000Z",
+      "opened_at": "2026-12-31T15:15:45.786Z"
+    },
     {
       "id": "yfy1p5nt06",
       "company": "PJT Partners",
@@ -3887,19 +3900,6 @@
       "opening_date": "2026-12-04T00:00:00.000Z",
       "closing_date": null,
       "opened_at": "2026-12-04T11:20:44.435Z"
-    },
-    {
-      "id": "d8tumdlbxj",
-      "company": "IntoUniversity",
-      "name": "Big City Bright Future 2027",
-      "tracker": "uk-finance",
-      "type": "pre-university",
-      "season": "2027",
-      "url": "https://intouniversity.tfaforms.net/f/bcbf2027?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027",
-      "trackr_url": "https://app.the-trackr.com/uk-finance/pre-university",
-      "opening_date": "2026-12-04T00:00:00.000Z",
-      "closing_date": "2027-01-11T00:00:00.000Z",
-      "opened_at": "2026-12-04T10:50:49.904Z"
     }
   ]
 }
