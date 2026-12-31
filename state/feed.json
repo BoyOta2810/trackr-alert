@@ -1,6 +1,32 @@
 {
-  "updated_at": "2026-12-30T20:45:56.068Z",
+  "updated_at": "2026-12-31T14:30:46.432Z",
   "items": [
+    {
+      "id": "yfy1p5nt06",
+      "company": "PJT Partners",
+      "name": "2027 Spring Insight Programme",
+      "tracker": "uk-finance",
+      "type": "spring-weeks",
+      "season": "2027",
+      "url": "https://pjtpartners.wd1.myworkdayjobs.com/en-US/Students/job/London/PJT-2027-Spring-Insight-Programme--London-_R0003635?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027&source=Trackr",
+      "trackr_url": "https://app.the-trackr.com/uk-finance/spring-weeks",
+      "opening_date": "2026-12-31T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2026-12-31T14:30:46.432Z"
+    },
+    {
+      "id": "vncsukqcci",
+      "company": "Fenchurch Advisory",
+      "name": "2027 Female Insight Week",
+      "tracker": "uk-finance",
+      "type": "spring-weeks",
+      "season": "2027",
+      "url": "https://apptrkr.io/fenchurch-advisory/fenchurch-advisory-2026-2027/fenchurch-2027-female-insight-week-uk?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027",
+      "trackr_url": "https://app.the-trackr.com/uk-finance/spring-weeks",
+      "opening_date": "2026-12-31T00:00:00.000Z",
+      "closing_date": "2027-01-24T00:00:00.000Z",
+      "opened_at": "2026-12-31T14:30:46.432Z"
+    },
     {
       "id": "ra0siufh6r",
       "company": "Aspect Capital",
@@ -3874,32 +3900,6 @@
       "opening_date": "2026-12-04T00:00:00.000Z",
       "closing_date": "2027-01-11T00:00:00.000Z",
       "opened_at": "2026-12-04T10:50:49.904Z"
-    },
-    {
-      "id": "gptrea4qcg",
-      "company": "GCM Grosvenor",
-      "name": "2027 Sophomore Investments Insight Day",
-      "tracker": "us-finance",
-      "type": "insight-programs",
-      "season": "2028",
-      "url": "https://job-boards.greenhouse.io/gcmgrosvenor/jobs/8222769003?utm_source=Trackr&utm_medium=tracker&utm_campaign=US_Finance_2028&gh_src=Trackr",
-      "trackr_url": "https://app.the-trackr.com/us-finance-2028/insight-programs",
-      "opening_date": "2026-12-04T00:00:00.000Z",
-      "closing_date": null,
-      "opened_at": "2026-12-04T09:50:51.281Z"
-    },
-    {
-      "id": "rjztltftzb",
-      "company": "BDO Global",
-      "name": "Explore BDO Insight Programme",
-      "tracker": "uk-finance",
-      "type": "pre-university",
-      "season": "2027",
-      "url": "https://bdouk.wd3.myworkdayjobs.com/BDO_Early_in_Career/job/London/Explore-BDO-Insight-Programme_R21820?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027&source=Trackr",
-      "trackr_url": "https://app.the-trackr.com/uk-finance/pre-university",
-      "opening_date": "2026-12-04T00:00:00.000Z",
-      "closing_date": "2027-01-14T00:00:00.000Z",
-      "opened_at": "2026-12-04T09:50:51.281Z"
     }
   ]
 }
