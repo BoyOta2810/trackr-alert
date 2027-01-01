@@ -1,6 +1,58 @@
 {
-  "updated_at": "2027-01-01T00:00:44.694Z",
+  "updated_at": "2027-01-01T12:55:48.806Z",
   "items": [
+    {
+      "id": "zrjw6kexff",
+      "company": "CIBC",
+      "name": "2028 Equity Solutions Group Summer Analyst",
+      "tracker": "us-finance",
+      "type": "summer-internships",
+      "season": "2028",
+      "url": "https://cibc.wd3.myworkdayjobs.com/en-US/search/job/New-York-NY/XMLNAME-2028-Equity-Solutions-Group-Summer-Analyst_2626131?utm_source=Trackr&utm_medium=tracker&utm_campaign=US_Finance_2028&source=Trackr",
+      "trackr_url": "https://app.the-trackr.com/us-finance-2028/summer-internships",
+      "opening_date": "2027-01-01T00:00:00.000Z",
+      "closing_date": "2027-01-22T00:00:00.000Z",
+      "opened_at": "2027-01-01T12:55:48.806Z"
+    },
+    {
+      "id": "wug8oo8fxj",
+      "company": "CIBC",
+      "name": "2028 Global Leveraged Finance Summer Analyst",
+      "tracker": "us-finance",
+      "type": "summer-internships",
+      "season": "2028",
+      "url": "https://cibc.wd3.myworkdayjobs.com/en-US/search?q=%222028+Global+Leveraged+Finance+Summer+Analyst%22&utm_source=Trackr&utm_medium=tracker&utm_campaign=US_Finance_2028&source=Trackr",
+      "trackr_url": "https://app.the-trackr.com/us-finance-2028/summer-internships",
+      "opening_date": "2027-01-01T00:00:00.000Z",
+      "closing_date": "2027-01-22T00:00:00.000Z",
+      "opened_at": "2027-01-01T12:55:48.806Z"
+    },
+    {
+      "id": "jisdxf8u9b",
+      "company": "CIBC",
+      "name": "2028 Global Markets Summer Analyst",
+      "tracker": "us-finance",
+      "type": "summer-internships",
+      "season": "2028",
+      "url": "https://cibc.wd3.myworkdayjobs.com/en-US/search/job/New-York-NY/XMLNAME-2028-Global-Markets-Summer-Analyst_2625302-1?utm_source=Trackr&utm_medium=tracker&utm_campaign=US_Finance_2028&source=Trackr",
+      "trackr_url": "https://app.the-trackr.com/us-finance-2028/summer-internships",
+      "opening_date": "2027-01-01T00:00:00.000Z",
+      "closing_date": "2027-01-22T00:00:00.000Z",
+      "opened_at": "2027-01-01T12:55:48.806Z"
+    },
+    {
+      "id": "etihtq2ruv",
+      "company": "CIBC",
+      "name": "2028 Corporate Banking Summer Analyst",
+      "tracker": "us-finance",
+      "type": "summer-internships",
+      "season": "2028",
+      "url": "https://cibc.wd3.myworkdayjobs.com/en-US/search/job/New-York-NY/XMLNAME-2028-Corporate-Banking-Summer-Analyst_2625547-1?utm_source=Trackr&utm_medium=tracker&utm_campaign=US_Finance_2028&source=Trackr",
+      "trackr_url": "https://app.the-trackr.com/us-finance-2028/summer-internships",
+      "opening_date": "2027-01-01T00:00:00.000Z",
+      "closing_date": "2027-01-22T00:00:00.000Z",
+      "opened_at": "2027-01-01T12:55:48.806Z"
+    },
     {
       "id": "gew9g7stjw",
       "company": "JLR",
@@ -3848,58 +3900,6 @@
       "opening_date": "2026-12-04T00:00:00.000Z",
       "closing_date": null,
       "opened_at": "2026-12-04T17:15:45.224Z"
-    },
-    {
-      "id": "kk8tgbn1mu",
-      "company": "Teza Technologies",
-      "name": "2027 Quantitative Research Internship",
-      "tracker": "uk-finance",
-      "type": "summer-internships",
-      "season": "2027",
-      "url": "https://jobs.ashbyhq.com/teza-technologies/97aa06da-19b6-4baf-b8e4-4cd3b7f229b8?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027",
-      "trackr_url": "https://app.the-trackr.com/uk-finance/summer-internships",
-      "opening_date": "2026-12-04T00:00:00.000Z",
-      "closing_date": "2027-02-28T00:00:00.000Z",
-      "opened_at": "2026-12-04T16:56:06.634Z"
-    },
-    {
-      "id": "7gnqc5ms42",
-      "company": "Allianz Insurance",
-      "name": "Intern Infrastructure Debt - Investment Team",
-      "tracker": "uk-finance",
-      "type": "off-cycle-internships",
-      "season": "2027",
-      "url": "https://careers.allianz.com/global/en/job/111248/Intern-Infrastructure-Debt-Investment-team?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027",
-      "trackr_url": "https://app.the-trackr.com/uk-finance/off-cycle-internships",
-      "opening_date": "2026-12-04T00:00:00.000Z",
-      "closing_date": null,
-      "opened_at": "2026-12-04T14:01:00.790Z"
-    },
-    {
-      "id": "n8qfo6gps0",
-      "company": "Certara",
-      "name": "Junior Software Developer (Student Intern)",
-      "tracker": "uk-tech",
-      "type": "summer-internships",
-      "season": "2027",
-      "url": "https://careers.certara.com/jobs?limit=100&page=1&keywords=%22junior+software%22&sortBy=relevance&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
-      "trackr_url": "https://app.the-trackr.com/uk-tech/summer-internships",
-      "opening_date": "2026-12-04T00:00:00.000Z",
-      "closing_date": null,
-      "opened_at": "2026-12-04T12:15:47.937Z"
-    },
-    {
-      "id": "zaoyuby5rh",
-      "company": "Immunocore",
-      "name": "Year in industry placement | Finance",
-      "tracker": "uk-finance",
-      "type": "industrial-placements",
-      "season": "2027",
-      "url": "https://peoplecore.my.salesforce-sites.com/recruit/fRecruit__ApplyJob?vacancyNo=VN954&utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027",
-      "trackr_url": "https://app.the-trackr.com/uk-finance/industrial-placements",
-      "opening_date": "2026-12-04T00:00:00.000Z",
-      "closing_date": "2027-01-11T00:00:00.000Z",
-      "opened_at": "2026-12-04T12:15:47.937Z"
     }
   ]
 }
