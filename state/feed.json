@@ -1,6 +1,19 @@
 {
-  "updated_at": "2027-01-01T14:30:46.870Z",
+  "updated_at": "2027-01-01T15:00:47.514Z",
   "items": [
+    {
+      "id": "ia8njibiax",
+      "company": "Stephens",
+      "name": "Investment Banking Summer Analyst (Summer of 2028)",
+      "tracker": "us-finance",
+      "type": "summer-internships",
+      "season": "2028",
+      "url": "https://recruiting2.ultipro.com/STE1004/JobBoard/fbeef081-b55b-0ae3-a2ac-7b4fb3db6826/OpportunityDetail?opportunityId=10281bda-3b8a-4560-8cc7-b4828461b0a0&utm_source=Trackr&utm_medium=tracker&utm_campaign=US_Finance_2028",
+      "trackr_url": "https://app.the-trackr.com/us-finance-2028/summer-internships",
+      "opening_date": "2027-01-01T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2027-01-01T15:00:47.514Z"
+    },
     {
       "id": "3tk7kouw1u",
       "company": "Morgan Stanley",
@@ -3887,19 +3900,6 @@
       "opening_date": "2026-12-09T00:00:00.000Z",
       "closing_date": "2027-01-16T00:00:00.000Z",
       "opened_at": "2026-12-09T23:30:48.906Z"
-    },
-    {
-      "id": "pcqhqgdbxq",
-      "company": "Ashton Fire",
-      "name": "Intern Fire Engineer (Summer 2027, Ashton Fire)",
-      "tracker": "uk-engineering",
-      "type": "summer-internships",
-      "season": "2027",
-      "url": "https://ashtonfire.bamboohr.com/careers/78?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Engineering_2027&source=Trackr",
-      "trackr_url": "https://app.the-trackr.com/uk-engineering/summer-internships",
-      "opening_date": "2026-12-09T00:00:00.000Z",
-      "closing_date": "2027-01-15T00:00:00.000Z",
-      "opened_at": "2026-12-09T23:20:49.013Z"
     }
   ]
 }
