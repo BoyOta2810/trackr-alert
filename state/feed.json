@@ -1,6 +1,19 @@
 {
-  "updated_at": "2027-01-01T15:00:47.514Z",
+  "updated_at": "2027-01-01T18:15:54.975Z",
   "items": [
+    {
+      "id": "0491oygdfq",
+      "company": "Huntington National Bank",
+      "name": "Summer 2028 Corporate and Investment Banking Intern",
+      "tracker": "us-finance",
+      "type": "summer-internships",
+      "season": "2028",
+      "url": "https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Columbus-OH/Summer-2028-Corporate-and-Investment-Banking-Intern_R0078823?utm_source=Trackr&utm_medium=tracker&utm_campaign=US_Finance_2028&source=Trackr",
+      "trackr_url": "https://app.the-trackr.com/us-finance-2028/summer-internships",
+      "opening_date": "2027-01-01T00:00:00.000Z",
+      "closing_date": "2027-02-05T00:00:00.000Z",
+      "opened_at": "2027-01-01T18:15:54.975Z"
+    },
     {
       "id": "ia8njibiax",
       "company": "Stephens",
@@ -3883,19 +3896,6 @@
       "type": "industrial-placements",
       "season": "2027",
       "url": "https://seagatecareers.com/job/Manufacturing-Execution-Systems-Intern/15652-en_US?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Engineering_2027",
-      "trackr_url": "https://app.the-trackr.com/uk-engineering/industrial-placements",
-      "opening_date": "2026-12-09T00:00:00.000Z",
-      "closing_date": "2027-01-16T00:00:00.000Z",
-      "opened_at": "2026-12-09T23:30:48.906Z"
-    },
-    {
-      "id": "2cp3hx6aew",
-      "company": "Seagate Technology",
-      "name": "Industrial Engineering Intern (Wafer Operations and Technology Planning)",
-      "tracker": "uk-engineering",
-      "type": "industrial-placements",
-      "season": "2027",
-      "url": "https://seagatecareers.com/job/Industrial-Engineering-Intern-%28Wafer-Operations-and-Technology-Planning%29/15562-en_US?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Engineering_2027",
       "trackr_url": "https://app.the-trackr.com/uk-engineering/industrial-placements",
       "opening_date": "2026-12-09T00:00:00.000Z",
       "closing_date": "2027-01-16T00:00:00.000Z",
