@@ -1,6 +1,32 @@
 {
-  "updated_at": "2027-01-01T13:25:45.816Z",
+  "updated_at": "2027-01-01T13:30:51.912Z",
   "items": [
+    {
+      "id": "t1rfpxifdj",
+      "company": "Nomura",
+      "name": "2028 Global Markets Summer Analyst",
+      "tracker": "us-finance",
+      "type": "summer-internships",
+      "season": "2028",
+      "url": "https://nomuracampus.tal.net/vx/lang-en-GB/mobile-0/appcentre-ext/brand-4/candidate/jobboard/vacancy/1/adv/?f_Item_Opportunity_84825_lk=749&f_Item_Opportunity_408_lk=522951&ftq=2028&utm_source=Trackr&utm_medium=tracker&utm_campaign=US_Finance_2028",
+      "trackr_url": "https://app.the-trackr.com/us-finance-2028/summer-internships",
+      "opening_date": "2027-01-01T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2027-01-01T13:30:51.912Z"
+    },
+    {
+      "id": "05f0u3tzj1",
+      "company": "Nomura",
+      "name": "2028 Investment Banking Summer Analyst",
+      "tracker": "us-finance",
+      "type": "summer-internships",
+      "season": "2028",
+      "url": "https://nomuracampus.tal.net/vx/lang-en-GB/mobile-0/appcentre-ext/brand-4/candidate/jobboard/vacancy/1/adv/?f_Item_Opportunity_84825_lk=749&f_Item_Opportunity_408_lk=522954&ftq=2028&utm_source=Trackr&utm_medium=tracker&utm_campaign=US_Finance_2028",
+      "trackr_url": "https://app.the-trackr.com/us-finance-2028/summer-internships",
+      "opening_date": "2027-01-01T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2027-01-01T13:30:51.912Z"
+    },
     {
       "id": "vy80216fbq",
       "company": "Morgan Stanley",
@@ -3874,32 +3900,6 @@
       "opening_date": "2026-12-09T00:00:00.000Z",
       "closing_date": null,
       "opened_at": "2026-12-09T11:10:49.029Z"
-    },
-    {
-      "id": "78df59g01w",
-      "company": "Hiwin Financial Consultant Company",
-      "name": "2027 Wealth Management Internship Program",
-      "tracker": "hong-kong-finance",
-      "type": "off-cycle-internships",
-      "season": "2027",
-      "url": "https://www.linkedin.com/jobs/view/2027wealth-management-internship-program-at-hiwin-financial-consultant-company-4473729860/?utm_source=Trackr&utm_medium=tracker&utm_campaign=Hong_Kong_Finance_2027",
-      "trackr_url": "https://app.the-trackr.com/hong-kong-finance/off-cycle-internships",
-      "opening_date": "2026-12-09T00:00:00.000Z",
-      "closing_date": null,
-      "opened_at": "2026-12-09T09:20:47.427Z"
-    },
-    {
-      "id": "28f56a1xf7",
-      "company": "Allianz Global Investors",
-      "name": "Intern, Fixed Income",
-      "tracker": "hong-kong-finance",
-      "type": "off-cycle-internships",
-      "season": "2027",
-      "url": "https://careers.allianz.com/global/en/job/111477/Intern-Fixed-Income-Limited-to-6-months?utm_source=Trackr&utm_medium=tracker&utm_campaign=Hong_Kong_Finance_2027",
-      "trackr_url": "https://app.the-trackr.com/hong-kong-finance/off-cycle-internships",
-      "opening_date": "2026-12-09T00:00:00.000Z",
-      "closing_date": null,
-      "opened_at": "2026-12-09T09:16:01.263Z"
     }
   ]
 }
