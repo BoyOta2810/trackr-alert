@@ -1,6 +1,19 @@
 {
-  "updated_at": "2027-01-01T13:45:54.696Z",
+  "updated_at": "2027-01-01T14:30:46.870Z",
   "items": [
+    {
+      "id": "3tk7kouw1u",
+      "company": "Morgan Stanley",
+      "name": "2028 Investment Management Summer Analyst",
+      "tracker": "us-finance",
+      "type": "summer-internships",
+      "season": "2028",
+      "url": "https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/jobboard/vacancy/1/adv/?f_Item_Opportunity_17058_lk=133175&f_Item_Opportunity_17048_lk=770&f_Item_Opportunity_17051_lk=1025&utm_source=Trackr&utm_medium=tracker&utm_campaign=US_Finance_2028",
+      "trackr_url": "https://app.the-trackr.com/us-finance-2028/summer-internships",
+      "opening_date": "2027-01-01T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2027-01-01T14:30:46.870Z"
+    },
     {
       "id": "upn99hfvbc",
       "company": "Wells Fargo",
@@ -3886,19 +3899,6 @@
       "trackr_url": "https://app.the-trackr.com/uk-engineering/summer-internships",
       "opening_date": "2026-12-09T00:00:00.000Z",
       "closing_date": "2027-01-15T00:00:00.000Z",
-      "opened_at": "2026-12-09T23:20:49.013Z"
-    },
-    {
-      "id": "4lgzh1qtts",
-      "company": "Everoze",
-      "name": "Renewable Energy Internship (1 year placement)",
-      "tracker": "uk-engineering",
-      "type": "industrial-placements",
-      "season": "2027",
-      "url": "https://everoze.com/vacancy/renewable-energy-internship-1-year-placement-2/?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Engineering_2027",
-      "trackr_url": "https://app.the-trackr.com/uk-engineering/industrial-placements",
-      "opening_date": "2026-12-09T00:00:00.000Z",
-      "closing_date": "2027-01-11T00:00:00.000Z",
       "opened_at": "2026-12-09T23:20:49.013Z"
     }
   ]
