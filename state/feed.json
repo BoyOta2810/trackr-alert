@@ -1,6 +1,19 @@
 {
-  "updated_at": "2027-01-02T17:20:49.552Z",
+  "updated_at": "2027-01-02T17:25:53.509Z",
   "items": [
+    {
+      "id": "3ehe5w3lxt",
+      "company": "CFI Partners",
+      "name": "2028 Summer Investment Analyst",
+      "tracker": "us-finance",
+      "type": "summer-internships",
+      "season": "2028",
+      "url": "https://app.joinhandshake.com/public/jobs/12085631?utm_source=Trackr&utm_medium=tracker&utm_campaign=US_Finance_2028",
+      "trackr_url": "https://app.the-trackr.com/us-finance-2028/summer-internships",
+      "opening_date": "2026-12-01T00:00:00.000Z",
+      "closing_date": "2027-01-30T00:00:00.000Z",
+      "opened_at": "2027-01-02T17:25:53.509Z"
+    },
     {
       "id": "k8ehidi0oo",
       "company": "Founders Advisors",
@@ -3887,19 +3900,6 @@
       "opening_date": "2026-12-10T00:00:00.000Z",
       "closing_date": "2027-01-17T00:00:00.000Z",
       "opened_at": "2026-12-10T15:31:07.880Z"
-    },
-    {
-      "id": "yyx3r7tvs3",
-      "company": "Taylor Hobson",
-      "name": "Student Placement - Software Engineer",
-      "tracker": "uk-tech",
-      "type": "industrial-placements",
-      "season": "2027",
-      "url": "https://jobs.ametek.com/job/Leicester-Student-Placement-Software-Engineer-LEC-LE49JD/1457508400/?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
-      "trackr_url": "https://app.the-trackr.com/uk-tech/industrial-placements",
-      "opening_date": "2026-12-10T00:00:00.000Z",
-      "closing_date": null,
-      "opened_at": "2026-12-10T14:21:08.147Z"
     }
   ]
 }
