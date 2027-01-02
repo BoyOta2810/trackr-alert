@@ -1,6 +1,45 @@
 {
-  "updated_at": "2027-01-02T17:15:44.718Z",
+  "updated_at": "2027-01-02T17:20:49.552Z",
   "items": [
+    {
+      "id": "k8ehidi0oo",
+      "company": "Founders Advisors",
+      "name": "2028 Summer Analyst",
+      "tracker": "us-finance",
+      "type": "summer-internships",
+      "season": "2028",
+      "url": "https://app.joinhandshake.com/public/jobs/12274034?utm_source=Trackr&utm_medium=tracker&utm_campaign=US_Finance_2028",
+      "trackr_url": "https://app.the-trackr.com/us-finance-2028/summer-internships",
+      "opening_date": "2026-12-21T00:00:00.000Z",
+      "closing_date": "2027-01-22T00:00:00.000Z",
+      "opened_at": "2027-01-02T17:20:49.552Z"
+    },
+    {
+      "id": "da1nxedq14",
+      "company": "PeakSpan Capital",
+      "name": "2028 Summer Growth Equity Analyst",
+      "tracker": "us-finance",
+      "type": "summer-internships",
+      "season": "2028",
+      "url": "https://app.joinhandshake.com/public/jobs/12214969?utm_source=Trackr&utm_medium=tracker&utm_campaign=US_Finance_2028",
+      "trackr_url": "https://app.the-trackr.com/us-finance-2028/summer-internships",
+      "opening_date": "2026-12-14T00:00:00.000Z",
+      "closing_date": "2027-03-01T00:00:00.000Z",
+      "opened_at": "2027-01-02T17:20:49.552Z"
+    },
+    {
+      "id": "099ri2lz4e",
+      "company": "MGG Investment Group",
+      "name": "2028 Summer Intern Analyst",
+      "tracker": "us-finance",
+      "type": "summer-internships",
+      "season": "2028",
+      "url": "https://app.joinhandshake.com/public/jobs/12171200?utm_source=Trackr&utm_medium=tracker&utm_campaign=US_Finance_2028",
+      "trackr_url": "https://app.the-trackr.com/us-finance-2028/summer-internships",
+      "opening_date": "2026-12-07T00:00:00.000Z",
+      "closing_date": "2027-01-09T00:00:00.000Z",
+      "opened_at": "2027-01-02T17:20:49.552Z"
+    },
     {
       "id": "j4ima38w6a",
       "company": "KKR",
@@ -3861,45 +3900,6 @@
       "opening_date": "2026-12-10T00:00:00.000Z",
       "closing_date": null,
       "opened_at": "2026-12-10T14:21:08.147Z"
-    },
-    {
-      "id": "ctex32t862",
-      "company": "Knight Frank",
-      "name": "Opening Doors to Property",
-      "tracker": "uk-finance",
-      "type": "spring-weeks",
-      "season": "2027",
-      "url": "https://knightfrankearlycareers.com/jobs/opening-doors-to-property/?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Finance_2027",
-      "trackr_url": "https://app.the-trackr.com/uk-finance/spring-weeks",
-      "opening_date": "2026-12-07T00:00:00.000Z",
-      "closing_date": "2027-01-18T00:00:00.000Z",
-      "opened_at": "2026-12-10T09:45:45.961Z"
-    },
-    {
-      "id": "h8f69ersb1",
-      "company": "Holiday Extras",
-      "name": "Software Engineer Industrial Placement 2027",
-      "tracker": "uk-tech",
-      "type": "industrial-placements",
-      "season": "2027",
-      "url": "https://apply.workable.com/holiday-extras/j/229405F2FA?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Tech_2027",
-      "trackr_url": "https://app.the-trackr.com/uk-tech/industrial-placements",
-      "opening_date": "2026-12-09T00:00:00.000Z",
-      "closing_date": "2027-01-06T00:00:00.000Z",
-      "opened_at": "2026-12-09T23:45:44.304Z"
-    },
-    {
-      "id": "rwmwyynhgo",
-      "company": "Seagate Technology",
-      "name": "Manufacturing Engineering Intern",
-      "tracker": "uk-engineering",
-      "type": "industrial-placements",
-      "season": "2027",
-      "url": "https://seagatecareers.com/job/Manufacturing-Engineering-Intern/15492-en_US?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Engineering_2027",
-      "trackr_url": "https://app.the-trackr.com/uk-engineering/industrial-placements",
-      "opening_date": "2026-12-09T00:00:00.000Z",
-      "closing_date": "2027-01-16T00:00:00.000Z",
-      "opened_at": "2026-12-09T23:30:48.906Z"
     }
   ]
 }
