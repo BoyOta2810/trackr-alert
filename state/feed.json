@@ -1,6 +1,19 @@
 {
-  "updated_at": "2027-01-01T18:15:54.975Z",
+  "updated_at": "2027-01-02T17:15:44.718Z",
   "items": [
+    {
+      "id": "j4ima38w6a",
+      "company": "KKR",
+      "name": "2028 Summer Analyst Program",
+      "tracker": "us-finance",
+      "type": "summer-internships",
+      "season": "2028",
+      "url": "https://www.kkr.com/careers/student-careers/student-career-opportunities/post?gh_jid=6130762004&utm_source=Trackr&utm_medium=tracker&utm_campaign=US_Finance_2028&gh_src=Trackr",
+      "trackr_url": "https://app.the-trackr.com/us-finance-2028/summer-internships",
+      "opening_date": "2027-01-02T00:00:00.000Z",
+      "closing_date": null,
+      "opened_at": "2027-01-02T17:15:44.718Z"
+    },
     {
       "id": "0491oygdfq",
       "company": "Huntington National Bank",
@@ -3883,19 +3896,6 @@
       "type": "industrial-placements",
       "season": "2027",
       "url": "https://seagatecareers.com/job/Manufacturing-Engineering-Intern/15492-en_US?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Engineering_2027",
-      "trackr_url": "https://app.the-trackr.com/uk-engineering/industrial-placements",
-      "opening_date": "2026-12-09T00:00:00.000Z",
-      "closing_date": "2027-01-16T00:00:00.000Z",
-      "opened_at": "2026-12-09T23:30:48.906Z"
-    },
-    {
-      "id": "7itw28fku0",
-      "company": "Seagate Technology",
-      "name": "Manufacturing Execution Systems Intern",
-      "tracker": "uk-engineering",
-      "type": "industrial-placements",
-      "season": "2027",
-      "url": "https://seagatecareers.com/job/Manufacturing-Execution-Systems-Intern/15652-en_US?utm_source=Trackr&utm_medium=tracker&utm_campaign=UK_Engineering_2027",
       "trackr_url": "https://app.the-trackr.com/uk-engineering/industrial-placements",
       "opening_date": "2026-12-09T00:00:00.000Z",
       "closing_date": "2027-01-16T00:00:00.000Z",
